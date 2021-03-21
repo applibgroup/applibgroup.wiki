@@ -1,1 +1,1 @@
-![logo](https://applibgroup.github.io/images/footer/logo_white-02.png)
+![logo](https://applibgroup.github.io/images/applib_logo.png)
