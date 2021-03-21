@@ -1,1 +1,1 @@
-Sample
+![logo](https://applibgroup.github.io/images/footer/logo_white-02.png)
