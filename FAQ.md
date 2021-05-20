@@ -5,7 +5,7 @@ Solution 1: To solve this temporarily you can cancel the setup and While start t
 Solution 2: Try changing the SDK location from C:\Users\{username}\AppData\Local\Huawei\Sdk to something else.
 
 
-## Getting error Failure[INSTALL_PARSE_FAILED_USESDK_ERROR] while running the emulator.
+## Getting error "Failure[INSTALL_PARSE_FAILED_USESDK_ERROR]" while running the emulator.
 Reason: The target or releaseType field in the config.json file does not match the device. 
 
 Solution: Navigate to Project. Go to entry >> src >> main. Open config.json
