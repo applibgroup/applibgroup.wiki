@@ -1,7 +1,6 @@
 # Review Checklist
-
 | Topic | Description  | Identification method  | Issue check  |
-|------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+|-------|--------------|------------------------|--------------|
 | **Code Structure** | Here there are 2 parts :- <br />1. Code structure for library and application as per openHarmony guidelines. <br />2. Imported library structure  | A base template for application and library can be created based on the latest IDE and SDK and compare the params based on this | Make sure we are following the   latest config.json information for the project, this is help reduce the runtime issues. |
 | **SDK and tool chain** | Always use the latest SDK and   buildtools for development | Build.config will have this   information about the hap classpath and the sdk version used. |   |
 | **Static tool report** | Currently we will follow <br />1. Checkstyle, spotbugs <br />2. Later we will migrate to Sonar or other industry level tool | 1. All critical and major issues should be handled.<br /> 2. Minor and info to be discussed and handled.|   |
