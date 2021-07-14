@@ -23,7 +23,7 @@ Select Project > Configure Analysis > With GitHub actions > Copy the Name and Va
 
 ### 3. Setup Secret in GitHub
 Open https://github.com/applibgroup/circularprogressview as admin
-Go to Project > Settings > Secrets > New Repository Secret > 
+Go to Project > Settings > Secrets > New Repository Secret
 
 ![](secret1_github.png)
 
