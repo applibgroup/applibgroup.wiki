@@ -169,6 +169,6 @@ Once committed, you can find the code in "CircularProgressView/.github/workflows
 ![](sonar_cloud_report.png)
 
 
-# SonarCloud & Quality gate Setup
+# SonarCloud and Quality gate Setup
 
-SonarCloud & Quality gate Setup steps
+SonarCloud and Quality gate Setup steps
