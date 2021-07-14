@@ -21,7 +21,7 @@
     * [Version TAG and Release]()
 * [Release to HPM](https://github.com/applibgroup/applibgroup/wiki/Release-to-HPM)
 * [IT Setup](https://github.com/applibgroup/applibgroup/wiki/IT-Setup)	
-    * [Github Action CI Setup]
+    * [Github Action CI Setup](https://github.com/applibgroup/applibgroup/wiki/Release-to-HPM#Github Action CI Setup)
     * [SonarCLoud & Quality gate Setup]
 * [FAQ](https://github.com/applibgroup/applibgroup/wiki/FAQ)	
     * [Environment issues]
