@@ -1,6 +1,6 @@
 ### General topics
 * Getting Started
-* Code of conduct
+* [Code of conduct](https://github.com/applibgroup/applibgroup/wiki/Code-of-Conduct)
 * Communication Channels
 * Current Project status and links
 * Contributing Guidelines
