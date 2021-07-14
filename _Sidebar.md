@@ -25,9 +25,9 @@
     * [Github Action CI Setup](https://github.com/applibgroup/applibgroup/wiki/IT-Setup#github-action-ci-setup)
     * [SonarCLoud & Quality gate Setup](https://github.com/applibgroup/applibgroup/wiki/IT-Setup#sonarcloud-&-quality-gate-setup)
 * [FAQ](https://github.com/applibgroup/applibgroup/wiki/FAQ)	
-    * [Environment issues]
-    * [Platform queries]
-    * [Library development queries]
+    * [Environment issues]()
+    * [Platform queries]()
+    * [Library development queries]()
 
 ### Android
 * [Environment Setup](https://github.com/applibgroup/applibgroup/wiki/Android-Environment-Setup)
