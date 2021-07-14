@@ -1,7 +1,3 @@
-> # Getting Started
-* Setting up development environment
-[Porting Guide](https://codelabs.applibgroup.dev/codelabs/hmos-lib-port-guide/index.html?index=..%2F..index#0)
-
 ### General topics
 * Getting Started
 * Code of conduct
@@ -21,7 +17,7 @@
     * Understanding Harmony
     * Library development for Harmony
     * Testing
-    * code push - Checklist
+    * Code Push Checklist
     * Version TAG and Release
 * Release to HPM
 * IT Setup	
@@ -30,7 +26,7 @@
 * FAQ	
     * Environment issues
     * Platform queries
-    * library development queries
+    * Library development queries
 
 ### Android
 * Environment Setup
