@@ -23,7 +23,7 @@
 * [Release to HPM](https://github.com/applibgroup/applibgroup/wiki/Release-to-HPM)
 * [IT Setup](https://github.com/applibgroup/applibgroup/wiki/IT-Setup)	
     * [Github Action CI Setup](https://github.com/applibgroup/applibgroup/wiki/IT-Setup#github-action-ci-setup)
-    * [SonarCLoud & Quality gate Setup](https://github.com/applibgroup/applibgroup/wiki/IT-Setup#sonarcloud-&-quality-gate-setup)
+    * [SonarCloud and Quality gate Setup](https://github.com/applibgroup/applibgroup/wiki/IT-Setup#sonarcloud-and-quality-gate-setup)
 * [FAQ](https://github.com/applibgroup/applibgroup/wiki/FAQ)	
     * [Environment issues]()
     * [Platform queries]()
