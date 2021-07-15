@@ -1,5 +1,3 @@
-# Current Project status and links
-
 | Sl No | Library Name                    | Type of library | Github   Link(Text and link) | Language | Status                      |
 |:-----:|---------------------------------|-----------------|:----------------------------:|:--------:|-----------------------------|
 |   1   | UnifiedContactPicker            |                 |                              | Java     | Under development           |
