@@ -6,30 +6,30 @@ Open https://sonarcloud.io/organizations/applibgroup/projects as admin
 ### 1. For New Projects
 Press '+' button near profile icon > Analyze new project 
 
-![](analyze_project.png)
+![](https://github.com/applibgroup/applibgroup/blob/main/image_resources/analyze_project.png)
 
 Select a project in applib group repo > Set Up
 
-![](project_select.png)
+![](https://github.com/applibgroup/applibgroup/blob/main/image_resources/project_select.png)
 
 With GitHub actions > Under GitHub Secret, Copy the Name and Value Fields
 
-![](secret_sonar_cloud.png)
+![](https://github.com/applibgroup/applibgroup/blob/main/image_resources/secret_sonar_cloud.png)
 
 ### 2. If project is already Set up
 Select Project > Configure Analysis > With GitHub actions > Copy the Name and Value Fields
 
-![](secret_sonar_cloud.png)
+![](https://github.com/applibgroup/applibgroup/blob/main/image_resources/secret_sonar_cloud.png)
 
 ### 3. Setup Secret in GitHub
 Open https://github.com/applibgroup/circularprogressview as admin
 Go to Project > Settings > Secrets > New Repository Secret
 
-![](secret1_github.png)
+![](https://github.com/applibgroup/applibgroup/blob/main/image_resources/secret1_github.png)
 
 Enter the copied values from Sonarcloud
 
-![](secret2_github.png)
+![](https://github.com/applibgroup/applibgroup/blob/main/image_resources/secret2_github.png)
 
 &nbsp;
 
@@ -92,10 +92,10 @@ Make sure to replace your project name and source paths accordingly
 
 After repo is created and all the code is added. click on the Actions in Project page and select "set up a work flow yourself"
 
-![](github_action_configure.png)
+![](https://github.com/applibgroup/applibgroup/blob/main/image_resources/github_action_configure.png)
 
 Add the below code to main.yml file
-![](main_yml.png)
+![](https://github.com/applibgroup/applibgroup/blob/main/image_resources/main_yml.png)
 
 ```
 # This workflow will build a Harmony OS project with Gradle and analyse the code using Sonar cloud.
@@ -161,12 +161,12 @@ Once committed, you can find the code in "CircularProgressView/.github/workflows
 &nbsp;
 
 ## IV. After Every commit the build will be triggered. Click on the Actions to see the build status.
-![](github_action_trigger.png)
+![](https://github.com/applibgroup/applibgroup/blob/main/image_resources/github_action_trigger.png)
 &nbsp;
 
 ## V. On successful run, reports generated can be viewed in Sonar Cloud under your project name.
   
-![](sonar_cloud_report.png)
+![](https://github.com/applibgroup/applibgroup/blob/main/image_resources/sonar_cloud_report.png)
 
 
 # SonarCloud and Quality gate Setup
