@@ -21,4 +21,4 @@ Applibgroup is a open source community to drive a high demand for innovative reu
 - Reduce R&D  effort and time line greatly in order to build any kind of solutions development and deployment in popular middleware platforms.
 
 ## Contribution Guidelines
-Applibgroup is purely an Open-Source Project,please feel free to contribute and more information on how to get started can be found at our <a href="https://github.com/applibgroup/applibgroup/wiki/Contributor-Guide"> Contributor guide. </a>
+Applibgroup is purely an Open-Source Project,please feel free to contribute and more information on how to get started can be found at our <a href="https://github.com/applibgroup/applibgroup/wiki/Contributing-Guidelines"> Contributor guide. </a>
