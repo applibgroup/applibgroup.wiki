@@ -1,6 +1,6 @@
 | Sl No | Library Name                    | Type of library | Github   Link(Text and link) | Language | Status                      |
 |:-----:|---------------------------------|-----------------|:----------------------------:|:--------:|-----------------------------|
-|   1   | UnifiedContactPicker            |                 |                              | Java     | Under development           |
+|   1   | UnifiedContactPicker            |                 |[UnifiedContactPicker](https://github.com/applibgroup/applibgroup/wiki)                              | Java     | Under development           |
 |   2   | FlexibleCalendar                |                 |                              | Java     | Under development           |
 |   3   | SpannableTextView               |                 |                              | Java     | Development Completed       |
 |   5   | InfiniteScroll                  |                 |                              | Java     | Under development           |
