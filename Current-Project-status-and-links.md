@@ -1,90 +1,91 @@
-| Sl No | Library Name                    | Type of library | Github   Link(Text and link) | Language | Status                      |
-|:-----:|---------------------------------|-----------------|:----------------------------:|:--------:|-----------------------------|
-|   1   | UnifiedContactPicker            |                 |[UnifiedContactPicker](https://github.com/applibgroup/applibgroup/wiki)                              | Java     | Under development           |
-|   2   | FlexibleCalendar                |                 |                              | Java     | Under development           |
-|   3   | SpannableTextView               |                 |                              | Java     | Development Completed       |
-|   5   | InfiniteScroll                  |                 |                              | Java     | Under development           |
-|   6   | FlexibleSearchBar               |                 |                              | Java     | Development Completed       |
-|   7   | multiple-media-picker           |                 |                              | Java     | Under development           |
-|   8   | DropIndicator                   |                 |                              | Java     | Development Completed       |
-|   9   | ZGallery                        |                 |                              | Java     | Under development           |
-|   10  | Android-SocialButtons           |                 |                              | Java     | Under development           |
-|   11  | TickSeekBar                     |                 |                              | Java     | Under development           |
-|   12  | Bluetooth-Library               |                 |                              | Java     | Under development           |
-|   13  | android-swipecards-view         |                 |                              | Java     | Under development           |
-|   14  | amplify                         |                 |                              | Java     | Development Completed       |
-|   15  | Signal strengths                |                 |                              | Java     | Development Completed       |
-|   16  | Instalike View                  |                 |                              | Java     | Development Completed       |
-|   17  | Android verify                  |                 |                              | Java     | Development Completed       |
-|   18  | indicator view                  |                 |                              | Java     | Development Completed       |
-|   19  | Richbuttons                     |                 |                              | Java     | Available for Development   |
-|   20  | FastScroll-RecyclerView         |                 |                              | Java     | Under development           |
-|   21  | CircularDialogs                 |                 |                              | Java     | Development Completed       |
-|   22  | StripedProcessButton            |                 |                              | Java     | Development Completed       |
-|   23  | SmartyToast                     |                 |                              | Java     | Development Completed       |
-|   24  | Custom-Calendar-View            |                 |                              | Java     | Under development           |
-|   25  | HorizontalPicker                |                 |                              | Java     | Available for Development   |
-|   26  | MaterialCalendar                |                 |                              | Java     | Development Completed       |
-|   27  | MayI-Java                       |                 |                              | Java     | Development Completed       |
-|   28  | croperino                       |                 |                              | Java     | Available for Development   |
-|   29  | view-effects                    |                 |                              | Java     | Under development           |
-|   30  | Blurry                          |                 |                              | Java     | Under development           |
-|   31  | MaterialIcon                    |                 |                              | Java     | Development Completed       |
-|   32  | expandable-recycler-view        |                 |                              | Java     | Development Completed       |
-|   33  | android-lite-go                 |                 |                              | Java     | Development Completed       |
-|   34  | HDImageView                     |                 |                              | Java     | Under development           |
-|   35  | PinchToZoom                     |                 |                              | Java     | Under development           |
-|   36  | AnchorSheetBehavior             |                 |                              | Java     | Development Completed       |
-|   37  | XRadarView                      |                 |                              | Java     | Development Completed       |
-|   38  | WheelPicker                     |                 |                              | Java     | Development Completed       |
-|   39  | ImageZoom                       |                 |                              | Java     | Development Completed       |
-|   40  | RxTuples                        |                 |                              | Java     | Development Completed       |
-|   41  | Diffre                          |                 |                              | Java     | Under development           |
-|   42  | MaterialFancyButtons            |                 |                              | Java     | Under development           |
-|   43  | EmojiConverter                  |                 |                              | Java     | Under development           |
-|   44  | convalida                       |                 |                              | Java     | Under development           |
-|   45  | valifi                          |                 |                              | Java     | Under development           |
-|   46  | Card-viewFix                    |                 |                              | Java     | Under development           |
-|   47  | Realm-java                      |                 |                              | Java     | Under development           |
-|   48  | RxDownload                      |                 |                              | Java     | Under development           |
-|   49  | slidetoact                      |                 |                              | Kotlin   | Under development           |
-|   50  | SuperSLiM                       |                 |                              | Kotlin   | Under development           |
-|   51  | flexadapter                     |                 |                              | Kotlin   | Available for Development   |
-|   52  | PickPhotoSample                 |                 |                              | Kotlin   | Available for Development   |
-|   53  | HorizontalWheelView             |                 |                              | Java     | Under development           |
-|   54  | erchenger/SizeAdjustingTextView |                 |                              | Java     | Available for Development   |
-|   55  | CircleSeekbar                   |                 |                              | Java     | Under development           |
-|   56  | CalendarDateView                |                 |                              | Java     | Under development           |
-|   57  | jackpocket/android_scratchoff   |                 |                              | Java     | Under development           |
-|   58  | lufficc/StateLayout             |                 |                              | Java     | Available for Development   |
-|   59  | GuideView                       |                 |                              | Java     | Under development           |
-|   60  | UniversalPickerDialog           |                 |                              | Java     | Under development           |
-|   61  | ZzHorizontalProgressBar         |                 |                              | Java     | Under development           |
-|   62  | StateManager                    |                 |                              | Java     | Available for Development   |
-|   63  | SharpView                       |                 |                              | Java     | Under development           |
-|   64  | ZBanner                         |                 |                              | Java     | Under development           |
-|   65  | KitKatEmoji                     |                 |                              | Java     | Available for Development   |
-|   66  | TypefaceHelper                  |                 |                              | Java     | Available for Development   |
-|   67  | Forcelayout                     |                 |                              | Java     | Available for Development   |
-|   68  | HeaderView                      |                 |                              | Java     | Under development           |
-|   69  | HijriDatePicker                 |                 |                              | Java     | Available for Development   |
-|   70  | GBSlideBar                      |                 |                              | Java     | Under development           |
-|   71  | Prefs                           |                 |                              | Java     | Under development           |
-|   72  | TextWithImageDrawable           |                 |                              | Java     | Available for Development   |
-|   73  | androidmads/SQLite2XL           |                 |                              | Java     | Under development           |
-|   74  | AppCrashTracker                 |                 |                              | Java     | Available for Development   |
-|   75  | Base                            |                 |                              | Java     | Available for Development   |
-|   76  | CacheUtilsLibrary               |                 |                              | Java     | Available for Development   |
-|   77  | FrescoImageView                 |                 |                              | Java     | Under development           |
-|   78  | colorpicker                     |                 |                              | Java     | Under development           |
-|   79  | packagehunter                   |                 |                              | Java     | Under development           |
-|   80  | Bounceview-Android              |                 |                              | Java     | Under development           |
-|   81  | Cosin                           |                 |                              | Java     | Under development           |
-|   82  | Sherlock                        |                 |                              | Java     | Available for Development   |
-|   83  | FancyFacebookBadge-Android      |                 |                              | Java     | Under development           |
-|   84  | EasyMoney-Widgets               |                 |                              | Java     | Under development           |
-|   85  | PasswordEditText                |                 |                              | Java     | Under development           |
-|   86  | ReColor                         |                 |                              | Java     | Available for Development   |
-|   87  | ArcPageIndicator                |                 |                              | Java     | Under development           |
-|   88  | SlideActionView                 |                 |                              | Java     | Under development           |
-|   89  | emojireactionview               |                 |                              | Java     | Under development           |
+|SN|Library Name|Type of library|Github Link|Language|Status|
+|:-:|-|-|:-:|:-:|:-:|
+|1|Richbuttons| | |Java|Available for Development|
+|2|HorizontalPicker| | |Java|Available for Development|
+|3|croperino| | |Java|Available for Development|
+|4|flexadapter| | |Kotlin|Available for Development|
+|5|PickPhotoSample| | |Kotlin|Available for Development|
+|6|lufficc/StateLayout| | |Java|Available for Development|
+|7|StateManager| | |Java|Available for Development|
+|8|KitKatEmoji| | |Java|Available for Development|
+|9|TypefaceHelper| | |Java|Available for Development|
+|10|Forcelayout| | |Java|Available for Development|
+|11|HijriDatePicker| | |Java|Available for Development|
+|12|TextWithImageDrawable| | |Java|Available for Development|
+|13|AppCrashTracker| | |Java|Available for Development|
+|14|Base| | |Java|Available for Development|
+|15|CacheUtilsLibrary| | |Java|Available for Development|
+|16|Sherlock| | |Java|Available for Development|
+|17|ReColor| | |Java|Available for Development|
+|18|UnifiedContactPicker| | |Java|Under Development|
+|19|FlexibleCalendar| | |Java|Under Development|
+|20|InfiniteScroll| |[InfiniteScroll](https://github.com/applibgroup/InfiniteScroll)|Java|Under Development|
+|21|multiple-media-picker| | |Java|Under Development|
+|22|ZGallery| | |Java|Under Development|
+|23|Android-SocialButtons| | |Java|Under Development|
+|24|TickSeekBar| |[TickSeekBar](https://github.com/applibgroup/TickSeekBar)|Java|Under Development|
+|25|Bluetooth-Library| | |Java|Under Development|
+|26|android-swipecards-view| | |Java|Under Development|
+|27|FastScroll-RecyclerView| | |Java|Under Development|
+|28|Custom-Calendar-View| |[Custom-Calendar-View](https://github.com/applibgroup/Custom-Calendar-View)|Java|Under Development|
+|29|view-effects| | |Java|Under Development|
+|30|Blurry| | |Java|Under Development|
+|31|HDImageView| | |Java|Under Development|
+|32|PinchToZoom| | |Java|Under Development|
+|33|Diffre| | |Java|Under Development|
+|34|MaterialFancyButtons| | |Java|Under Development|
+|35|EmojiConverter| | |Java|Under Development|
+|36|convalida| | |Java|Under Development|
+|37|valifi| | |Java|Under Development|
+|38|Card-viewFix| | |Java|Under Development|
+|39|Realm-java| | |Java|Under Development|
+|40|RxDownload| | |Java|Under Development|
+|41|slidetoact| | |Kotlin|Under Development|
+|42|SuperSLiM| | |Kotlin|Under Development|
+|43|HorizontalWheelView| | |Java|Under Development|
+|44|erchenger/SizeAdjustingTextView| | |Java|Under Development|
+|45|CircleSeekbar| | |Java|Under Development|
+|46|CalendarDateView| | |Java|Under Development|
+|47|jackpocket/android_scratchoff| | |Java|Under Development|
+|48|GuideView| | |Java|Under Development|
+|49|UniversalPickerDialog| | |Java|Under Development|
+|50|ZzHorizontalProgressBar| | |Java|Under Development|
+|51|SharpView| | |Java|Under Development|
+|52|ZBanner| | |Java|Under Development|
+|53|HeaderView| | |Java|Under Development|
+|54|GBSlideBar| | |Java|Under Development|
+|55|Prefs| | |Java|Under Development|
+|56|androidmads/SQLite2XL | | |Java|Under Development|
+|57|FrescoImageView| | |Java|Under Development|
+|58|colorpicker| | |Java|Under Development|
+|59|packagehunter| | |Java|Under Development|
+|60|Bounceview-Android| | |Java|Under Development|
+|61|Cosin| | |Java|Under Development|
+|62|FancyFacebookBadge-Android| | |Java|Under Development|
+|63|EasyMoney-Widgets| |[EasyMoney-Widgets](https://github.com/applibgroup/EasyMoney-Widgets)|Java|Under Development|
+|64|PasswordEditText| | |Java|Under Development|
+|65|ArcPageIndicator| |[ArcPageIndicator](https://github.com/applibgroup/ArcPageIndicator)|Java|Under Development|
+|66|SlideActionView| | |Java|Under Development|
+|67|emojireactionview| | |Java|Under Development|
+|68|Circular view pager| |[CircularProgressView](https://github.com/applibgroup/CircularProgressView)|Java|Under Development|
+|69|SpannableTextView| |[SpannableTextView](https://github.com/applibgroup/SpannableTextView)|Java|Development Completed|
+|70|FlexibleSearchBar| |[FlexibleSearchBar](https://github.com/applibgroup/FlexibleSearchBar)|Java|Development Completed|
+|71|DropIndicator| |[DropIndicator](https://github.com/applibgroup/DropIndicator)|Java|Development Completed|
+|72|amplify| |[amplify](https://github.com/applibgroup/amplify)|Java|Development Completed|
+|73|Signal strengths| |[Signal-strengths](https://github.com/applibgroup/Signal-strengths)|Java|Development Completed|
+|74|Instalike View| |[Instalike](https://github.com/applibgroup/Instalike)|Java|Development Completed|
+|75|Android verify| |[OhosVerify](https://github.com/applibgroup/OhosVerify)|Java|Development Completed|
+|76|indicator view| |[IndicatorView](https://github.com/applibgroup/IndicatorView)|Java|Development Completed|
+|77|CircularDialogs| |[CircularDialogs](https://github.com/applibgroup/CircularDialogs)|Java|Development Completed|
+|78|StripedProcessButton| |[StripedProcessButton](https://github.com/applibgroup/StripedProcessButton)|Java|Development Completed|
+|79|SmartyToast| |[SmartyToast](https://github.com/applibgroup/SmartyToast)|Java|Development Completed|
+|80|MaterialCalendar| |[MaterialCalendar](https://github.com/applibgroup/MaterialCalendar)|Java|Development Completed|
+|81|MayI-Java| |[MayI-Java](https://github.com/applibgroup/MayI-Java)|Java|Development Completed|
+|82|MaterialIcon| |[MaterialLetterIcon](https://github.com/applibgroup/MaterialLetterIcon)|Java|Development Completed|
+|83|expandable-recycler-view| |[expandable-recycler-view](https://github.com/applibgroup/expandable-recycler-view)|Java|Development Completed|
+|84|android-lite-go| |[ohos-lite-go](https://github.com/applibgroup/ohos-lite-go)|Java|Development Completed|
+|85|AnchorSheetBehavior| |[AnchorSheetBehavior](https://github.com/applibgroup/AnchorSheetBehavior)|Java|Development Completed|
+|86|XRadarView| |[XRadarView](https://github.com/applibgroup/XRadarView)|Java|Development Completed|
+|87|WheelPicker| |[WheelPicker](https://github.com/applibgroup/WheelPicker)|Java|Development Completed|
+|88|ImageZoom| |[ImageZoom](https://github.com/applibgroup/Imagezoom)|Java|Development Completed|
+|89|RxTuples| |[RxTuples](https://github.com/applibgroup/RxTuples)|Java|Development Completed|
