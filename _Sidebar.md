@@ -10,9 +10,9 @@
 * [Testing Guidelines](https://github.com/applibgroup/applibgroup/wiki/Testing-Guidelines)
 
 ### HarmonyOS
-* [Environment Setup](https://github.com/applibgroup/applibgroup/wiki/Harmony-OS-Environment-Setup)
-    * [DecEco Setup]()
-    * [Device/Emulator Setup]()
+* [Environment Setup](https://github.com/applibgroup/applibgroup/wiki/HMOS-Environment-Setup)
+    * [DecEco Setup](https://github.com/applibgroup/applibgroup/wiki/HMOS-Environment-Setup)
+    * [Device/Emulator Setup](https://github.com/applibgroup/applibgroup/wiki/HMOS-Environment-Setup)
     * [SonarQube for static and dynamic code check]()
 * [Next Steps](https://github.com/applibgroup/applibgroup/wiki/Next-Steps)
     * [Understanding Harmony]()
