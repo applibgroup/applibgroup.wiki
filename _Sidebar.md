@@ -11,7 +11,7 @@
 
 ### HarmonyOS
 * [Environment Setup](https://github.com/applibgroup/applibgroup/wiki/HMOS-Environment-Setup)
-    * [DecEco Setup](https://github.com/applibgroup/applibgroup/wiki/HMOS-Environment-Setup#3-deveco-studio-download)
+    * [DevEco Setup](https://github.com/applibgroup/applibgroup/wiki/HMOS-Environment-Setup#3-deveco-studio-download)
     * [Device/Emulator Setup](https://github.com/applibgroup/applibgroup/wiki/HMOS-Environment-Setup#4-hvd-manager)
     * [SonarQube for static and dynamic code check]()
 * [Next Steps](https://github.com/applibgroup/applibgroup/wiki/Next-Steps)
