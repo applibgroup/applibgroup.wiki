@@ -1,5 +1,5 @@
 
-![](https://github.com/applibgroup/Coding_guidelines/blob/main/Logo1.png)
+![](https://github.com/applibgroup/applibgroup/blob/main/image_resources/Setup_HMOS_Environment_Logo1.png)
 
 <a href="https://twitter.com/applibgroup"><img src="https://img.shields.io/twitter/follow/applibgroup?style=social"></a>
 
@@ -7,7 +7,7 @@
    
 ### 1. **How to Install and Setup DevEco Studio?** 
 
-![](https://github.com/applibgroup/Coding_guidelines/blob/main/Logo2.jpeg)
+![](https://github.com/applibgroup/applibgroup/blob/main/image_resources/Setup_HMOS_Environment_Logo2.jpeg)
 
 DevEco Studio 
 
@@ -29,7 +29,7 @@ You need to register on the Official websit[e https://developer.huawei.com/consu
 
 
 
-![](https://github.com/applibgroup/Coding_guidelines/blob/main/Logo3.jpeg)
+![](https://github.com/applibgroup/applibgroup/blob/main/image_resources/Setup_HMOS_Environment_Logo3.jpeg)
 
 Register a HUAWEI ID with your email address or mobile phone number. Depending on the registration method OTP will send on the registered mobile for the verification process. 
 
@@ -56,9 +56,9 @@ if you scroll to down in the same link you will find the below section as shown 
 
 Also for Easier reference we have copied Eco studio also in below community google drive: 
 
-https://drive.google.com/file/d/1SNhea\_KztbnWVmo1XGfrw8W1c7lcSZ77/view?usp=sharin g 
+https://drive.google.com/file/d/1SNhea_KztbnWVmo1XGfrw8W1c7lcSZ77/view?usp=sharing 
 
-![](https://github.com/applibgroup/Coding_guidelines/blob/main/Logo4.jpeg)
+![](https://github.com/applibgroup/applibgroup/blob/main/image_resources/Setup_HMOS_Environment_Logo4.jpeg)
 
 Before proceeding with installation get the Nodejs installed on your system. You can find the details of installation[ here ](https://nodejs.org/en/download/)and save the location path for future reference. 
 
@@ -77,17 +77,17 @@ Once confirmed you will get a pop as shown below and you need to click on “All
 
 
 
-![](https://github.com/applibgroup/Coding_guidelines/blob/main/Logo5.jpeg)
+![](https://github.com/applibgroup/applibgroup/blob/main/image_resources/Setup_HMOS_Environment_Logo5.jpeg)
 
  
 
-![](https://github.com/applibgroup/Coding_guidelines/blob/main/Logo6.jpeg)
+![](https://github.com/applibgroup/applibgroup/blob/main/image_resources/Setup_HMOS_Environment_Logo6.jpeg)
 
 Success Screen 
 
 Once you click on Allow and return back to your DevEco Studio you should be able to view all the virtual device as shown below. 
 
-![](https://github.com/applibgroup/Coding_guidelines/blob/main/Logo7.jpeg)
+![](https://github.com/applibgroup/applibgroup/blob/main/image_resources/Setup_HMOS_Environment_Logo7.jpeg)
 
 HVD manager 
 
@@ -101,7 +101,7 @@ In the next article will show you to create and run your first application on th
 
 Below is the glimpse of the connected device and choosing one we will be able to build the application. 
 
-![](https://github.com/applibgroup/Coding_guidelines/blob/main/Logo8.jpeg)
+![](https://github.com/applibgroup/applibgroup/blob/main/image_resources/Setup_HMOS_Environment_Logo8.jpeg)
 
 
 
