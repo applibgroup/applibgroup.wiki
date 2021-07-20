@@ -8,7 +8,7 @@ Also, you can reach on us <Info@applibgroup.dev>
 <br>
 |**Platform**|**Links**|
 | :-: | - |
-|<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Slack.png" width="150" height="75">|*Group:* <http://applibgroup.slack.com><br><br>*Channel:* <https://app.slack.com/client/T01JNKB67NY/C01JGEGP8AE>|
+|<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Slack.png" width="150" height="75">|*Group:* <http://applibgroup.slack.com><br><br>*Joining:* <https://join.slack.com/t/applibgroup/shared_invite/zt-n5yze4r7-xnwOeUv07Lw9rYMFHRSCjw><br><br>*Channel:* <https://app.slack.com/client/T01JNKB67NY/C01JGEGP8AE>|
 |<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Meetup.png" width="150" height="75">|*Profile*: <https://www.meetup.com/members/322824948/><br><br>*Group:* <https://www.meetup.com/application-library-engineering-group/>|
 |<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Youtube.png" width="150" height="60">|<https://www.youtube.com/channel/UCbHrg3UTvtODxF-mEQMpfFQ>|
 |<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Linkedin.png" width="150">|*Profile*: <https://www.linkedin.com/in/application-library-engineering-group-0115b7202/><br><br>*Group:* <https://www.linkedin.com/groups/9012715/>|
