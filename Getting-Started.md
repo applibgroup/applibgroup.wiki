@@ -2,13 +2,13 @@ Welcome!
 
 ***Application library Engineering group*** is an open source platform aimed at building more reusable components such as libraries in order to optimize code and fast track application development on multiple platforms.
 
-**Vision:**
-<br>World Innovative open community to fast-track application development by creating Reusable building blocks (Design to Deployment) and Applications across multiple connected platforms.
+## Vision:
+World Innovative open community to fast-track application development by creating Reusable building blocks (Design to Deployment) and Applications across multiple connected platforms.
 
-**Mission:**
-<br>“Application Library Engineering Group” Initiative is to bring industry experts, top universities and young developers from across the world to innovate open source reusable components, which can be made available to a large developer community.
+## Mission:
+“Application Library Engineering Group” Initiative is to bring industry experts, top universities and young developers from across the world to innovate open source reusable components, which can be made available to a large developer community.
 
-**Our documentation consist below contents:**
+## Our documentation consist below contents:
 > 1. [Code of conduct](https://github.com/applibgroup/applibgroup/wiki/Code-of-Conduct)
 > 1. [Communication Channels](https://github.com/applibgroup/applibgroup/wiki/Communication-Channels)
 > 1. [Current Project status and links](https://github.com/applibgroup/applibgroup/wiki/Current-Project-status-and-links)
@@ -19,7 +19,7 @@ Welcome!
 > 1. [HMOS Environment setup guide](https://github.com/applibgroup/applibgroup/wiki/HMOS-Environment-Setup)
 > 1. [Release to HPM](https://github.com/applibgroup/applibgroup/wiki/Release-to-HPM)
 
-**Partner Companies:**
+## Partners:
 <br>
-*[HUAWEI](https://www.huawei.com/)
+<a href="https://www.huawei.com/"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Getting_Started_HUAWEI.png"></a>
 *[WIPRO](
