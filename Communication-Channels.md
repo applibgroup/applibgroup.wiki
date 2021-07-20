@@ -8,10 +8,10 @@ Also, you can reach on us <Info@applibgroup.dev>
 <br>
 |**Platform**|**Links**|
 | :-: | - |
-|**Slack**|*Group:* <http://applibgroup.slack.com><br>*Channel:* <https://app.slack.com/client/T01JNKB67NY/C01JGEGP8AE>|
-|**Meetup**|*Profile*: <https://www.meetup.com/members/322824948/><br>*Group:* <https://www.meetup.com/application-library-engineering-group/>|
-|**YouTube**|<https://www.youtube.com/channel/UCbHrg3UTvtODxF-mEQMpfFQ>|
-|**LinkedIn**|*Profile*: <https://www.linkedin.com/in/application-library-engineering-group-0115b7202/><br>*Group:* <https://www.linkedin.com/groups/9012715/>|
-|**Medium**|<https://medium.com/@applibgroup>|
-|**Twitter**|<https://twitter.com/applibgroup>|
-|**Facebook**|*Page*: <https://www.facebook.com/Application-Library-Engineering-Group-101182928663338><br>*Group:* [https://www.facebook.com/groups/816825212509331](https://www.facebook.com/groups/816825212509331)<br>*Account*: <https://www.facebook.com/applicationlibrary.engineeringgroup/>|
+|<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Slack.png" width="150" height="75">|*Group:* <http://applibgroup.slack.com><br><br>*Channel:* <https://app.slack.com/client/T01JNKB67NY/C01JGEGP8AE>|
+|<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Meetup.png" width="150" height="75">|*Profile*: <https://www.meetup.com/members/322824948/><br><br>*Group:* <https://www.meetup.com/application-library-engineering-group/>|
+|<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Youtube.png" width="150" height="60">|<https://www.youtube.com/channel/UCbHrg3UTvtODxF-mEQMpfFQ>|
+|<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Linkedin.png" width="150">|*Profile*: <https://www.linkedin.com/in/application-library-engineering-group-0115b7202/><br><br>*Group:* <https://www.linkedin.com/groups/9012715/>|
+|<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Medium.png" width="150">|<https://medium.com/@applibgroup>|
+|<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Twitter.png" width="150" height="75">|<https://twitter.com/applibgroup>|
+|<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Facebook.png" width="150">|*Page*: <https://www.facebook.com/Application-Library-Engineering-Group-101182928663338><br>*Group:* [https://www.facebook.com/groups/816825212509331](https://www.facebook.com/groups/816825212509331)<br>*Account*: <https://www.facebook.com/applicationlibrary.engineeringgroup/>|
