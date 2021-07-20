@@ -18,3 +18,8 @@ Welcome!
 > 1. [Testing Guidelines](https://github.com/applibgroup/applibgroup/wiki/Testing-Guidelines)
 > 1. [HMOS Environment setup guide](https://github.com/applibgroup/applibgroup/wiki/HMOS-Environment-Setup)
 > 1. [Release to HPM](https://github.com/applibgroup/applibgroup/wiki/Release-to-HPM)
+
+**Partner Companies:**
+<br>
+*[HUAWEI](https://www.huawei.com/)
+*[WIPRO](
