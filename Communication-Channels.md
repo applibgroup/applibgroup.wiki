@@ -1,13 +1,11 @@
 Below are the ways you can reach us on Queries and support on project we host on Github.
 
-**Join the community communication tool Slack:**
-
-<https://join.slack.com/t/applibgroup/shared_invite/zt-n5yze4r7-xnwOeUv07Lw9rYMFHRSCjw> 
-
+***Join the community communication tool Slack:***<br><https://join.slack.com/t/applibgroup/shared_invite/zt-n5yze4r7-xnwOeUv07Lw9rYMFHRSCjw> 
+<br><br>
 Also, you can reach on us <Info@applibgroup.dev>
-
-**Join our social media handles to get the latest update about the Applib community.**
-
+<br><br>
+***Join our social media handles to get the latest update about the Applib community.***
+<br>
 |**Platform**|**Links**|
 | :-: | - |
 |**Slack**|*Group:* <http://applibgroup.slack.com><br>*Channel:* <https://app.slack.com/client/T01JNKB67NY/C01JGEGP8AE>|
