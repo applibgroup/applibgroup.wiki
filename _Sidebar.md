@@ -17,6 +17,7 @@
 * [Next Steps](https://github.com/applibgroup/applibgroup/wiki/Next-Steps)
     * [Understanding Harmony]()
     * [Library development for Harmony](https://github.com/applibgroup/applibgroup/wiki/Library-development-for-Harmony)
+    * [Android to HMOS API Mapping]((https://github.com/applibgroup/applibgroup/blob/main/Excel_resource/Android-Ohos-Mapping.xlsx))
     * [Testing](https://github.com/applibgroup/applibgroup/wiki/Library-development-for-Harmony#test-the-developed-harmonyos-library)
     * [Code Push Checklist]()
     * [Version TAG and Release]()
