@@ -197,7 +197,7 @@ For example :
 
 Further details about each of these classes can be referred from the API docs which has more detailed explanation about the methods available in each of them.
 
-Also you can refer [Android to HMOS API Mapping Table](https://github.com/applibgroup/applibgroup/blob/main/Excel_resource/Android-Ohos-Mapping.xlsx) to map API of Android with respect to HMOS API.
+### Also you can refer [Android to HMOS API Mapping Table](https://github.com/applibgroup/applibgroup/blob/main/Excel_resource/Android-Ohos-Mapping.xlsx) to map API of Android with respect to HMOS API.
 
 **Tools->SDK Manager-> Go to HarmonyOS SDK Location path/java/"version"/docs/default/index.html**
 
