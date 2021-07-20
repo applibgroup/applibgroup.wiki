@@ -46,19 +46,20 @@ After 2 working days you should receive the verification, if not you contact the
 
 ### 3. **DevEco Studio Download** 
 
-Browse through the below link and this will land to the official DevEco Studio 2.0 page in which you can download the package. 
+Browse through the below link and this will land to the official DevEco Studio 2.1 page in which you can download the package. 
 
-[**HUAWEI DevEco Studio-**华为鸿蒙**HarmonyOS**应用开发** ](https://developer.harmonyos.com/cn/develop/deveco-studio)
+[**HUAWEI DevEco Studio - Huawei HarmonyOS application development** ](https://developer.harmonyos.com/en/develop/deveco-studio)
 
-[*HUAWEI DevEco Studio*是面向华为终端全场景多设备的一站式分布式应用开发平台，支持分 布式多端开发、调测、模拟仿真等；为开发者提供工程模板创建、开发、编译、调试、发布 等*E2E*的*HarmonyOS*应用开发服务。*HUAWEI…*developer.harmonyos.com ](https://developer.harmonyos.com/cn/develop/deveco-studio)
+HUAWEI DevEco Studio is a one-stop distributed application development platform for Huawei's terminal full-scenarios and multiple devices. It supports distributed multi-terminal development, commissioning, simulation, etc.; it provides developers with project template creation, development, compilation, debugging, and release E2E's HarmonyOS application development service. 
 
 if you scroll to down in the same link you will find the below section as shown in the below screenshot. Please click corresponding download link. 
+![](https://github.com/applibgroup/applibgroup/blob/main/image_resources/Setup_HMOS_Environment_Logo4.PNG)
 
 Also for Easier reference we have copied Eco studio also in below community google drive: 
 
 https://drive.google.com/file/d/1SNhea_KztbnWVmo1XGfrw8W1c7lcSZ77/view?usp=sharing 
 
-![](https://github.com/applibgroup/applibgroup/blob/main/image_resources/Setup_HMOS_Environment_Logo4.jpeg)
+
 
 Before proceeding with installation get the Nodejs installed on your system. You can find the details of installation[ here ](https://nodejs.org/en/download/)and save the location path for future reference. 
 
