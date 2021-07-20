@@ -45,7 +45,8 @@ We have seen the in-detail architecture of various platforms and now let’s kno
 1. HarmonyOS focuses on their one single individual service logic, and it will allow its service to work on all sorts of devices available within the same operating system. The single code will run on different devices, delivering the same collaborative experience seamlessly without separate specific coding.
 1. HarmonyOS features have been enhanced to the best level possible to offer high-end security and low latency.
 
-In depth view of developing library for HarmonyOS![](https://github.com/applibgroup/applibgroup/blob/main/image_resources/HMOS_LIB_PORT_GUIDE3.png)
+### In depth view of developing library for HarmonyOS
+![](https://github.com/applibgroup/applibgroup/blob/main/image_resources/HMOS_LIB_PORT_GUIDE3.png)
 
 
 
