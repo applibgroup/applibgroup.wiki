@@ -1,1 +1,19 @@
-Communication Channels
+Below are the ways you can reach us on Queries and support on project we host on Github.
+
+**Join the community communication tool Slack:**
+
+<https://join.slack.com/t/applibgroup/shared_invite/zt-n5yze4r7-xnwOeUv07Lw9rYMFHRSCjw> 
+
+Also, you can reach on us <Info@applibgroup.dev>
+
+**Join our social media handles to get the latest update about the Applib community.**
+
+|**Platform**|**Links**|
+| :-: | - |
+|**Slack**|*Group:* <http://applibgroup.slack.com><br>*Channel:* <https://app.slack.com/client/T01JNKB67NY/C01JGEGP8AE>|
+|**Meetup**|*Profile*: <https://www.meetup.com/members/322824948/><br>*Group:* <https://www.meetup.com/application-library-engineering-group/>|
+|**YouTube**|<https://www.youtube.com/channel/UCbHrg3UTvtODxF-mEQMpfFQ>|
+|**LinkedIn**|*Profile*: <https://www.linkedin.com/in/application-library-engineering-group-0115b7202/><br>*Group:* <https://www.linkedin.com/groups/9012715/>|
+|**Medium**|<https://medium.com/@applibgroup>|
+|**Twitter**|<https://twitter.com/applibgroup>|
+|**Facebook**|*Page*: <https://www.facebook.com/Application-Library-Engineering-Group-101182928663338><br>*Group:* [https://www.facebook.com/groups/816825212509331](https://www.facebook.com/groups/816825212509331)<br>*Account*: <https://www.facebook.com/applicationlibrary.engineeringgroup/>|
