@@ -19,11 +19,11 @@
 |17|HorizontalPicker| | |Java|Available for Development|
 |18|UnifiedContactPicker|Layout| |Java|Under Development|
 |19|FlexibleCalendar|UI| |Java|Under Development|
-|20|InfiniteScroll| |[InfiniteScroll](https://github.com/applibgroup/InfiniteScroll)|Java|Under Development|
+|20|InfiniteScroll|Functional|[InfiniteScroll](https://github.com/applibgroup/InfiniteScroll)|Java|Under Development|
 |21|multiple-media-picker| | |Java|Under Development|
 |22|ZGallery| | |Java|Under Development|
 |23|Android-SocialButtons| | |Java|Under Development|
-|24|TickSeekBar| |[TickSeekBar](https://github.com/applibgroup/TickSeekBar)|Java|Under Development|
+|24|TickSeekBar|Animation|[TickSeekBar](https://github.com/applibgroup/TickSeekBar)|Java|Under Development|
 |25|Bluetooth-Library| | |Java|Under Development|
 |26|android-swipecards-view| | |Java|Under Development|
 |27|FastScroll-RecyclerView| | |Java|Under Development|
@@ -53,13 +53,13 @@
 |51|SharpView| | |Java|Under Development|
 |52|ZBanner| | |Java|Under Development|
 |53|HeaderView| | |Java|Under Development|
-|54|GBSlideBar| | |Java|Under Development|
+|54|GBSlideBar|Animation| |Java|Under Development|
 |55|Prefs| | |Java|Under Development|
 |56|androidmads/SQLite2XL | | |Java|Under Development|
 |57|FrescoImageView| | |Java|Under Development|
 |58|colorpicker| | |Java|Under Development|
 |59|packagehunter| | |Java|Under Development|
-|60|Bounceview-Android| | |Java|Under Development|
+|60|Bounceview-Android|Animation| |Java|Under Development|
 |61|Cosin| | |Java|Under Development|
 |62|FancyFacebookBadge-Android| | |Java|Under Development|
 |63|EasyMoney-Widgets| |[EasyMoney-Widgets](https://github.com/applibgroup/EasyMoney-Widgets)|Java|Under Development|
@@ -70,7 +70,7 @@
 |68|Circular view pager| |[CircularProgressView](https://github.com/applibgroup/CircularProgressView)|Java|Under Development|
 |69|SpannableTextView| |[SpannableTextView](https://github.com/applibgroup/SpannableTextView)|Java|Development Completed|
 |70|FlexibleSearchBar| |[FlexibleSearchBar](https://github.com/applibgroup/FlexibleSearchBar)|Java|Development Completed|
-|71|DropIndicator| |[DropIndicator](https://github.com/applibgroup/DropIndicator)|Java|Development Completed|
+|71|DropIndicator|Animation|[DropIndicator](https://github.com/applibgroup/DropIndicator)|Java|Development Completed|
 |72|amplify| |[amplify](https://github.com/applibgroup/amplify)|Java|Development Completed|
 |73|Signal strengths| |[Signal-strengths](https://github.com/applibgroup/Signal-strengths)|Java|Development Completed|
 |74|Instalike View| |[Instalike](https://github.com/applibgroup/Instalike)|Java|Development Completed|
@@ -78,7 +78,7 @@
 |76|indicator view| |[IndicatorView](https://github.com/applibgroup/IndicatorView)|Java|Development Completed|
 |77|CircularDialogs| |[CircularDialogs](https://github.com/applibgroup/CircularDialogs)|Java|Development Completed|
 |78|StripedProcessButton| |[StripedProcessButton](https://github.com/applibgroup/StripedProcessButton)|Java|Development Completed|
-|79|SmartyToast| |[SmartyToast](https://github.com/applibgroup/SmartyToast)|Java|Development Completed|
+|79|SmartyToast|Animation|[SmartyToast](https://github.com/applibgroup/SmartyToast)|Java|Development Completed|
 |80|MaterialCalendar| |[MaterialCalendar](https://github.com/applibgroup/MaterialCalendar)|Java|Development Completed|
 |81|MayI-Java| |[MayI-Java](https://github.com/applibgroup/MayI-Java)|Java|Development Completed|
 |82|MaterialIcon| |[MaterialLetterIcon](https://github.com/applibgroup/MaterialLetterIcon)|Java|Development Completed|
