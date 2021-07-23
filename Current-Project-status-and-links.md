@@ -16,16 +16,16 @@
 |14|CacheUtilsLibrary|Functional| |Java|Available for Development|
 |15|Sherlock|Functional| |Java|Available for Development|
 |16|ReColor|Animation| |Java|Available for Development|
-|17|HorizontalPicker| | |Java|Available for Development|
+|17|HorizontalPicker|Layout| |Java|Under Development|
 |18|UnifiedContactPicker|Layout| |Java|Under Development|
 |19|FlexibleCalendar|UI| |Java|Under Development|
 |20|InfiniteScroll|Functional|[InfiniteScroll](https://github.com/applibgroup/InfiniteScroll)|Java|Under Development|
 |21|multiple-media-picker|Functional| |Java|Under Development|
-|22|ZGallery| | |Java|Under Development|
+|22|ZGallery|Layout| |Java|Under Development|
 |23|Android-SocialButtons| | |Java|Under Development|
 |24|TickSeekBar|Animation|[TickSeekBar](https://github.com/applibgroup/TickSeekBar)|Java|Under Development|
 |25|Bluetooth-Library|Connectivity| |Java|Under Development|
-|26|android-swipecards-view|Functional| |Java|Under Development|
+|26|android-swipecards-view|Layout| |Java|Under Development|
 |27|FastScroll-RecyclerView| | |Java|Under Development|
 |28|Custom-Calendar-View| |[Custom-Calendar-View](https://github.com/applibgroup/Custom-Calendar-View)|Java|Under Development|
 |29|view-effects| | |Java|Under Development|
@@ -37,7 +37,7 @@
 |35|EmojiConverter|Functional| |Java|Under Development|
 |36|convalida| | |Java|Under Development|
 |37|valifi|Form validation| |Java|Under Development|
-|38|Card-viewFix| | |Java|Under Development|
+|38|Card-viewFix|Layout| |Java|Under Development|
 |39|Realm-java|Database| |Java|Under Development|
 |40|RxDownload|Tool| |Java|Under Development|
 |41|slidetoact| | |Kotlin|Under Development|
@@ -48,7 +48,7 @@
 |46|CalendarDateView| | |Java|Under Development|
 |47|jackpocket/android_scratchoff| | |Java|Under Development|
 |48|GuideView| | |Java|Under Development|
-|49|UniversalPickerDialog| | |Java|Under Development|
+|49|UniversalPickerDialog|Layout| |Java|Under Development|
 |50|ZzHorizontalProgressBar| | |Java|Under Development|
 |51|SharpView| | |Java|Under Development|
 |52|ZBanner| | |Java|Under Development|
@@ -69,7 +69,7 @@
 |67|emojireactionview| | |Java|Under Development|
 |68|Circular view pager| |[CircularProgressView](https://github.com/applibgroup/CircularProgressView)|Java|Under Development|
 |69|SpannableTextView|Functional|[SpannableTextView](https://github.com/applibgroup/SpannableTextView)|Java|Development Completed|
-|70|FlexibleSearchBar| |[FlexibleSearchBar](https://github.com/applibgroup/FlexibleSearchBar)|Java|Development Completed|
+|70|FlexibleSearchBar|Layout|[FlexibleSearchBar](https://github.com/applibgroup/FlexibleSearchBar)|Java|Development Completed|
 |71|DropIndicator|Animation|[DropIndicator](https://github.com/applibgroup/DropIndicator)|Java|Development Completed|
 |72|amplify|Functional|[amplify](https://github.com/applibgroup/amplify)|Java|Development Completed|
 |73|Signal strengths|Connectivity|[Signal-strengths](https://github.com/applibgroup/Signal-strengths)|Java|Development Completed|
@@ -84,7 +84,7 @@
 |82|MaterialIcon| |[MaterialLetterIcon](https://github.com/applibgroup/MaterialLetterIcon)|Java|Development Completed|
 |83|expandable-recycler-view| |[expandable-recycler-view](https://github.com/applibgroup/expandable-recycler-view)|Java|Development Completed|
 |84|android-lite-go|Functional|[ohos-lite-go](https://github.com/applibgroup/ohos-lite-go)|Java|Development Completed|
-|85|AnchorSheetBehavior| |[AnchorSheetBehavior](https://github.com/applibgroup/AnchorSheetBehavior)|Java|Development Completed|
+|85|AnchorSheetBehavior|Layout|[AnchorSheetBehavior](https://github.com/applibgroup/AnchorSheetBehavior)|Java|Development Completed|
 |86|XRadarView| |[XRadarView](https://github.com/applibgroup/XRadarView)|Java|Development Completed|
 |87|WheelPicker| |[WheelPicker](https://github.com/applibgroup/WheelPicker)|Java|Development Completed|
 |88|ImageZoom|Functional|[ImageZoom](https://github.com/applibgroup/Imagezoom)|Java|Development Completed|
