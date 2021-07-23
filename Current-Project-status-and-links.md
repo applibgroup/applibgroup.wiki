@@ -24,7 +24,7 @@
 |22|ZGallery| | |Java|Under Development|
 |23|Android-SocialButtons| | |Java|Under Development|
 |24|TickSeekBar|Animation|[TickSeekBar](https://github.com/applibgroup/TickSeekBar)|Java|Under Development|
-|25|Bluetooth-Library| | |Java|Under Development|
+|25|Bluetooth-Library|Connectivity| |Java|Under Development|
 |26|android-swipecards-view| | |Java|Under Development|
 |27|FastScroll-RecyclerView| | |Java|Under Development|
 |28|Custom-Calendar-View| |[Custom-Calendar-View](https://github.com/applibgroup/Custom-Calendar-View)|Java|Under Development|
@@ -72,7 +72,7 @@
 |70|FlexibleSearchBar| |[FlexibleSearchBar](https://github.com/applibgroup/FlexibleSearchBar)|Java|Development Completed|
 |71|DropIndicator|Animation|[DropIndicator](https://github.com/applibgroup/DropIndicator)|Java|Development Completed|
 |72|amplify| |[amplify](https://github.com/applibgroup/amplify)|Java|Development Completed|
-|73|Signal strengths| |[Signal-strengths](https://github.com/applibgroup/Signal-strengths)|Java|Development Completed|
+|73|Signal strengths|Connectivity|[Signal-strengths](https://github.com/applibgroup/Signal-strengths)|Java|Development Completed|
 |74|Instalike View| |[Instalike](https://github.com/applibgroup/Instalike)|Java|Development Completed|
 |75|Android verify| |[OhosVerify](https://github.com/applibgroup/OhosVerify)|Java|Development Completed|
 |76|indicator view| |[IndicatorView](https://github.com/applibgroup/IndicatorView)|Java|Development Completed|
