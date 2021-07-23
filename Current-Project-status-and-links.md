@@ -22,12 +22,12 @@
 |20|InfiniteScroll|Functional|[InfiniteScroll](https://github.com/applibgroup/InfiniteScroll)|Java|Under Development|
 |21|multiple-media-picker|Functional| |Java|Under Development|
 |22|ZGallery|Layout| |Java|Under Development|
-|23|Android-SocialButtons| | |Java|Under Development|
+|23|Android-SocialButtons|UI| |Java|Under Development|
 |24|TickSeekBar|Animation|[TickSeekBar](https://github.com/applibgroup/TickSeekBar)|Java|Under Development|
 |25|Bluetooth-Library|Connectivity| |Java|Under Development|
 |26|android-swipecards-view|Layout| |Java|Under Development|
 |27|FastScroll-RecyclerView|UI| |Java|Under Development|
-|28|Custom-Calendar-View| |[Custom-Calendar-View](https://github.com/applibgroup/Custom-Calendar-View)|Java|Under Development|
+|28|Custom-Calendar-View|UI|[Custom-Calendar-View](https://github.com/applibgroup/Custom-Calendar-View)|Java|Under Development|
 |29|view-effects|UI| |Java|Under Development|
 |30|Blurry|Functional| |Java|Under Development|
 |31|HDImageView|UI| |Java|Under Development|
