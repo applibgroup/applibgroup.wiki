@@ -1,22 +1,22 @@
 |SN|Library Name|Type of library|Github Link|Language|Status|
-|:-:|-|-|:-:|:-:|:-:|
-|1|Richbuttons| | |Java|Available for Development|
-|2|HorizontalPicker| | |Java|Available for Development|
-|3|croperino| | |Java|Available for Development|
-|4|flexadapter| | |Kotlin|Available for Development|
-|5|PickPhotoSample| | |Kotlin|Available for Development|
-|6|lufficc/StateLayout| | |Java|Available for Development|
-|7|StateManager| | |Java|Available for Development|
-|8|KitKatEmoji| | |Java|Available for Development|
-|9|TypefaceHelper| | |Java|Available for Development|
-|10|Forcelayout| | |Java|Available for Development|
-|11|HijriDatePicker| | |Java|Available for Development|
-|12|TextWithImageDrawable| | |Java|Available for Development|
-|13|AppCrashTracker| | |Java|Available for Development|
-|14|Base| | |Java|Available for Development|
-|15|CacheUtilsLibrary| | |Java|Available for Development|
-|16|Sherlock| | |Java|Available for Development|
-|17|ReColor| | |Java|Available for Development|
+|:-:|-|:-:|:-:|:-:|:-:|
+|1|Richbuttons|UI| |Java|Available for Development|
+|2|croperino|Functional| |Java|Available for Development|
+|3|flexadapter|Layout| |Kotlin|Available for Development|
+|4|PickPhotoSample|Functional| |Kotlin|Available for Development|
+|5|lufficc/StateLayout|Layout| |Java|Available for Development|
+|6|StateManager|Functional| |Java|Available for Development|
+|7|KitKatEmoji|Functional| |Java|Available for Development|
+|8|TypefaceHelper|Functional| |Java|Available for Development|
+|9|Forcelayout|UI| |Java|Available for Development|
+|10|HijriDatePicker|Layout| |Java|Available for Development|
+|11|TextWithImageDrawable|Layout| |Java|Available for Development|
+|12|AppCrashTracker|Functional| |Java|Available for Development|
+|13|Base|Layout| |Java|Available for Development|
+|14|CacheUtilsLibrary|Functional| |Java|Available for Development|
+|15|Sherlock|Functional| |Java|Available for Development|
+|16|ReColor|Animation| |Java|Available for Development|
+|17|HorizontalPicker| | |Java|Available for Development|
 |18|UnifiedContactPicker| | |Java|Under Development|
 |19|FlexibleCalendar| | |Java|Under Development|
 |20|InfiniteScroll| |[InfiniteScroll](https://github.com/applibgroup/InfiniteScroll)|Java|Under Development|
