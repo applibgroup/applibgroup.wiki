@@ -17,8 +17,8 @@
 |15|Sherlock|Functional| |Java|Available for Development|
 |16|ReColor|Animation| |Java|Available for Development|
 |17|HorizontalPicker| | |Java|Available for Development|
-|18|UnifiedContactPicker| | |Java|Under Development|
-|19|FlexibleCalendar| | |Java|Under Development|
+|18|UnifiedContactPicker|Layout| |Java|Under Development|
+|19|FlexibleCalendar|UI| |Java|Under Development|
 |20|InfiniteScroll| |[InfiniteScroll](https://github.com/applibgroup/InfiniteScroll)|Java|Under Development|
 |21|multiple-media-picker| | |Java|Under Development|
 |22|ZGallery| | |Java|Under Development|
