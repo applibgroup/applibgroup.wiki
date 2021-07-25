@@ -7,7 +7,6 @@
 * [Contributing Guidelines](https://github.com/applibgroup/applibgroup/wiki/Contributing-Guidelines)
 * [Developer Self-Check](https://github.com/applibgroup/applibgroup/wiki/Developer-Self-Check)
 * [Reviewer Checklist](https://github.com/applibgroup/applibgroup/wiki/Reviewer-Checklist)
-* [Testing Guidelines](https://github.com/applibgroup/applibgroup/wiki/Testing-Guidelines)
 
 ### HarmonyOS
 * [Environment Setup](https://github.com/applibgroup/applibgroup/wiki/HMOS-Environment-Setup)
