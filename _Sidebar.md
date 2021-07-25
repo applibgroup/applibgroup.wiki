@@ -30,5 +30,5 @@
     * [Library development queries]()
 
 ### Android
-* [Environment Setup](https://github.com/applibgroup/applibgroup/wiki/Android-Environment-Setup)
+* [Android-Training](https://github.com/applibgroup/applibgroup/wiki/Android-Training--For-beginners)
 
