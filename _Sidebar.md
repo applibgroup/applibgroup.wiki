@@ -8,13 +8,12 @@
 * [Contributing Guidelines](https://github.com/applibgroup/applibgroup/wiki/Contributing-Guidelines)
 * [Developer Self-Check](https://github.com/applibgroup/applibgroup/wiki/Developer-Self-Check)
 * [Reviewer Checklist](https://github.com/applibgroup/applibgroup/wiki/Reviewer-Checklist)
+* [SonarQube for static and dynamic code check]()
 
 ### HarmonyOS
 * [Environment Setup](https://github.com/applibgroup/applibgroup/wiki/HMOS-Environment-Setup)
     * [DevEco Setup](https://github.com/applibgroup/applibgroup/wiki/HMOS-Environment-Setup#3-deveco-studio-download)
     * [Device/Emulator Setup](https://github.com/applibgroup/applibgroup/wiki/HMOS-Environment-Setup#4-hvd-manager)
-    * [SonarQube for static and dynamic code check]()
-* [Next Steps](https://github.com/applibgroup/applibgroup/wiki/Next-Steps)
     * [Understanding Harmony]()
     * [Library development for Harmony](https://github.com/applibgroup/applibgroup/wiki/Library-development-for-Harmony)
     * [Android to HMOS API Mapping](https://github.com/applibgroup/applibgroup/wiki/Library-development-for-Harmony#also-you-can-refer-android-to-hmos-api-mapping-table-to-map-api-of-android-with-respect-to-hmos-api)
