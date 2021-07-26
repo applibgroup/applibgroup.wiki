@@ -1,5 +1,5 @@
 ## Overview
-### Applibgroup encourages development of key and effective functionalities in the mobile application development space for Android and Harmony Ecosystems.
+#### Applibgroup encourages development of key and effective functionalities in the mobile application development space for Android and Harmony Ecosystems.
 
 This Wiki provides information from where to get started and how to contribute in this community.
 ## Step 1: Joining the community
@@ -26,7 +26,11 @@ Before further steps we can also check and confirm Applibgroup's [Contribution g
 ## Step5: Library development
 Every platform and language will set [guidelines](https://github.com/applibgroup/applibgroup/wiki/Library-development-for-Harmony) on how we should develop libraries for the eco-system.
 Since HarmonyOS is closely associated or compared to Android platform a [mapping](https://github.com/applibgroup/applibgroup/blob/main/Excel_resource/Android-Ohos-Mapping.xlsx) in API has been made available
+UT, sample application quality
 
 ## Step6: Raising pull request
 
+## step7: Releasing version
+
+# Step8: What Next
 
