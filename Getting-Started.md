@@ -1,4 +1,3 @@
-# Getting Started - Library Development in Applibgroup
 ## Overview
 ### Applibgroup encourages in developing key and effective functionalities in the mobile application development space for Android and Harmony Ecosystems.
 
