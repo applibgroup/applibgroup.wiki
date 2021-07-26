@@ -11,8 +11,8 @@
 * [SonarQube for static and dynamic code check]()
 
 ### HarmonyOS
-* [Environment Setup](https://github.com/applibgroup/applibgroup/wiki/HMOS-Environment-Setup)
-    * [DevEco Setup](https://github.com/applibgroup/applibgroup/wiki/HMOS-Environment-Setup#3-deveco-studio-download)
+* [Environment Setup](https://github.com/applibgroup/applibgroup/wiki/Harmony-OS-Environment-Setup)
+    * [DevEco Setup](https://github.com/applibgroup/applibgroup/wiki/Harmony-OS-Environment-Setup#3-deveco-studio-download)
     * [Device/Emulator Setup](https://github.com/applibgroup/applibgroup/wiki/HMOS-Environment-Setup#4-hvd-manager)
     * [Understanding Harmony]()
     * [Library development for Harmony](https://github.com/applibgroup/applibgroup/wiki/Library-development-for-Harmony)
