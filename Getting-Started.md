@@ -4,7 +4,7 @@
 ## Step 1: Joining the community
 One of the important aspect of openSource community is communication & you can contact us [through many channels](https://github.com/applibgroup/applibgroup/wiki/Communication-Channels)
 
-To know more about the importance of libraries in any eco system we have collected some [wonderful articles](https://github.com/applibgroup/applibgroup/wiki/Importance-of-libraries) which will help you set the direction right.
+To know more about the [importance of libraries](https://github.com/applibgroup/applibgroup/wiki/Importance-of-libraries) in any eco system we have collected some wonderful articles which will help you set the direction right.
 
 ## Step2: Selecting platform [HarmonyOS]
 Before starting library development we need to know more about the platform we are working the feature available on it. let's how we setup and start developing on HarmonyOS
