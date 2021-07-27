@@ -13,7 +13,7 @@ Before starting library development we need to know more about the platform we a
 * [Device/Emulator Setup](https://github.com/applibgroup/applibgroup/wiki/HMOS-Environment-Setup#4-hvd-manager)
 
 ## Step3: Understanding platform [HarmonyOS] 
-We created a video series to aid the developer curious about writing [HarmonyOS Application](https://www.youtube.com/channel/UCbHrg3UTvtODxF-mEQMpfFQ/videos). 
+We created a video series to aid the developer curious about writing [HarmonyOS Application](https://www.youtube.com/watch?v=3eKRDTPaOzk&list=PLRrqeu3aCzBuyB0Fa8BS7DrVs_IeD9hO3). 
 
 Along with these the following Wiki pages will help you understand the platform faster
 * [Understanding Harmony](https://github.com/applibgroup/applibgroup/wiki/Android-Training--For-beginners)
