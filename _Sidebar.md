@@ -12,7 +12,7 @@
 
 ### HarmonyOS
 * Development Flow
-    * [Download & Install](https://github.com/applibgroup/applibgroup/wiki/Harmony-OS-Environment-Setup)
+    * [Download & Install IDE](https://github.com/applibgroup/applibgroup/wiki/Harmony-OS-Environment-Setup)
     * [DevEco Setup](https://github.com/applibgroup/applibgroup/wiki/Harmony-OS-Environment-Setup#3-deveco-studio-download)
     * [Device/Emulator Setup](https://github.com/applibgroup/applibgroup/wiki/HMOS-Environment-Setup#4-hvd-manager)
     * [Understanding HarmonyOS](https://github.com/applibgroup/applibgroup/wiki/HarmonyOS-Development)
