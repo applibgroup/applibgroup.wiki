@@ -6,10 +6,10 @@ One of the important aspect of openSource community is communication & you can c
 
 To know more about the [importance of libraries](https://github.com/applibgroup/applibgroup/wiki/Importance-of-libraries) in any eco system we have collected some wonderful articles which will help you set the direction right.
 
-## Step2: Selecting platform [HarmonyOS]
-Before starting library development we need to know more about the platform we are working the feature available on it. let's how we setup and start developing on HarmonyOS
-* [Download & Install](https://github.com/applibgroup/applibgroup/wiki/Harmony-OS-Environment-Setup)
-* [DevEco Setup](https://github.com/applibgroup/applibgroup/wiki/Harmony-OS-Environment-Setup#3-deveco-studio-download)
+## Step2: Environment setup [HarmonyOS]
+Before starting library/application development we need to know more about the platform we are working the feature available on it. let's how we setup and start developing on HarmonyOS
+* [Download & Install IDE/SDK ](https://github.com/applibgroup/applibgroup/wiki/Harmony-OS-Environment-Setup)
+* [DevEco Studio Setup](https://github.com/applibgroup/applibgroup/wiki/Harmony-OS-Environment-Setup#3-deveco-studio-download)
 * [Device/Emulator Setup](https://github.com/applibgroup/applibgroup/wiki/HMOS-Environment-Setup#4-hvd-manager)
 
 ## Step3: Understanding platform [HarmonyOS] 
