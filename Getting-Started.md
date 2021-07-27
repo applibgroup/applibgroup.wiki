@@ -7,7 +7,7 @@ One of the important aspect of openSource community is communication & you can c
 To know more about the [importance of libraries](https://github.com/applibgroup/applibgroup/wiki/Importance-of-libraries) in any eco system we have collected some wonderful articles which will help you set the direction right.
 
 ## Step2: Environment setup [HarmonyOS]
-Before starting library/application development we need to know more about the platform we are working the feature available on it. let's how we setup and start developing on HarmonyOS
+Let's start by setting up the development environment and start developing applications.
 * [Download & Install IDE/SDK ](https://github.com/applibgroup/applibgroup/wiki/Harmony-OS-Environment-Setup)
 * [DevEco Studio Setup](https://github.com/applibgroup/applibgroup/wiki/Harmony-OS-Environment-Setup#3-deveco-studio-download)
 * [Device/Emulator Setup](https://github.com/applibgroup/applibgroup/wiki/HMOS-Environment-Setup#4-hvd-manager)
@@ -15,8 +15,9 @@ Before starting library/application development we need to know more about the p
 ## Step3: Understanding platform [HarmonyOS] 
 We created a video series to aid the developer curious about writing [HarmonyOS Application](https://www.youtube.com/watch?v=3eKRDTPaOzk&list=PLRrqeu3aCzBuyB0Fa8BS7DrVs_IeD9hO3). 
 
-Along with these the following Wiki pages will help you understand the platform faster
-* [Understanding Harmony](https://github.com/applibgroup/applibgroup/wiki/Android-Training--For-beginners)
+Along with these videos the  following Wiki page will help you [understand the platform](https://github.com/applibgroup/applibgroup/wiki/Android-Training--For-beginners)
+
+We are also building [codelabs](https://codelabs.applibgroup.dev/) to help developers with samples and tutorials.
 
 ## Step4: Library selection
 Before development we need to identify the library/feature which is missing in Harmony component ecosystem. Our community is continuously adding new list every week, you can either contribute for the ongoing library or start new library from the [available list](https://github.com/applibgroup/applibgroup/wiki/Current-Project-status-and-links) . Once library is identified [contact the IT-team](https://github.com/applibgroup/applibgroup/wiki/Communication-Channels) to setup the repository and CI pipeline for your library.
