@@ -1,8 +1,7 @@
-#### This Module is prepared for the beginner level to help them understand the  basics. The Android programming is based on Java programming language so if  you have understanding on java programming then it will be fun to learn  Android application development. 
-#### By end of this session, you will find yourself at a moderate level of expertise in  Android Programming from when you can take yourself to next levels.
+This Module is prepared for the beginner level to help them understand the  basics. The Android programming is based on Java programming language so if  you have understanding on java programming then it will be fun to learn  Android application development.<br><br>
+By end of this session, you will find yourself at a moderate level of expertise in  Android Programming from when you can take yourself to next levels.
 
 ## Getting Started 
-
 **1. Android Overview** - (https://www.tutorialspoint.com/android/android_overview.htm)<br>
 **2. Android Architecture and Environment Setup** - 
 (https://developer.android.com/guide/platform)<br>
@@ -24,3 +23,18 @@
 **7. Debugger** - (https://developer.android.com/studio/debug)<br>
 **8. Support Libraries** - (https://developer.android.com/topic/libraries/support-library)<br>
 **9. Use Cases** - (https://developer.android.com/samples)
+
+## Intermediate
+**1. ListView, Recycler View** - (https://developer.android.com/reference/android/widget/ListView)<br>
+**2. Android Context** - (https://www.geeksforgeeks.org/what-is-context-in-android/)<br>
+**3. Shared Preferences** - (https://developer.android.com/training/data-storage/shared-preferences)<br>
+**4. Background tasks (Async)** - (https://developer.android.com/guide/background)<br>
+**5. Notifications** - (https://developer.android.com/guide/topics/ui/notifiers/notifications)<br>
+**6. File IO** - (https://learntodroid.com/android-file-io-tutorial-with-internal-and-external-storage/)<br>
+**7. Permissions** - (https://developer.android.com/guide/topics/permissions/overview)<br>
+**8. Animations** - (https://developer.android.com/training/animation)<br>
+**9. Paracellable** - (https://www.vogella.com/tutorials/AndroidParcelable/article.html)<br>
+**10. Testing (Espresso, Mockito)** - (https://developer.android.com/training/testing) (https://developer.android.com/training/testing/espresso)
+
+## Advanced
+**
