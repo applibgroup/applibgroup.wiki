@@ -1,4 +1,4 @@
-This Wiki gives you a clear understanding of libraries, guide, tips to follow while developing libraries and gears you to the next level to create awesome libraries that can help us create better Android apps.
+This Wiki gives you a clear understanding of libraries, guide, tips to follow while developing libraries and gears you to the next level to create awesome libraries that can help us create better apps.
 
 ## Getting Started:
 One of the major reasons for using these libraries is to expedite the development process, i.e., develop an amazing application without any unnecessary or additional efforts.<br><br>
