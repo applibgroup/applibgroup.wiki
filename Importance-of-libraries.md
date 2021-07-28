@@ -29,7 +29,7 @@ Below are some of the top libraries:
 
 The end goal of every library is to simplify abstract complexities of code and package the code for others to reuse in their projects.
 
-## Library Training:
+## Library Training Materials:
 **1. How are libraries different from Framework?** - (https://www.freecodecamp.org/news/the-difference-between-a-framework-and-a-library-bd133054023f/)<br><br>
 **2. Criteria to follow while designing the libraries?** - (https://proandroiddev.com/10-tips-for-android-library-developers-c2275ad46fe8)
 * Documentation - (https://www.freecodecamp.org/news/why-documentation-matters-and-why-you-should-include-it-in-your-code-41ef62dd5c2f/)
