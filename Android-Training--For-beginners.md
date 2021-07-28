@@ -37,4 +37,10 @@ By end of this session, you will find yourself at a moderate level of expertise 
 **10. Testing (Espresso, Mockito)** - (https://developer.android.com/training/testing) (https://developer.android.com/training/testing/espresso)
 
 ## Advanced
-**
+**1. Memory leaks** - (https://developer.android.com/studio/profile/memory-profiler)<br>
+**2. Guide to App Architecture** - (https://developer.android.com/jetpack/guide)<br>
+**3. Camera, Bluetooth** - (https://www.tutorialspoint.com/android/android_camera.htm) (https://www.tutorialspoint.com/android/android_bluetooth.htm)<br>
+**4. Google Maps integrations** - (https://developers.google.com/maps/documentation/android-sdk/start)<br>
+**5. Localization** - (https://lokalise.com/blog/android-app-localization/)<br>
+**6. SDK Manager** - (https://www.tutorialspoint.com/android/android_sdk_manager.htm)<br>
+**7. Session Management** - (https://www.geeksforgeeks.org/session-management-in-android-with-example/)
