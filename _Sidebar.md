@@ -3,6 +3,7 @@
 * [Getting Started](https://github.com/applibgroup/applibgroup/wiki/Getting-Started)
 * [Importance of libraries](https://github.com/applibgroup/applibgroup/wiki/Importance-of-libraries)
 * [Code of conduct](https://github.com/applibgroup/applibgroup/wiki/Code-of-Conduct)
+* [Becoming a committer](https://github.com/applibgroup/applibgroup/wiki/Becoming-a-committer)
 * [Communication Channels](https://github.com/applibgroup/applibgroup/wiki/Communication-Channels)
 * [Current Project status and links](https://github.com/applibgroup/applibgroup/wiki/Current-Project-status-and-links)
 * [Contributing Guidelines](https://github.com/applibgroup/applibgroup/wiki/Contributing-Guidelines)
