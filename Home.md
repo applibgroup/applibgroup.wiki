@@ -15,7 +15,7 @@ Applibgroup is a open source community to drive a high demand for innovative reu
 - Application Components for all top three mobile and connected platforms in the world like Android, HMOS or iOS platforms. 
 - Application libs to build complete application flow in multiple categories like health, banking, IM, Messaging, Media, Music Video and News and many other. 
 - UI/UX design to deployment reusability at each step.
-- Reduce R&D  effort and time line greatly in order to build any kind of solutions development and deployment in popular middleware platforms.
+- Reduce R&D  effort greatly in order to build any kind of solutions development and deployment in popular middleware platforms.
 
 ## Let's get started
 - Series of wiki and other material will help you <a href="https://github.com/applibgroup/applibgroup/wiki/Getting-Started"> get started </a>
