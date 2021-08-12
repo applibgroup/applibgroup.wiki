@@ -9,8 +9,6 @@ To know more about the [importance of libraries](https://github.com/applibgroup/
 ## Step2: Environment setup [HarmonyOS]
 Let's start by setting up the development environment and start developing applications.
 * [Download & Install IDE/SDK ](https://github.com/applibgroup/applibgroup/wiki/Harmony-OS-Environment-Setup)
-* [DevEco Studio Setup](https://github.com/applibgroup/applibgroup/wiki/Harmony-OS-Environment-Setup#3-deveco-studio-download)
-* [Device/Emulator Setup](https://github.com/applibgroup/applibgroup/wiki/HMOS-Environment-Setup#4-hvd-manager)
 
 ## Step3: Understanding platform [HarmonyOS] 
 We created a video series to aid the developer curious about writing [HarmonyOS Application](https://www.youtube.com/watch?v=3eKRDTPaOzk&list=PLRrqeu3aCzBuyB0Fa8BS7DrVs_IeD9hO3). 
