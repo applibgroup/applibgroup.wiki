@@ -37,9 +37,11 @@ Before raising the pull request please check the [developer checklist](https://g
 Once PR is raise, applibgroup maintainers will start reviewing the code and also verifying the quality gates, usually it will take 10-15 working days for merging the code but if the overall load is less it might be earlier than that. Any additional information needed will be asked by maintainers like test case results, static reports and so on.
 
 ## Step7: Releasing version
-If all the features of libraries are completed with stable code and well documented code. Maintainer team will publish the code in MavenCentral and would ask the contributor to verify and update the Readme for updating the usage for the library.
+If all the features of libraries are completed with stable and well documented code, maintainer team will publish the artifact in [maven](https://mvnrepository.com/artifact/dev.applibgroup) and would ask the contributor to verify and update the Readme for updating the usage for the library.
+The code in the repository is also baselined according to the release made.
 
 ## Step8: What Next
 There are multiple ways to challenge yourself in this community, you can continue contributing for more libraries and develop more features.
-Once maintainer team recognize your contribution and nominate you for Maintainer role in the community and further you can be part of the technical panel for the respective platforms. 
+To know more about the scope check out[Contribution guidelines](https://github.com/applibgroup/applibgroup/wiki/Contributing-Guidelines).
+check out our wiki [becoming commiter](https://github.com/applibgroup/applibgroup/wiki/Becoming-a-committer) to know more.
 
