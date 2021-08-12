@@ -1,6 +1,8 @@
 ## Overview
-#### Applibgroup encourages development of key and effective functionalities in the mobile application development space for Android and Harmony Ecosystems.
-#### This Wiki provides information from where to get started and how to contribute in this community.
+Applibgroup encourages development of key and effective functionalities in the mobile application development space for Android and Harmony Ecosystems.
+
+This wiki provides information from where to get started and how to contribute in this community.
+
 ## Step 1: Joining the community
 One of the important aspect of openSource community is communication & you can contact us [through many channels](https://github.com/applibgroup/applibgroup/wiki/Communication-Channels)
 
