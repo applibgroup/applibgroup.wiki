@@ -33,12 +33,12 @@ To help developers and to maintain coding standard in community we have integrat
 For any development activity it is important to develop test code for verifying the features consistently and also repeatedly. We have created wiki to help you get started with [UT & sample Application development](https://github.com/applibgroup/applibgroup/wiki/Library-development-for-Harmony#test-the-developed-harmonyos-library). We also have a [Video tutorial](https://www.youtube.com/watch?v=rYQ6GzkPtAM) for the same.
 
 ## Step6: Raising pull request
-Now that we have understood how to develop library, clean code and develop sample application its time to raise the pull request and get the code merged to community. 
+Now that we have understood how to develop library, clean code and develop sample application its time to raise the pull request (PR) and get the code merged to community. 
 Before raising the pull request please check the [developer checklist](https://github.com/applibgroup/applibgroup/wiki/Developer-Self-Check), which will help you to check the required code formatting, removing security issues and other code smells which will lead to issuing while maintaining the code.
 
 Once PR is raise, applibgroup maintainers will start reviewing the code and also verifying the quality gates, usually it will take 10-15 working days for merging the code but if the overall load is less it might be earlier than that. Any additional information needed will be asked by maintainers like test case results, static reports and so on.
 
-## step7: Releasing version
+## Step7: Releasing version
 If all the features of libraries are completed with stable code and well documented code. Maintainer team will publish the code in MavenCentral and would ask the contributor to verify and update the Readme for updating the usage for the library.
 
 ## Step8: What Next
