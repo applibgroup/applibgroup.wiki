@@ -15,7 +15,7 @@
 * Development Flow
     * [Environment Setup](https://github.com/applibgroup/applibgroup/wiki/HarmonyOS-Environment-Setup)
     * [Understanding HarmonyOS](https://github.com/applibgroup/applibgroup/wiki/HarmonyOS-Development)
-    * [Library development for Harmony](https://github.com/applibgroup/applibgroup/wiki/Library-development-for-Harmony)
+    * [Library development for Harmony](https://codelabs.applibgroup.dev/codelabs/hmos-lib-port-guide/index.html?index=..%2F..index#0)
     * [Android to HMOS API Mapping](https://github.com/applibgroup/applibgroup/wiki/Library-development-for-Harmony#also-you-can-refer-android-to-hmos-api-mapping-table-to-map-api-of-android-with-respect-to-hmos-api)
     * [Testing](https://github.com/applibgroup/applibgroup/wiki/Library-development-for-Harmony#test-the-developed-harmonyos-library)
     * [Code Push Checklist](https://github.com/applibgroup/applibgroup/wiki/Code-Push-Checklist)
