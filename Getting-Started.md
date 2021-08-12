@@ -25,7 +25,7 @@ Before further steps we can also check and confirm Applibgroup's [Contribution g
 
 ## Step5: Library development
 Every community, platform and language will have [coding guidelines](https://github.com/applibgroup/applibgroup/wiki/Library-development-for-Harmony)  which serves as the complete definition of coding standards for source code in the Java™ Programming Language.
-For developing libraries in HarmonyOS we have [library development guidelines] (https://github.com/applibgroup/applibgroup/wiki/Library-development-for-Harmony), this should help Android/ios library developers to migrate to HarmonyOS 
+For developing libraries in HarmonyOS we have [library development guidelines](https://github.com/applibgroup/applibgroup/wiki/Library-development-for-Harmony), this should help Android/ios library developers to migrate to HarmonyOS 
 Since HarmonyOS is closely associated or compared to Android platform [API mapping](https://github.com/applibgroup/applibgroup/blob/main/Excel_resource/Android-Ohos-Mapping.xlsx) has been made available
 
 To help developers and to maintain coding standard in community we have integrated [Github Actions](https://github.com/applibgroup/applibgroup/wiki/IT-Setup#github-action-ci-setup) and [Sonar Cloud](https://github.com/applibgroup/applibgroup/wiki/IT-Setup#sonarcloud-and-quality-gate-setup) for code quality and security service.
