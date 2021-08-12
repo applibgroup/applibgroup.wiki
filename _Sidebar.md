@@ -13,9 +13,7 @@
 
 ### HarmonyOS
 * Development Flow
-    * [Download & Install IDE](https://github.com/applibgroup/applibgroup/wiki/HarmonyOS-Environment-Setup)
-    * [DevEco Setup](https://github.com/applibgroup/applibgroup/wiki/HarmonyOS-Environment-Setup#3-deveco-studio-download)
-    * [Device/Emulator Setup](https://github.com/applibgroup/applibgroup/wiki/HarmonyOS-Environment-Setup#4-hvd-manager)
+    * [Environment Setup](https://github.com/applibgroup/applibgroup/wiki/HarmonyOS-Environment-Setup)
     * [Understanding HarmonyOS](https://github.com/applibgroup/applibgroup/wiki/HarmonyOS-Development)
     * [Library development for Harmony](https://github.com/applibgroup/applibgroup/wiki/Library-development-for-Harmony)
     * [Android to HMOS API Mapping](https://github.com/applibgroup/applibgroup/wiki/Library-development-for-Harmony#also-you-can-refer-android-to-hmos-api-mapping-table-to-map-api-of-android-with-respect-to-hmos-api)
