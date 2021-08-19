@@ -33,4 +33,5 @@ https://developer.harmonyos.com/en/docs/documentation/doc-guides/basic-fundament
 https://docs.google.com/spreadsheets/d/1LyIohjsioabNI37ACTP2PRmgD-qpMni-VgoZPez721s/edit?usp=sharing
 
 ## Assignments:
-Below assignment is for Students and freshers only. They need to complete assignments before contributing to community.
+Below assignment is **only for Students and freshers**. They need to complete assignments before contributing to community.
+https://github.com/applibgroup/applibgroup/wiki/Android-Assessments
