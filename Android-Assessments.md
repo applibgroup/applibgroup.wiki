@@ -9,9 +9,9 @@
 1. Try to use the Relative/Constraint Layout in combination with viewPager and Image. 
 
 Below are some sample images:<br>
-<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_1.jpeg" width="572" height="390">
-<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_2.jpeg" width="572" height="390">
-<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_3.jpeg" width="572" height="390">
+<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_1.jpeg" width="457" height="312">
+<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_2.jpeg" width="457" height="312">
+<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_3.jpeg" width="457" height="312">
 
 Github link to add the final code -  
 
