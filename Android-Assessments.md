@@ -26,8 +26,8 @@ i.  Profile pic, name, email address, phone number one below the others
 
 Below are some templates or you can come up with your own design. 
 
-<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_4.jpeg" width="370" height="891">
-<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_5.jpeg" width="370" height="887">
+<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_4.jpeg" width="370" height="874">
+<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_5.jpeg" width="370" height="874">
 <img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_6.jpeg" width="370" height="874">
 
 Github link to add the final code -  
