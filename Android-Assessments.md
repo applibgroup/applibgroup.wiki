@@ -1,6 +1,6 @@
-Android Beginner Assessment 
+# Android Beginner Assessment 
 
-1. **Create a splash screen**  
+## 1. Create a splash screen:
 1. 3 Splash screens 
 1. Heading, Image and subtitle 
 1. Skip and Next button with working feature. 
@@ -9,8 +9,8 @@ Android Beginner Assessment
 1. Try to use the Relative/Constraint Layout in combination with viewPager and Image. 
 
 Below are some sample images:<br>
-<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_1.jpeg" width="715" height="488">
-<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_2.jpeg" width="715" height="488">
+<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_1.jpeg" width="572" height="390">
+<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_2.jpeg" width="572" height="390">
 <img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_3.jpeg" width="715" height="488">
 
 Github link to add the final code -  
