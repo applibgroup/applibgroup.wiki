@@ -1,8 +1,8 @@
 # Android Beginner Assessment 
 
 ## 1. Create a splash screen:
-1. 3 Splash screens 
-1. Heading, Image and subtitle 
+1. 3 Splash screens.
+1. Heading, Image and subtitle.
 1. Skip and Next button with working feature. 
 1. Theme, content can be of your choice. 
 1. Images could be of your choice, if you wish to add Vector image or Animation, feel free to use it. 
@@ -18,13 +18,11 @@ Create a folder with your name and copy assignment in below GitHub folder:<br>
 [https://github.com/applibgroup/assessment ](https://github.com/applibgroup/assessment)
 
 ## 2. Create a Contact App
-1. Main Screen with all the contacts in alphabetical order. 
-1. The contacts should contain a image and name in list view 
-1. When clicked on the list the corresponding contact details should be open in a new page with the below details. 
+1. Main Screen with all the contacts in alphabetical order.
+1. The contacts should contain a image and name in list view.
+1. When clicked on the list the corresponding contact details should be open in a new page having _Name, Profile Pics, Phone Number, Email address_ (one below the others).
 
-i.  Profile pic, name, email address, phone number one below the others 
-
-Below are some templates or you can come up with your own design. 
+**Below are some templates or you can come up with your own design:**
 
 <img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_4.jpeg" width="370" height="874">
 <img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_5.jpeg" width="370" height="874">
