@@ -24,9 +24,9 @@ Create a folder with your name and copy assignment in below GitHub folder:<br>
 
 **Below are some templates or you can come up with your own design:**
 
-<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_4.jpeg" width="370" height="874">
-<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_5.jpeg" width="370" height="874">
-<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_6.jpeg" width="370" height="874">
+<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_4.jpeg" width="249" height="566">
+<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_5.jpeg" width="237" height="563">
+<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_6.jpeg" width="256" height="559">
 
 Github link to add the final code -  
 
