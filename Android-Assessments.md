@@ -32,53 +32,52 @@ Create a folder with your name and copy assignment in below GitHub folder:<br>
 Create a folder with your name and copy assignment in below GitHub folder:<br>
 [https://github.com/applibgroup/assessment ](https://github.com/applibgroup/assessment)
 
-## Android Intermediate Assessment:
+# Android Intermediate Assessment
 
-**1. Create One Stop login App** 
+## 1. Create One Stop login App:
 
 1. This page contains all the different types of possible logins. 
-1. Facebook, Google, Twitter, Linkedin, Phone number(OTP) request 
+1. Facebook, Google, Twitter, Linkedin, Phone number(OTP) request.
 1. Full functionality with logout. 
-1. UI can be of your choice. 
+1. UI can be of your choice.
 
-![](Assessment_Intermediate_1.jpeg)
+**Sample image:**<br><br>
+<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Intermediate_1.jpeg" width="559" height="458">
 
-Github link to add the final code –  
+**Github link to add the final code:**<br>
+Create a folder with your name and copy assignment in below GitHub folder:<br>
+[https://github.com/applibgroup/assessment ](https://github.com/applibgroup/assessment)
 
-Create a folder with your name and copy assignment in below GitHub folder:               [ https://github.com/applibgroup/assessment ](https://github.com/applibgroup/assessment)
 
-OR 
-
-**2.Create a To- Do App using Firestore as the backend** 
+## 2. Create a To-Do App using Firestore as the backend:
 
 1. Main screen displays the list of created tasks else empty with just an add button. 
-2. WE should be able to perform CRUD operations like add a new task, update, delete a Task. 
+2. We should be able to perform CRUD operations like add a new task, update, delete a Task. 
 2. All these operations should be connected back to the Firestore. 
 2. UI/Design of the app could be of your choice. 
 
-You can use one of the sample templates or any template of your choice. 
+**Sample Image:**
 
-![](Assessment_Intermediate_1.jpeg)
+<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Intermediate_2.jpeg" width="554" height="450">
 
-Github link to add the final code –  
+**Github link to add the final code:**<br>
+Create a folder with your name and copy assignment in below GitHub folder:<br>
+[https://github.com/applibgroup/assessment ](https://github.com/applibgroup/assessment)
 
-Create a folder with your name and copy assignment in below GitHub folder:               [ https://github.com/applibgroup/assessment ](https://github.com/applibgroup/assessment)
+# Advanced Android Assessment
 
-Advanced Android Assessment 
-
-\1.  Create a News Feed Application which gives a user regularly-updated news from the internet.
+## 1. Create a News Feed Application which gives a user regularly-updated news from the internet:
 
 1. You can use any News API  which is a well maintained API which returns information in a JSON format. 
-1. Features we are looking for in the app are  
+1. Features we are looking for, in the app are:  
 
-i.  Navigation Drawer 
-
-2. Layout Adapter and Network usage to retrieve the data. 
-2. Linear Layout with RecyclerView to display/load the feeds. 
-2. Main page with the Feed and Detailed page when clicked on an individual feed. 
+   * Navigation Drawer.<br>
+   * Layout Adapter and Network usage to retrieve the data.<br>
+   * Linear Layout with RecyclerView to display/load the feeds.<br>
+   * Main page with the Feed and Detailed page when clicked on an individual feed. 
 
 `         `UI is purely your choice, but ensure we have two screens, one for the feed and second screen to display the details of the feed. 
 
-Github link to add the final code –  
-
-Create a folder with your name and copy assignment:               [ https://github.com/applibgroup/assessment ](https://github.com/applibgroup/assessment)
+**Github link to add the final code:**<br>
+Create a folder with your name and copy assignment in below GitHub folder:<br>
+[https://github.com/applibgroup/assessment ](https://github.com/applibgroup/assessment)
