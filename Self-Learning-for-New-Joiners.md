@@ -3,7 +3,7 @@ Welcome to Applib Engineering group.
 **About Application Library Engineering Group:**<br>
 https://github.com/applibgroup/applibgroup/wiki
 
-Please join **our social media handles** for latest update about the Applib community:<br>
+Please join **our social media handles** for getting latest updates about the community:<br>
 https://github.com/applibgroup/applibgroup/wiki/Communication-Channels
 
 ## Training materials and videos:
@@ -18,22 +18,19 @@ https://github.com/applibgroup/applibgroup/wiki/Android-Training--For-beginners
 https://github.com/applibgroup/applibgroup/wiki/Importance-of-libraries
 
 1. **Setting Up HMOS Environment:**<br>
+https://github.com/applibgroup/applibgroup/wiki/HarmonyOS-Environment-Setup
 
-Attached document guide to setup HMOS Environment. Please keep your setup ready.(Setup_HMOS_Environment.pdf)
-
-
-
-1. HMOS Training:
-Find HMOS training material and videos in the link below:
+1. **HMOS Training:**<br>
 https://www.youtube.com/playlist?list=PLRrqeu3aCzBuyB0Fa8BS7DrVs_IeD9hO3
 
-Porting Guide:
+1. **Porting Guide:**<br>
 https://codelabs.applibgroup.dev/
 
-HarmonyOS Documentation:
+1. **HarmonyOS Documentation:**<br>
 https://developer.harmonyos.com/en/docs/documentation/doc-guides/basic-fundamentals-0000000000041611
 
-Android API to HMOS API mapping table :
+1. **Android API to HMOS API mapping table:**<br>
 https://docs.google.com/spreadsheets/d/1LyIohjsioabNI37ACTP2PRmgD-qpMni-VgoZPez721s/edit?usp=sharing
 
-There is a small assignment also attached with the mail. (Android Assessment Details.pdf)
+## Assignments:
+Below assignment is for Students and freshers only. They need to complete assignments before contributing to community.
