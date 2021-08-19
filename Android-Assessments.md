@@ -8,18 +8,16 @@
 1. Images could be of your choice, if you wish to add Vector image or Animation, feel free to use it. 
 1. Try to use the Relative/Constraint Layout in combination with viewPager and Image. 
 
-Below are some sample images:<br>
+**Below are some sample images:**<br><br>
 <img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_1.jpeg" width="457" height="312">
 <img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_2.jpeg" width="457" height="312">
 <img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_3.jpeg" width="457" height="312">
 
-Github link to add the final code -  
-
-Create a folder with your name and copy assignment in below GitHub folder: 
-
+**Github link to add the final code:**<br>
+Create a folder with your name and copy assignment in below GitHub folder:<br>
 [https://github.com/applibgroup/assessment ](https://github.com/applibgroup/assessment)
 
-2. **Create a Contact App** 
+## 2. Create a Contact App
 1. Main Screen with all the contacts in alphabetical order. 
 1. The contacts should contain a image and name in list view 
 1. When clicked on the list the corresponding contact details should be open in a new page with the below details. 
@@ -28,7 +26,9 @@ i.  Profile pic, name, email address, phone number one below the others
 
 Below are some templates or you can come up with your own design. 
 
-![](Assessment_Beginner_4.jpeg)![](Assessment_Beginner_5.jpeg)![](Assessment_Beginner_6.jpeg)
+<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_4.jpeg" width="370" height="891">
+<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_5.jpeg" width="370" height="887">
+<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_6.jpeg" width="370" height="874">
 
 Github link to add the final code -  
 
