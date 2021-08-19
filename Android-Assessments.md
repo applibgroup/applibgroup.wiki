@@ -8,10 +8,10 @@ Android Beginner Assessment
 1. Images could be of your choice, if you wish to add Vector image or Animation, feel free to use it. 
 1. Try to use the Relative/Constraint Layout in combination with viewPager and Image. 
 
-Below are some sample images 
-<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_1.jpeg" width="200" height="100">
-<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_2.jpeg" width="200" height="100">
-<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_3.jpeg" width="200" height="100">
+Below are some sample images:<br>
+<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_1.jpeg">
+<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_2.jpeg">
+<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_3.jpeg" width="715" height="488">
 
 Github link to add the final code -  
 
