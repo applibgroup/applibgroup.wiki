@@ -76,7 +76,7 @@ Create a folder with your name and copy assignment in below GitHub folder:<br>
    * Linear Layout with RecyclerView to display/load the feeds.<br>
    * Main page with the Feed and Detailed page when clicked on an individual feed. 
 
-`         `UI is purely your choice, but ensure we have two screens, one for the feed and second screen to display the details of the feed. 
+_UI is purely your choice, but ensure we have two screens, one for the feed and second screen to display the details of the feed._
 
 **Github link to add the final code:**<br>
 Create a folder with your name and copy assignment in below GitHub folder:<br>
