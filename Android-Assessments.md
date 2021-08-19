@@ -28,13 +28,11 @@ Create a folder with your name and copy assignment in below GitHub folder:<br>
 <img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_5.jpeg" width="237" height="563">
 <img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Assessment_Beginner_6.jpeg" width="256" height="559">
 
-Github link to add the final code -  
-
-Create a folder with your name and copy assignment in below GitHub folder: 
-
+**Github link to add the final code:**<br>
+Create a folder with your name and copy assignment in below GitHub folder:<br>
 [https://github.com/applibgroup/assessment ](https://github.com/applibgroup/assessment)
 
-Android Intermediate Assessment 
+## Android Intermediate Assessment:
 
 **1. Create One Stop login App** 
 
