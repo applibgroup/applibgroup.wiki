@@ -5,7 +5,7 @@ Below are the ways you can reach us on Queries and support on project we host on
 Also, you can reach on us <Info@applibgroup.dev>
 <br><br>
 ***Join our social media handles to get the latest update about the Applib community.***
-<br>
+<br><br>
 <a href="https://join.slack.com/t/applibgroup/shared_invite/zt-n5yze4r7-xnwOeUv07Lw9rYMFHRSCjw"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Slack.png" height="100" width="100"></a>
 <a href="https://www.meetup.com/application-library-engineering-group/"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Meetup.png" height="100" width="100"></a>
 <a href="https://www.youtube.com/channel/UCbHrg3UTvtODxF-mEQMpfFQ"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Youtube.png" height="100" width="100"></a>
