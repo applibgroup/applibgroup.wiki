@@ -6,11 +6,11 @@ Also, you can reach on us <Info@applibgroup.dev>
 <br><br>
 ***Join our social media handles to get the latest update about the Applib community.***
 <br><br>
-<a href="https://www.facebook.com/groups/816825212509331"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Facebook.png" height="100" width="100"></a>
-<a href="https://github.com/applibgroup"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_GitHub.png" height="100" width="100"></a>
-<a href="https://www.linkedin.com/groups/9012715/"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Linkedin.png" height="100" width="100"></a>
-<a href="https://medium.com/@applibgroup"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Medium.png" height="100" width="100"></a>
-<a href="https://www.meetup.com/application-library-engineering-group/"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Meetup.png" height="100" width="100"></a>
-<a href="https://join.slack.com/t/applibgroup/shared_invite/zt-n5yze4r7-xnwOeUv07Lw9rYMFHRSCjw"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Slack.png" height="100" width="100"></a>
-<a href="https://twitter.com/applibgroup"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Twitter.png" height="100" width="100"></a>
-<a href="https://www.youtube.com/channel/UCbHrg3UTvtODxF-mEQMpfFQ"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Youtube.png" height="100" width="100"></a>
+<a href="https://www.facebook.com/groups/816825212509331"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Facebook.png" height="50" width="50"></a>
+<a href="https://github.com/applibgroup"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_GitHub.png" height="50" width="50"></a>
+<a href="https://www.linkedin.com/groups/9012715/"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Linkedin.png" height="50" width="50"></a>
+<a href="https://medium.com/@applibgroup"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Medium.png" height="50" width="50"></a>
+<a href="https://www.meetup.com/application-library-engineering-group/"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Meetup.png" height="50" width="50"></a>
+<a href="https://join.slack.com/t/applibgroup/shared_invite/zt-n5yze4r7-xnwOeUv07Lw9rYMFHRSCjw"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Slack.png" height="50" width="50"></a>
+<a href="https://twitter.com/applibgroup"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Twitter.png" height="50" width="50"></a>
+<a href="https://www.youtube.com/channel/UCbHrg3UTvtODxF-mEQMpfFQ"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Youtube.png" height="50" width="50"></a>
