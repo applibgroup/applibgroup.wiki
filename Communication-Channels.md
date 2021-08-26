@@ -13,5 +13,5 @@ Also, you can reach on us <Info@applibgroup.dev>
 |<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Youtube.png" height="100" width="100">|<https://www.youtube.com/channel/UCbHrg3UTvtODxF-mEQMpfFQ>|
 |<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Linkedin.png" height="100" width="100">|<https://www.linkedin.com/groups/9012715/>|
 |<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Medium.png" height="100" width="100">|<https://medium.com/@applibgroup>|
-|<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Twitter.png">|<https://twitter.com/applibgroup>|
+|<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Twitter.png" height="100" width="100">|<https://twitter.com/applibgroup>|
 |<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Facebook.png" height="100" width="100">|[https://www.facebook.com/groups/816825212509331](https://www.facebook.com/groups/816825212509331)<br><br>|
