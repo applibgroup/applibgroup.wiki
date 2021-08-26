@@ -9,9 +9,9 @@ Also, you can reach on us <Info@applibgroup.dev>
 |**Platform**|**Links**|
 | :-: | - |
 |<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Slack.png" height="100" width="100">|<https://join.slack.com/t/applibgroup/shared_invite/zt-n5yze4r7-xnwOeUv07Lw9rYMFHRSCjw><br><br>|
-|<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Meetup.png">|<https://www.meetup.com/application-library-engineering-group/>|
-|<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Youtube.png">|<https://www.youtube.com/channel/UCbHrg3UTvtODxF-mEQMpfFQ>|
-|<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Linkedin.png">|<https://www.linkedin.com/groups/9012715/>|
-|<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Medium.png">|<https://medium.com/@applibgroup>|
+|<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Meetup.png" height="100" width="100">|<https://www.meetup.com/application-library-engineering-group/>|
+|<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Youtube.png" height="100" width="100">|<https://www.youtube.com/channel/UCbHrg3UTvtODxF-mEQMpfFQ>|
+|<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Linkedin.png" height="100" width="100">|<https://www.linkedin.com/groups/9012715/>|
+|<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Medium.png" height="100" width="100">|<https://medium.com/@applibgroup>|
 |<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Twitter.png">|<https://twitter.com/applibgroup>|
-|<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Facebook.png">|[https://www.facebook.com/groups/816825212509331](https://www.facebook.com/groups/816825212509331)<br><br>|
+|<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Facebook.png" height="100" width="100">|[https://www.facebook.com/groups/816825212509331](https://www.facebook.com/groups/816825212509331)<br><br>|
