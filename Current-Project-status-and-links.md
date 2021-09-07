@@ -30,7 +30,7 @@
 |28|wearable-reply| |Functional|Java|Available for Development|
 |29|ReActiveAndroid| |Database|Java|Available for Development|
 |30|PowerPreference| |Functional|Java|Available for Development|
-|31|ZGallery| |Layout|Java|Development-in-Progress|
+|31|ZGallery|[ZGallery](https://github.com/applibgroup/ZGallery)|Layout|Java|Development-in-Progress|
 |32|android-swipecards-view| |Layout|Java|Development-in-Progress|
 |33|FastScroll-RecyclerView| |UI|Java|Development-in-Progress|
 |34|HDImageView| |UI|Java|Development-in-Progress|
