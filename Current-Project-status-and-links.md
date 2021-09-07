@@ -70,30 +70,30 @@
 |68|indicator view| |UI|Java|Development Completed|
 |69|CircularDialogs| |UI|Java|Development Completed|
 |70|StripedProcessButton| |UI|Java|Development Completed|
-|71|SmartyToast| |Animation|Java|Development Completed|
-|72|Custom-Calendar-View| |UI|Java|Development Completed|
-|73|MaterialCalendar| |UI|Java|Development Completed|
-|74|MayI-Java| |Functional|Java|Development Completed|
-|75|view-effects| |UI|Java|Development Completed|
-|76|MaterialIcon| |UI|Java|Development Completed|
-|77|expandable-recycler-view| |UI|Java|Development Completed|
-|78|android-lite-go| |Functional|Java|Development Completed|
-|79|PinchToZoom| |Functional|Java|Development Completed|
-|80|AnchorSheetBehavior| |Layout|Java|Development Completed|
-|81|XRadarView| |UI|Java|Development Completed|
-|82|WheelPicker| |UI|Java|Development Completed|
-|83|ImageZoom| |Functional|Java|Development Completed|
-|84|RxTuples| |Functional|Java|Development Completed|
-|85|Diffre| |UI|Java|Development Completed|
-|86|MaterialFancyButtons| |UI|Java|Development Completed|
-|87|EmojiConverter| |Functional|Java|Development Completed|
-|88|valifi| |Form validation|Java|Development Completed|
-|89|SharpView| |UI|Java|Development Completed|
-|90|FrescoImageView| |Functional|Java|Development Completed|
-|91|colorpicker| |Functional|Java|Development Completed|
-|92|packagehunter| |Functional|Java|Development Completed|
-|93|Bounceview-Android| |Animation|Java|Development Completed|
-|94|Cosin| |UI|Java|Development Completed|
-|95|EasyMoney-Widgets| |Tool|Java|Development Completed|
-|96|PasswordEditText| |UI|Java|Development Completed|
-|97|ArcPageIndicator| |UI|Java|Development Completed|
+|71|SmartyToast|[SmartyToast](https://github.com/applibgroup/SmartyToast)|Animation|Java|Development Completed|
+|72|Custom-Calendar-View|[Custom-Calendar-View](https://github.com/applibgroup/Custom-Calendar-View)|UI|Java|Development Completed|
+|73|MaterialCalendar|[MaterialCalendar](https://github.com/applibgroup/MaterialCalendar)|UI|Java|Development Completed|
+|74|MayI-Java|[MayI-Java](https://github.com/applibgroup/MayI-Java)|Functional|Java|Development Completed|
+|75|view-effects|[view-effects](https://github.com/applibgroup/view-effects)|UI|Java|Development Completed|
+|76|MaterialLetterIcon|[MaterialLetterIcon](https://github.com/applibgroup/MaterialLetterIcon)|UI|Java|Development Completed|
+|77|expandable-recycler-view|[expandable-recycler-view](https://github.com/applibgroup/expandable-recycler-view)|UI|Java|Development Completed|
+|78|ohos-lite-go|[ohos-lite-go](https://github.com/applibgroup/ohos-lite-go)|Functional|Java|Development Completed|
+|79|PinchToZoom|[PinchToZoom](https://github.com/applibgroup/PinchToZoom)|Functional|Java|Development Completed|
+|80|AnchorSheetBehavior|[AnchorSheetBehavior](https://github.com/applibgroup/AnchorSheetBehavior)|Layout|Java|Development Completed|
+|81|XRadarView|[XRadarView](https://github.com/applibgroup/XRadarView)|UI|Java|Development Completed|
+|82|WheelPicker|[WheelPicker](https://github.com/applibgroup/WheelPicker)|UI|Java|Development Completed|
+|83|ImageZoom|[Imagezoom](https://github.com/applibgroup/Imagezoom)|Functional|Java|Development Completed|
+|84|RxTuples|[RxTuples](https://github.com/applibgroup/RxTuples)|Functional|Java|Development Completed|
+|85|Diffre|[Diffre](https://github.com/applibgroup/Diffre)|UI|Java|Development Completed|
+|86|MaterialFancyButtons|[MaterialFancyButtons](https://github.com/applibgroup/MaterialFancyButtons)|UI|Java|Development Completed|
+|87|EmojiConverter|[EmojiConverter](https://github.com/applibgroup/EmojiConverter)|Functional|Java|Development Completed|
+|88|valifi|[valifi](https://github.com/applibgroup/valifi)|Form validation|Java|Development Completed|
+|89|SharpView|[SharpView-Lib](https://github.com/applibgroup/SharpView-Lib)|UI|Java|Development Completed|
+|90|FrescoImageView|[FrescoImageView](https://github.com/applibgroup/FrescoImageView)|Functional|Java|Development Completed|
+|91|colorpicker|[colorpicker](https://github.com/applibgroup/colorpicker)|Functional|Java|Development Completed|
+|92|packagehunter||Functional|Java|Development Completed|
+|93|Bounceview-Ohos|[Bounceview-Ohos](https://github.com/applibgroup/Bounceview-Ohos)|Animation|Java|Development Completed|
+|94|Cosin|[Cosin](https://github.com/applibgroup/Cosin)|UI|Java|Development Completed|
+|95|EasyMoney-Widgets|[EasyMoney-Widgets](https://github.com/applibgroup/EasyMoney-Widgets)|Tool|Java|Development Completed|
+|96|PasswordEditText|[PasswordEditText](https://github.com/applibgroup/PasswordEditText)|UI|Java|Development Completed|
+|97|ArcPageIndicator|[ArcPageIndicator](https://github.com/applibgroup/ArcPageIndicator)|UI|Java|Development Completed|
