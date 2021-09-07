@@ -54,22 +54,22 @@
 |52|FancyFacebookBadge-Android| |UI|Java|Development-in-Progress|
 |53|SlideActionView| |UI|Java|Development-in-Progress|
 |54|emojireactionview| |UI|Java|Development-in-Progress|
-|55|UnifiedContactPicker| |Layout|Java|Development Completed|
-|56|FlexibleCalendar| |UI|Java|Development Completed|
-|57|SpannableTextView| |Functional|Java|Development Completed|
-|58|InfiniteScroll| |Functional|Java|Development Completed|
-|59|FlexibleSearchBar| |Layout|Java|Development Completed|
-|60|multiple-media-picker| |Functional|Java|Development Completed|
-|61|DropIndicator| |Animation|Java|Development Completed|
-|62|Android-SocialButtons| |UI|Java|Development Completed|
-|63|TickSeekBar| |Animation|Java|Development Completed|
-|64|amplify| |Functional|Java|Development Completed|
-|65|Signal strengths| |Connectivity|Java|Development Completed|
-|66|Instalike View| |UI|Java|Development Completed|
-|67|Android verify| |Form validation|Java|Development Completed|
-|68|indicator view| |UI|Java|Development Completed|
-|69|CircularDialogs| |UI|Java|Development Completed|
-|70|StripedProcessButton| |UI|Java|Development Completed|
+|55|UnifiedContactPicker|[UnifiedContactPicker](https://github.com/applibgroup/UnifiedContactPicker)|Layout|Java|Development Completed|
+|56|FlexibleCalendar|[FlexibleCalendar](https://github.com/applibgroup/FlexibleCalendar)|UI|Java|Development Completed|
+|57|SpannableTextView|[SpannableTextView](https://github.com/applibgroup/SpannableTextView)|Functional|Java|Development Completed|
+|58|InfiniteScroll|[InfiniteScroll](https://github.com/applibgroup/InfiniteScroll)|Functional|Java|Development Completed|
+|59|FlexibleSearchBar|[FlexibleSearchBar](https://github.com/applibgroup/FlexibleSearchBar)|Layout|Java|Development Completed|
+|60|multiple-media-picker|[multiple-media-picker](https://github.com/applibgroup/multiple-media-picker)|Functional|Java|Development Completed|
+|61|DropIndicator|[DropIndicator](https://github.com/applibgroup/DropIndicator)|Animation|Java|Development Completed|
+|62|HMOS-SocialButtons|[HMOS-SocialButtons](https://github.com/applibgroup/HMOS-SocialButtons)|UI|Java|Development Completed|
+|63|TickSeekBar|[TickSeekBar](https://github.com/applibgroup/TickSeekBar)|Animation|Java|Development Completed|
+|64|amplify|[amplify](https://github.com/applibgroup/amplify)|Functional|Java|Development Completed|
+|65|Signal-strengths|[Signal-strengths](https://github.com/applibgroup/Signal-strengths)|Connectivity|Java|Development Completed|
+|66|Instalike|[Instalike](https://github.com/applibgroup/Instalike)|UI|Java|Development Completed|
+|67|OhosVerify|[OhosVerify](https://github.com/applibgroup/OhosVerify)|Form validation|Java|Development Completed|
+|68|IndicatorView|[IndicatorView](https://github.com/applibgroup/IndicatorView)|UI|Java|Development Completed|
+|69|CircularDialogs|[CircularDialogs](https://github.com/applibgroup/CircularDialogs)|UI|Java|Development Completed|
+|70|StripedProcessButton|[StripedProcessButton](https://github.com/applibgroup/StripedProcessButton)|UI|Java|Development Completed|
 |71|SmartyToast|[SmartyToast](https://github.com/applibgroup/SmartyToast)|Animation|Java|Development Completed|
 |72|Custom-Calendar-View|[Custom-Calendar-View](https://github.com/applibgroup/Custom-Calendar-View)|UI|Java|Development Completed|
 |73|MaterialCalendar|[MaterialCalendar](https://github.com/applibgroup/MaterialCalendar)|UI|Java|Development Completed|
