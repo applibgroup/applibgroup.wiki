@@ -1,6 +1,5 @@
-| | | | | | |
-|-|-|-|-|-|-|
 |Sl No|Library Name|Link|Type of Library|Language|Status|
+|:-:|-|:-:|:-:|:-:|:-:|
 |1|Circular view pager| |UI|Java|Available for Development|
 |2|Richbuttons| |UI|Java|Available for Development|
 |3|HorizontalPicker| |Layout|Java|Available for Development|
