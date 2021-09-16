@@ -5,12 +5,12 @@
 * [Code of conduct](https://github.com/applibgroup/applibgroup/wiki/Code-of-Conduct)
 * [Becoming a committer](https://github.com/applibgroup/applibgroup/wiki/Becoming-a-committer)
 * [Communication Channels](https://github.com/applibgroup/applibgroup/wiki/Communication-Channels)
+* [Self-Learning Courses](https://github.com/applibgroup/applibgroup/wiki/Self-Learning-for-New-Joiners)
 * [Current Project status and links](https://github.com/applibgroup/applibgroup/wiki/Current-Project-status-and-links)
 * [Contributing Guidelines](https://github.com/applibgroup/applibgroup/wiki/Contributing-Guidelines)
 * [Developer Self-Check](https://github.com/applibgroup/applibgroup/wiki/Developer-Self-Check)
 * [Reviewer Checklist](https://github.com/applibgroup/applibgroup/wiki/Reviewer-Checklist)
 * [SonarQube for static and dynamic code check](https://github.com/applibgroup/applibgroup/wiki/IT-Setup)
-* [Self-Learning Courses](https://github.com/applibgroup/applibgroup/wiki/Self-Learning-for-New-Joiners)
 
 ### HarmonyOS
 * Development Flow
