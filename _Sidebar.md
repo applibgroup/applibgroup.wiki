@@ -10,6 +10,7 @@
 * [Developer Self-Check](https://github.com/applibgroup/applibgroup/wiki/Developer-Self-Check)
 * [Reviewer Checklist](https://github.com/applibgroup/applibgroup/wiki/Reviewer-Checklist)
 * [SonarQube for static and dynamic code check](https://github.com/applibgroup/applibgroup/wiki/IT-Setup)
+* [Self-Learning Courses](https://github.com/applibgroup/applibgroup/wiki/Self-Learning-for-New-Joiners)
 
 ### HarmonyOS
 * Development Flow
