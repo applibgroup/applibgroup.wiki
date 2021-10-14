@@ -39,16 +39,16 @@
 |37|Android-DraggableGridViewPager| |Layout|Java|Development in-progress|
 |38|Card-viewFix| |Layout|Java|Development in-progress|
 |39|flexadapter| |Layout|Kotlin|Development in-progress|
-|40|CalendarDateView| |UI|Java|Development in-progress|
-|41|StateManager| |Functional|Java|Development in-progress|
-|42|ZBanner| |UI|Java|Development in-progress|
+|40|CalendarDateView|[CalendarDateView](https://github.com/applibgroup/CalendarDateView)|UI|Java|Development in-progress|
+|41|StateManager|[StateManager](https://github.com/applibgroup/StateManager)|Functional|Java|Development in-progress|
+|42|ZBanner|[ZBanner](https://github.com/applibgroup/ZBanner)|UI|Java|Development in-progress|
 |43|KitKatEmoji| |Functional|Java|Development in-progress|
-|44|TypefaceHelper| |Functional|Java|Development in-progress|
+|44|TypefaceHelper|[TypefaceHelper](https://github.com/applibgroup/TypefaceHelper)|Functional|Java|Development in-progress|
 |45|HijriDatePicker| |Layout|Java|Development in-progress|
 |46|Prefs| |Functional|Java|Development in-progress|
-|47|AppCrashTracker| |Functional|Java|Development in-progress|
+|47|AppCrashTracker|[AppCrashTracker](https://github.com/applibgroup/AppCrashTracker)|Functional|Java|Development in-progress|
 |48|Base| |Layout|Java|Development in-progress|
-|49|CacheUtilsLibrary| |Functional|Java|Development in-progress|
+|49|CacheUtilsLibrary|[CacheUtilsLibrary](https://github.com/applibgroup/CacheUtilsLibrary)|Functional|Java|Development in-progress|
 |50|packagehunter| |Functional|Java|Development in-progress|
 |51|Sherlock| |Functional|Java|Development in-progress|
 |52|FeedbackDialog| |UI|Java|Development in-progress|
@@ -58,7 +58,7 @@
 |56|ReActiveAndroid| |Database|Java|Development in-progress|
 |57|PowerPreference| |Functional|Java|Development in-progress|
 |58|JsBridge| |Functional|Java|Development in-progress|
-|59|YCShopDetailLayout| |Layout|Java|Development in-progress|
+|59|YCShopDetailLayout|[YCShopDetailLayout](https://github.com/applibgroup/YCShopDetailLayout)|Layout|Java|Development in-progress|
 |60|Scripto| |Functional|Java|Development in-progress|
 |61|FastWebView| |Functional|Java|Development in-progress|
 |62|android-swipecards-view| |Layout|Java|Development in-progress|
@@ -68,9 +68,9 @@
 |66|FancyFacebookBadge-Android| |UI|Java|Development in-progress|
 |67|emojireactionview| |UI|Java|Development in-progress|
 |68|FastScroll-RecyclerView| |UI|Java|Development in-progress|
-|69|UniversalPickerDialog| |Layout|Java|Development in-progress|
-|70|ZGallery| |Layout|Java|Development Completed|
-|71|slidetoact| |UI|Kotlin|Development Completed|
+|69|UniversalPickerDialog|[UniversalPickerDialog](https://github.com/applibgroup/UniversalPickerDialog)|Layout|Java|Development in-progress|
+|70|ZGallery|[ZGallery](https://github.com/applibgroup/ZGallery)|Layout|Java|Development Completed|
+|71|slidetoact|[slidetoact](https://github.com/applibgroup/slidetoact)|UI|Kotlin|Development Completed|
 |72|UnifiedContactPicker|[UnifiedContactPicker](https://github.com/applibgroup/UnifiedContactPicker)|Layout|Java|Development Completed|
 |73|FlexibleCalendar|[FlexibleCalendar](https://github.com/applibgroup/FlexibleCalendar)|UI|Java|Development Completed|
 |74|SpannableTextView|[SpannableTextView](https://github.com/applibgroup/SpannableTextView)|Functional|Java|Development Completed|
