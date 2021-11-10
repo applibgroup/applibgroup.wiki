@@ -33,5 +33,3 @@
 ### Android
 * [Android-Training](https://github.com/applibgroup/applibgroup/wiki/Android-Training--For-beginners)
 * [Android Assignments](https://github.com/applibgroup/applibgroup/wiki/Android-Assessments)
-
-### Developer Guides
