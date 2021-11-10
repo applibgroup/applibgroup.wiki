@@ -33,3 +33,10 @@
 ### Android
 * [Android-Training](https://github.com/applibgroup/applibgroup/wiki/Android-Training--For-beginners)
 * [Android Assignments](https://github.com/applibgroup/applibgroup/wiki/Android-Assessments)
+
+### App Developers Guide for Libraries
+* [DialogV3](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/DialogV3/DialogV3.md)
+* [Glide](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/Glide/GlideUserGuide.md)
+* [Lottie](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/Lottie/Lottie.md)
+* [SquareMenu](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/SquareMenu/SquareMenu_ExperienceGuide.md)
+* [SwitchView](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/SwitchView/SwitchView_DeveloperGuide.md)
