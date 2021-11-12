@@ -35,10 +35,11 @@
 * [Android Assignments](https://github.com/applibgroup/applibgroup/wiki/Android-Assessments)
 
 ### App Developers Guide for Libraries
+* [CircleImageView](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/CircleImageView/CircleImageView_ExperienceGuide.md)
+* [TickerView](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/TickerView/TickerView_ExperienceGuide.md)
 * [DialogV3](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/DialogV3/DialogV3.md)
 * [Glide](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/Glide/GlideUserGuide.md)
 * [Lottie](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/Lottie/Lottie.md)
 * [SquareMenu](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/SquareMenu/SquareMenu_ExperienceGuide.md)
 * [SwitchView](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/SwitchView/SwitchView_DeveloperGuide.md)
-* [CircleImageView](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/CircleImageView/CircleImageView_ExperienceGuide.md)
 * [WaveSideBar](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/WaveSideBar/WaveSideBar_ExperienceGuide.md)
