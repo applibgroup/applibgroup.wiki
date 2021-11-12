@@ -40,3 +40,4 @@
 * [Lottie](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/Lottie/Lottie.md)
 * [SquareMenu](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/SquareMenu/SquareMenu_ExperienceGuide.md)
 * [SwitchView](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/SwitchView/SwitchView_DeveloperGuide.md)
+* [CircleImageView](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/CircleImageView/CircleImageView_ExperienceGuide.md)
