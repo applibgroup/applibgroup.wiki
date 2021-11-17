@@ -29,7 +29,7 @@
 |27|Connectivity_plus| |Connectivity| |Available for Development|
 |28|SlidingIntroScreen| |Animation|Java|Development in-progress|
 |29|Circular view pager| |UI|Java|Development in-progress|
-|30|Richbuttons| |UI|Java|Development in-progress|
+|30|Richbuttons|[RichButtons](https://github.com/applibgroup/RichButtons)|UI|Java|Development in-progress|
 |31|croperino| |Functional|Java|Development in-progress|
 |32|Pretty-Painter| |Tool|Java|Development in-progress|
 |33|iQuePhoto| |Tool|Java|Development in-progress|
@@ -44,15 +44,15 @@
 |42|ZBanner| |UI|Java|Development in-progress|
 |43|KitKatEmoji| |Functional|Java|Development in-progress|
 |44|HijriDatePicker| |Layout|Java|Development in-progress|
-|45|Base| |Layout|Java|Development in-progress|
+|45|Base|[Base](https://github.com/applibgroup/Base)|Layout|Java|Development in-progress|
 |46|CacheUtilsLibrary| |Functional|Java|Development in-progress|
 |47|packagehunter| |Functional|Java|Development in-progress|
 |48|Sherlock| |Functional|Java|Development in-progress|
-|49|FeedbackDialog| |UI|Java|Development in-progress|
+|49|FeedbackDialog|[FeedbackDialog](https://github.com/applibgroup/FeedbackDialog)|UI|Java|Development in-progress|
 |50|android-vertical-stepper-view| |Layout|Java|Development in-progress|
 |51|OpenWeatherMap-Android-Library| |Functional|Java|Development in-progress|
 |52|WaveLoading| |Animation|Java|Development in-progress|
-|53|wearable-reply| |Functional|Java|Development in-progress|
+|53|wearable-reply|[Wearable-reply](https://github.com/applibgroup/Wearable-reply)|Functional|Java|Development in-progress|
 |54|ReActiveAndroid| |Database|Java|Development in-progress|
 |55|PowerPreference| |Functional|Java|Development in-progress|
 |56|JsBridge| |Functional|Java|Development in-progress|
@@ -69,7 +69,7 @@
 |67|FancyFacebookBadge-Android| |UI|Java|Development in-progress|
 |68|Hand Detection| |AI|C++|Development in-progress|
 |69|TypefaceHelper|[TypefaceHelper](https://github.com/applibgroup/TypefaceHelper)|Functional|Java|Development in-progress|
-|70|Prefs| |Functional|Java|Development in-progress|
+|70|Prefs|[Prefs](https://github.com/applibgroup/Prefs)|Functional|Java|Development in-progress|
 |71|AppCrashTracker| |Functional|Java|Development in-progress|
 |72|HDImageView| |UI|Java|Development in-progress|
 |73|jackpocket/android_scratchoff| |UI|Kotlin|Development in-progress|
