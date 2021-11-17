@@ -40,12 +40,12 @@
 |38|flexadapter| |Layout|Kotlin|Development in-progress|
 |39|lufficc/StateLayout| |Layout|Java|Development in-progress|
 |40|GuideView| |UI|Java|Development in-progress|
-|41|StateManager| |Functional|Java|Development in-progress|
-|42|ZBanner| |UI|Java|Development in-progress|
+|41|StateManager|[StateManager](https://github.com/applibgroup/StateManager)|Functional|Java|Development in-progress|
+|42|ZBanner|[ZBanner](https://github.com/applibgroup/ZBanner)|UI|Java|Development in-progress|
 |43|KitKatEmoji| |Functional|Java|Development in-progress|
 |44|HijriDatePicker|[HijriDatePicker](https://github.com/applibgroup/HijriDatePicker)|Layout|Java|Development in-progress|
 |45|Base|[Base](https://github.com/applibgroup/Base)|Layout|Java|Development in-progress|
-|46|CacheUtilsLibrary| |Functional|Java|Development in-progress|
+|46|CacheUtilsLibrary|[CacheUtilsLibrary](https://github.com/applibgroup/CacheUtilsLibrary)|Functional|Java|Development in-progress|
 |47|packagehunter| |Functional|Java|Development in-progress|
 |48|Sherlock| |Functional|Java|Development in-progress|
 |49|FeedbackDialog|[FeedbackDialog](https://github.com/applibgroup/FeedbackDialog)|UI|Java|Development in-progress|
@@ -61,13 +61,13 @@
 |59|WebViewJavascriptBridge| |Functional|Java|Development in-progress|
 |60|FastWebView| |Functional|Java|Development in-progress|
 |61|android-swipecards-view| |Layout|Java|Development in-progress|
-|62|GBSlideBar| |Animation|Java|Development in-progress|
+|62|GBSlideBar|[GBSlideBar](https://github.com/applibgroup/GBSlideBar)|Animation|Java|Development in-progress|
 |63|Vorolay| |Layout|Java|Development in-progress|
 |64|CardStackView| |UI|Java|Development in-progress|
 |65|tab-digit| |Animation|Java|Development in-progress|
 |66|emojireactionview| |UI|Java|Development in-progress|
-|67|FancyFacebookBadge-Android| |UI|Java|Development in-progress|
-|68|Hand Detection| |AI|C++|Development in-progress|
+|67|FancyFacebookBadge-Android|[FancyFacebookBadge-HMOS](https://github.com/applibgroup/FancyFacebookBadge-HMOS)|UI|Java|Development in-progress|
+|68|Hand Detection|[HandDetection](https://github.com/applibgroup/HandDetection)|AI|C++|Development in-progress|
 |69|TypefaceHelper|[TypefaceHelper](https://github.com/applibgroup/TypefaceHelper)|Functional|Java|Development in-progress|
 |70|Prefs|[Prefs](https://github.com/applibgroup/Prefs)|Functional|Java|Development in-progress|
 |71|AppCrashTracker|[AppCrashTracker](https://github.com/applibgroup/AppCrashTracker)|Functional|Java|Development in-progress|
