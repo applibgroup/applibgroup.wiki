@@ -20,13 +20,13 @@
 |18|SlideActionView|[SlideActionView](https://github.com/applibgroup/SlideActionView)|UI|Java|Available for Development|
 |19|RainyView|[RainyView](https://github.com/applibgroup/RainyView)|Animation|Java|Available for Development|
 |20|JustBar|[JustBar](https://github.com/applibgroup/JustBar)|UI|Java|Available for Development|
-|21|youtube-android-player-helper| |Functional|Java|Available for Development|
-|22|liquid-swipe-android| |UI|Java|Available for Development|
-|23|bubble-icon-tabbar-android| |UI|Java|Available for Development|
-|24|flashy-tabbar-android| |UI|Java|Available for Development|
-|25|HarmonyOS Image picker| |Functional| |Available for Development|
-|26|Package Information Libs| |Functional| |Available for Development|
-|27|Connectivity_plus| |Connectivity| |Available for Development|
+|21|liquid-swipe-android| |UI|Java|Available for Development|
+|22|bubble-icon-tabbar-android| |UI|Java|Available for Development|
+|23|flashy-tabbar-android| |UI|Java|Available for Development|
+|24|HarmonyOS Image picker| |Functional| |Available for Development|
+|25|Package Information Libs| |Functional| |Available for Development|
+|26|Connectivity_plus| |Connectivity| |Available for Development|
+|27|youtube-android-player-helper| |Functional|Java|Development in-progress|
 |28|SlidingIntroScreen| |Animation|Java|Development in-progress|
 |29|Circular view pager|[CircularViewPager](https://github.com/applibgroup/CircularViewPager)|UI|Java|Development in-progress|
 |30|Richbuttons|[RichButtons](https://github.com/applibgroup/RichButtons)|UI|Java|Development in-progress|
