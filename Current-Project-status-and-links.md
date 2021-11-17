@@ -33,7 +33,7 @@
 |31|croperino| |Functional|Java|Development in-progress|
 |32|Pretty-Painter| |Tool|Java|Development in-progress|
 |33|iQuePhoto| |Tool|Java|Development in-progress|
-|34|AndroidUtilities| |Tool|Java|Development in-progress|
+|34|AndroidUtilities|[OHOSUtils](https://github.com/applibgroup/OHOSUtils)|Tool|Java|Development in-progress|
 |35|Android-DraggableGridViewPager| |Layout|Java|Development in-progress|
 |36|Card-viewFix| |Layout|Java|Development in-progress|
 |37|RxDownload| |Tool|Kotlin|Development in-progress|
@@ -68,7 +68,7 @@
 |66|emojireactionview| |UI|Java|Development in-progress|
 |67|FancyFacebookBadge-Android| |UI|Java|Development in-progress|
 |68|Hand Detection| |AI|C++|Development in-progress|
-|69|TypefaceHelper| |Functional|Java|Development in-progress|
+|69|TypefaceHelper|[TypefaceHelper](https://github.com/applibgroup/TypefaceHelper)|Functional|Java|Development in-progress|
 |70|Prefs| |Functional|Java|Development in-progress|
 |71|AppCrashTracker| |Functional|Java|Development in-progress|
 |72|HDImageView| |UI|Java|Development in-progress|
