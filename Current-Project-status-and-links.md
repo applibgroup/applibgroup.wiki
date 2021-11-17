@@ -1,73 +1,84 @@
 |SN|Library Name|Link|Type of Library|Language|Status|
 |:-:|-|:-:|:-:|:-:|:-:|
-|1|SlidingIntroScreen| |Animation|Java|Available of Development|
-|2|HorizontalPicker| |Layout|Java|Available of Development|
-|3|TAndroidLame| |Tool|Java|Available of Development|
-|4|vlc-android| |Tool|Java|Available of Development|
-|5|Meshenger| |Tool|Java|Available of Development|
-|6|iQuePhoto| |Tool|Java|Available of Development|
-|7|convalida| |UI|Java|Available of Development|
-|8|Realm-java| |Database|Java|Available of Development|
-|9|RxDownload| |Tool|Kotlin|Available of Development|
-|10|SuperSLiM| |UI|Kotlin|Available of Development|
-|11|PickPhotoSample| |Functional|Kotlin|Available of Development|
-|12|HorizontalWheelView| |UI|Java|Available of Development|
-|13|erchenger/SizeAdjustingTextView| |Functional|Java|Available of Development|
-|14|CircleSeekbar| |UI|Java|Available of Development|
-|15|lufficc/StateLayout| |Layout|Java|Available of Development|
-|16|GuideView| |UI|Java|Available of Development|
-|17|ZzHorizontalProgressBar| |UI|Java|Available of Development|
-|18|Forcelayout| |UI|Kotlin|Available of Development|
-|19|HeaderView| |UI|Java|Available of Development|
-|20|TextWithImageDrawable| |Layout|Java|Available of Development|
-|21|androidmads/SQLite2XL | |Functional|Java|Available of Development|
-|22|ReColor| |Animation|Java|Available of Development|
-|23|SlideActionView| |UI|Java|Available of Development|
-|24|RainyView| |Animation|Java|Available of Development|
-|25|android-vertical-stepper-view| |Layout|Java|Available of Development|
-|26|JustBar| |UI|Java|Available of Development|
-|27|WebViewJavascriptBridge| |Functional|Java|Available of Development|
-|28|youtube-android-player-helper| |Functional|Java|Available of Development|
-|29|Vorolay| |Layout|Java|Available of Development|
-|30|CardStackView| |UI|Java|Available of Development|
-|31|tab-digit| |Animation|Java|Available of Development|
-|32|Circular view pager| |UI|Java|Development in-progress|
-|33|Richbuttons| |UI|Java|Development in-progress|
-|34|croperino| |Functional|Java|Development in-progress|
-|35|Pretty-Painter| |Tool|Java|Development in-progress|
-|36|AndroidUtilities| |Tool|Java|Development in-progress|
-|37|Android-DraggableGridViewPager| |Layout|Java|Development in-progress|
-|38|Card-viewFix| |Layout|Java|Development in-progress|
-|39|flexadapter| |Layout|Kotlin|Development in-progress|
-|40|CalendarDateView|[CalendarDateView](https://github.com/applibgroup/CalendarDateView)|UI|Java|Development in-progress|
-|41|StateManager|[StateManager](https://github.com/applibgroup/StateManager)|Functional|Java|Development in-progress|
-|42|ZBanner|[ZBanner](https://github.com/applibgroup/ZBanner)|UI|Java|Development in-progress|
-|43|KitKatEmoji| |Functional|Java|Development in-progress|
-|44|TypefaceHelper|[TypefaceHelper](https://github.com/applibgroup/TypefaceHelper)|Functional|Java|Development in-progress|
-|45|HijriDatePicker| |Layout|Java|Development in-progress|
-|46|Prefs| |Functional|Java|Development in-progress|
-|47|AppCrashTracker|[AppCrashTracker](https://github.com/applibgroup/AppCrashTracker)|Functional|Java|Development in-progress|
-|48|Base| |Layout|Java|Development in-progress|
-|49|CacheUtilsLibrary|[CacheUtilsLibrary](https://github.com/applibgroup/CacheUtilsLibrary)|Functional|Java|Development in-progress|
-|50|packagehunter| |Functional|Java|Development in-progress|
-|51|Sherlock| |Functional|Java|Development in-progress|
-|52|FeedbackDialog| |UI|Java|Development in-progress|
-|53|OpenWeatherMap-Android-Library| |Functional|Java|Development in-progress|
-|54|WaveLoading| |Animation|Java|Development in-progress|
-|55|wearable-reply| |Functional|Java|Development in-progress|
-|56|ReActiveAndroid| |Database|Java|Development in-progress|
-|57|PowerPreference| |Functional|Java|Development in-progress|
-|58|JsBridge| |Functional|Java|Development in-progress|
-|59|YCShopDetailLayout|[YCShopDetailLayout](https://github.com/applibgroup/YCShopDetailLayout)|Layout|Java|Development in-progress|
-|60|Scripto| |Functional|Java|Development in-progress|
-|61|FastWebView| |Functional|Java|Development in-progress|
-|62|android-swipecards-view| |Layout|Java|Development in-progress|
-|63|GBSlideBar| |Animation|Java|Development in-progress|
-|64|HDImageView| |UI|Java|Development in-progress|
-|65|jackpocket/android_scratchoff| |UI|Kotlin|Development in-progress|
-|66|FancyFacebookBadge-Android| |UI|Java|Development in-progress|
-|67|emojireactionview| |UI|Java|Development in-progress|
-|68|FastScroll-RecyclerView| |UI|Java|Development in-progress|
+| |HorizontalPicker| |Layout|Java|Available for Development|
+| |TAndroidLame| |Tool|Java|Available for Development|
+| |vlc-android| |Tool|Java|Available for Development|
+| |Meshenger| |Tool|Java|Available for Development|
+| |convalida| |UI|Java|Available for Development|
+| |Realm-java| |Database|Java|Available for Development|
+| |SuperSLiM| |UI|Kotlin|Available for Development|
+| |PickPhotoSample| |Functional|Kotlin|Available for Development|
+| |HorizontalWheelView| |UI|Java|Available for Development|
+| |erchenger/SizeAdjustingTextView| |Functional|Java|Available for Development|
+| |CircleSeekbar| |UI|Java|Available for Development|
+| |ZzHorizontalProgressBar| |UI|Java|Available for Development|
+| |Forcelayout| |UI|Kotlin|Available for Development|
+| |HeaderView| |UI|Java|Available for Development|
+| |TextWithImageDrawable| |Layout|Java|Available for Development|
+| |androidmads/SQLite2XL | |Functional|Java|Available for Development|
+| |ReColor| |Animation|Java|Available for Development|
+| |SlideActionView| |UI|Java|Available for Development|
+| |RainyView| |Animation|Java|Available for Development|
+| |JustBar| |UI|Java|Available for Development|
+| |youtube-android-player-helper| |Functional|Java|Available for Development|
+| |liquid-swipe-android| |UI|Java|Available for Development|
+| |bubble-icon-tabbar-android| |UI|Java|Available for Development|
+| |flashy-tabbar-android| |UI|Java|Available for Development|
+| |HarmonyOS Image picker| |Functional| |Available for Development|
+| |Package Information Libs| |Functional| |Available for Development|
+| |Connectivity_plus| |Connectivity| |Available for Development|
+| |SlidingIntroScreen| |Animation|Java|Development in-progress|
+| |Circular view pager| |UI|Java|Development in-progress|
+| |Richbuttons| |UI|Java|Development in-progress|
+| |croperino| |Functional|Java|Development in-progress|
+| |Pretty-Painter| |Tool|Java|Development in-progress|
+| |iQuePhoto| |Tool|Java|Development in-progress|
+| |AndroidUtilities| |Tool|Java|Development in-progress|
+| |Android-DraggableGridViewPager| |Layout|Java|Development in-progress|
+| |Card-viewFix| |Layout|Java|Development in-progress|
+| |RxDownload| |Tool|Kotlin|Development in-progress|
+| |flexadapter| |Layout|Kotlin|Development in-progress|
+| |lufficc/StateLayout| |Layout|Java|Development in-progress|
+| |GuideView| |UI|Java|Development in-progress|
+| |StateManager| |Functional|Java|Development in-progress|
+| |ZBanner| |UI|Java|Development in-progress|
+| |KitKatEmoji| |Functional|Java|Development in-progress|
+| |HijriDatePicker| |Layout|Java|Development in-progress|
+| |Base| |Layout|Java|Development in-progress|
+| |CacheUtilsLibrary| |Functional|Java|Development in-progress|
+| |packagehunter| |Functional|Java|Development in-progress|
+| |Sherlock| |Functional|Java|Development in-progress|
+| |FeedbackDialog| |UI|Java|Development in-progress|
+| |android-vertical-stepper-view| |Layout|Java|Development in-progress|
+| |OpenWeatherMap-Android-Library| |Functional|Java|Development in-progress|
+| |WaveLoading| |Animation|Java|Development in-progress|
+| |wearable-reply| |Functional|Java|Development in-progress|
+| |ReActiveAndroid| |Database|Java|Development in-progress|
+| |PowerPreference| |Functional|Java|Development in-progress|
+| |JsBridge| |Functional|Java|Development in-progress|
+| |YCShopDetailLayout| |Layout|Java|Development in-progress|
+| |Scripto| |Functional|Java|Development in-progress|
+| |WebViewJavascriptBridge| |Functional|Java|Development in-progress|
+| |FastWebView| |Functional|Java|Development in-progress|
+| |android-swipecards-view| |Layout|Java|Development in-progress|
+| |GBSlideBar| |Animation|Java|Development in-progress|
+| |Vorolay| |Layout|Java|Development in-progress|
+| |CardStackView| |UI|Java|Development in-progress|
+| |tab-digit| |Animation|Java|Development in-progress|
+| |emojireactionview| |UI|Java|Development in-progress|
+| |FancyFacebookBadge-Android| |UI|Java|Development in-progress|
+| |Hand Detection| |AI|C++|Development in-progress|
+| |TypefaceHelper| |Functional|Java|Development in-progress|
+| |Prefs| |Functional|Java|Development in-progress|
+| |AppCrashTracker| |Functional|Java|Development in-progress|
+| |HDImageView| |UI|Java|Development in-progress|
+| |jackpocket/android_scratchoff| |UI|Kotlin|Development in-progress|
+| |FastScroll-RecyclerView| |UI|Java|Development in-progress|
+| |CalendarDateView| |UI|Java|Development Completed|
+| |UniversalPickerDialog| |Layout|Java|Development Completed|
+| |TVM| |Compiler|C++|Development Completed|
+| |ZGallery| |Layout|Java|Development Completed|
+| |slidetoact| |UI|Kotlin|Development Completed|
 |69|UniversalPickerDialog|[UniversalPickerDialog](https://github.com/applibgroup/UniversalPickerDialog)|Layout|Java|Development in-progress|
 |70|ZGallery|[ZGallery](https://github.com/applibgroup/ZGallery)|Layout|Java|Development Completed|
 |71|slidetoact|[slidetoact](https://github.com/applibgroup/slidetoact)|UI|Kotlin|Development Completed|
