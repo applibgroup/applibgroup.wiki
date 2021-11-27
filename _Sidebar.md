@@ -6,6 +6,7 @@
 * [Becoming a committer](https://github.com/applibgroup/applibgroup/wiki/Becoming-a-committer)
 * [Communication Channels](https://github.com/applibgroup/applibgroup/wiki/Communication-Channels)
 * [Self-Learning Courses](https://github.com/applibgroup/applibgroup/wiki/Self-Learning-for-New-Joiners)
+* [JavaScript in HarmonyOS](https://github.com/applibgroup/applibgroup/wiki/JavaScript-in-HarmonyOS)
 * [Current Project status and links](https://github.com/applibgroup/applibgroup/wiki/Current-Project-status-and-links)
 * [Contributing Guidelines](https://github.com/applibgroup/applibgroup/wiki/Contributing-Guidelines)
 * [Developer Self-Check](https://github.com/applibgroup/applibgroup/wiki/Developer-Self-Check)
