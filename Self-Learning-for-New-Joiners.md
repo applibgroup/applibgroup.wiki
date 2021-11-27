@@ -23,6 +23,9 @@ https://github.com/applibgroup/applibgroup/wiki/HarmonyOS-Environment-Setup
 1. **HMOS Training:**<br>
 https://www.youtube.com/playlist?list=PLRrqeu3aCzBuyB0Fa8BS7DrVs_IeD9hO3
 
+1. **JavaScript in HarmonyOS:**<br>
+https://github.com/applibgroup/applibgroup/wiki/JavaScript-in-HarmonyOS
+
 1. **Porting Guide:**<br>
 https://codelabs.applibgroup.dev/
 
