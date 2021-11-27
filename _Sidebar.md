@@ -44,3 +44,4 @@
 * [SwitchView](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/SwitchView/SwitchView_DeveloperGuide.md)
 * [WaveSideBar](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/WaveSideBar/WaveSideBar_ExperienceGuide.md)
 * [SlidingDrawer](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/SlidingDrawer/SldingDrawer.md)
+* [FloatingGroupExpandableListView](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/FloatingGroupExpandableListViewGuide/FGELView.md)
