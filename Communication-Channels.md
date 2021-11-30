@@ -15,7 +15,7 @@ Also, you can reach on us <Info@applibgroup.dev>
 <a href="https://twitter.com/applibgroup"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Twitter.png" height="60" width="60"></a>
 <a href="https://www.youtube.com/channel/UCbHrg3UTvtODxF-mEQMpfFQ"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Youtube.png" height="60" width="60"></a>
 
-Check our ongoing events and released libraries in below links:<br>
+Check our ongoing events and released libraries in below links:<br><br>
 **Maven:** https://repo1.maven.org/maven2/dev/applibgroup/<br>
 **Gittee:** <br>
 **Code Statistics:** <br>
