@@ -15,9 +15,9 @@ Also, you can reach on us <Info@applibgroup.dev>
 <a href="https://twitter.com/applibgroup"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Twitter.png" height="60" width="60"></a>
 <a href="https://www.youtube.com/channel/UCbHrg3UTvtODxF-mEQMpfFQ"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Youtube.png" height="60" width="60"></a>
 
-Check our ongoing events and released libraries in below links:<br><br>
-**Maven:** https://repo1.maven.org/maven2/dev/applibgroup/<br>
-**Gittee:** https://gitee.com/openharmony-tpc <br>
-**Code Statistics:** <br>
-**Libathon Page:** https://www.incubateind.com/hack/libathon <br>
-**GitHub Wiki:** https://github.com/applibgroup/applibgroup/wiki <br>
+Ongoing Events and Applibgroup Wiki:<br><br>
+<a href="https://www.incubateind.com/hack/libathon"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/libathon.png" height="60" width="60"></a>
+<a href="https://github.com/applibgroup/applibgroup/wiki"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/wiki.jpg" height="60" width="60"></a>
+Released HarmonyOS Libraries:<br><br>
+<a href="https://repo1.maven.org/maven2/dev/applibgroup/"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/maven.png" height="60" width="60"></a>
+<a href="https://gitee.com/openharmony-tpc"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/gitee.png" height="60" width="60"></a>
