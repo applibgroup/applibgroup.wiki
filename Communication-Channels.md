@@ -17,7 +17,7 @@ Also, you can reach on us <Info@applibgroup.dev>
 
 Check our ongoing events and released libraries in below links:<br><br>
 **Maven:** https://repo1.maven.org/maven2/dev/applibgroup/<br>
-**Gittee:** <br>
+**Gittee:** https://gitee.com/openharmony-tpc <br>
 **Code Statistics:** <br>
 **Libathon Page:** https://www.incubateind.com/hack/libathon <br>
 **GitHub Wiki:** https://github.com/applibgroup/applibgroup/wiki <br>
