@@ -1,6 +1,7 @@
 Below are the ways you can reach us on Queries and support on project we host on Github.
 
-***Join the community communication tool Discord:***<br><https://discord.gg/2fpxnwvSeF> 
+***Join the community communication tool Discord:*** - https://discord.gg/2fpxnwvSeF<br>
+<a href="https://discord.gg/2fpxnwvSeF"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Discord.png" height="60" width="340"></a>
 <br><br>
 Also, you can reach on us <Info@applibgroup.dev>
 <br><br>
