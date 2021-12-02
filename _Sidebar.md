@@ -46,3 +46,8 @@
 * [WaveSideBar](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/WaveSideBar/WaveSideBar_ExperienceGuide.md)
 * [SlidingDrawer](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/SlidingDrawer/SldingDrawer.md)
 * [FloatingGroupExpandableListView](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/FloatingGroupExpandableListViewGuide/FGELView.md)
+* [FloatingActionButton](https://github.com/applibgroup/applibgroup/blob/LibraryGuides/developersGuide/FloatingActionButtton/FloatingActionButton.md)
+* [MaterialDialogs](https://github.com/applibgroup/applibgroup/blob/LibraryGuides/developersGuide/MaterialDialogs/MaterialDialogUserGuide.md)
+* [OkGo](https://github.com/applibgroup/applibgroup/blob/LibraryGuides/developersGuide/OkGo/OKHTTPOKGO.md)
+* [SimpleCropView](https://github.com/applibgroup/applibgroup/blob/LibraryGuides/developersGuide/SimpleCropView/SimpleCropView.md)
+* [OhosGifDrawable](https://github.com/applibgroup/applibgroup/blob/LibraryGuides/developersGuide/ohosGifDrawable/ohos-gif-drawable_ExperienceGuide.md)
