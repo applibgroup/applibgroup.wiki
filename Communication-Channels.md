@@ -17,9 +17,18 @@ Also, you can reach on us <Info@applibgroup.dev>
 |<a href="https://twitter.com/applibgroup"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Twitter.png" height="60" width="60"></a>|https://twitter.com/applibgroup|
 |<a href="https://www.youtube.com/applibengineeringgroup"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Youtube.png" height="60" width="60"></a>|https://www.youtube.com/applibengineeringgroup|
 
-**Ongoing Events and Applibgroup Wiki:**<br><br>
-<a href="https://www.incubateind.com/hack/libathon"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/libathon.jpg" height="60" width="120"></a>
-<a href="https://github.com/applibgroup/applibgroup/wiki"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/wiki.png" height="60" width="60"></a><br><br>
-**Released HarmonyOS Libraries:**<br><br>
-<a href="https://repo1.maven.org/maven2/dev/applibgroup/"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/maven.png" height="60" width="60"></a>
-<a href="https://gitee.com/openharmony-tpc"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/gitee.png" height="60" width="120"></a>
+**Ongoing Events:**<br>
+|Events|Link|
+|:-:|-|
+|<a href="https://www.incubateind.com/hack/libathon"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/libathon.jpg" height="60" width="120"></a>|https://www.incubateind.com/hack/libathon|
+
+**Applibgroup Official Sites:**<br>
+|Sites|Link|
+|:-:|-|
+|<a href="https://github.com/applibgroup/applibgroup/wiki"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/wiki.png" height="60" width="60"></a>|https://github.com/applibgroup/applibgroup/wiki|
+
+**Released HarmonyOS Libraries:**<br>
+|Platforms|Link|
+|:-:|-|
+|<a href="https://repo1.maven.org/maven2/dev/applibgroup/"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/maven.png" height="60" width="60"></a>|https://repo1.maven.org/maven2/dev/applibgroup/|
+|<a href="https://gitee.com/openharmony-tpc"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/gitee.png" height="60" width="120"></a>|https://gitee.com/openharmony-tpc|
