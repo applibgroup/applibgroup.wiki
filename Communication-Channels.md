@@ -20,15 +20,16 @@ Also, you can reach on us <Info@applibgroup.dev>
 **Ongoing Events:**<br>
 |Events|Link|
 |:-:|-|
-|<a href="https://www.incubateind.com/hack/libathon"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/libathon.jpg" height="60" width="120"></a>|https://www.incubateind.com/hack/libathon|
+|<a href="https://www.incubateind.com/hack/libathon"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Libathon.jpg" height="60" width="120"></a>|https://www.incubateind.com/hack/libathon|
 
 **Applibgroup Official Sites:**<br>
 |Sites|Link|
 |:-:|-|
-|<a href="https://github.com/applibgroup/applibgroup/wiki"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/wiki.png" height="60" width="60"></a>|https://github.com/applibgroup/applibgroup/wiki|
+|<a href="https://www.applibgroup.dev/"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Applibgroup.png" height="60" width="60"></a>|https://www.applibgroup.dev/|
+|<a href="https://github.com/applibgroup/applibgroup/wiki"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Wiki.png" height="60" width="60"></a>|https://github.com/applibgroup/applibgroup/wiki|
 
 **Released HarmonyOS Libraries:**<br>
 |Platforms|Link|
 |:-:|-|
-|<a href="https://repo1.maven.org/maven2/dev/applibgroup/"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/maven.png" height="60" width="60"></a>|https://repo1.maven.org/maven2/dev/applibgroup/|
-|<a href="https://gitee.com/openharmony-tpc"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/gitee.png" height="60" width="120"></a>|https://gitee.com/openharmony-tpc|
+|<a href="https://repo1.maven.org/maven2/dev/applibgroup/"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Maven.png" height="60" width="60"></a>|https://repo1.maven.org/maven2/dev/applibgroup/|
+|<a href="https://gitee.com/openharmony-tpc"><img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/Communication_Channels_Gitee.png" height="60" width="60"></a>|https://gitee.com/openharmony-tpc|
