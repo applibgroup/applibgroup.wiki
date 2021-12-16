@@ -93,13 +93,13 @@
 |91|slidetoact| [slidetoact](https://github.com/applibgroup/slidetoact) |UI|Kotlin|Development Completed|
 |92|Circular view pager| [CircularViewPager](https://github.com/applibgroup/CircularViewPager) |UI|Java|Development Completed|
 |93|Richbuttons| [RichButtons](https://github.com/applibgroup/RichButtons) |UI|Java, XML|Development Completed|
-|94|CircleSeekbar| |UI|Java|Development Completed|
+|94|CircleSeekbar| [CircleSeekbar](https://github.com/applibgroup/CircleSeekbar) |UI|Java|Development Completed|
 |95|CalendarDateView| [CalendarDateView](https://github.com/applibgroup/CalendarDateView) |UI|Java|Development Completed|
 |96|UniversalPickerDialog| [UniversalPickerDialog](https://github.com/applibgroup/UniversalPickerDialog) |Layout|Java|Development Completed|
 |97|ZzHorizontalProgressBar| [ZzHorizontalProgressBar](https://github.com/applibgroup/ZzHorizontalProgressBar) |UI|Java|Development Completed|
-|98|KitKatEmoji| |Functional|Java|Development Completed|
+|98|KitKatEmoji| [KitKatEmoji](https://github.com/applibgroup/KitKatEmoji) |Functional|Java|Development Completed|
 |99|TypefaceHelper| [TypefaceHelper](https://github.com/applibgroup/TypefaceHelper) |Functional|Java|Development Completed|
-|100|TextWithImageDrawable| |Layout|Java|Development Completed|
+|100|TextWithImageDrawable| [TextWithImageDrawable](https://github.com/applibgroup/TextWithImageDrawable) |Layout|Java|Development Completed|
 |101|AppCrashTracker| [AppCrashTracker](https://github.com/applibgroup/AppCrashTracker) |Functional|Java|Development Completed|
 |102|Base| [Base](https://github.com/applibgroup/Base) |Layout|Java|Development Completed|
 |103|SlideActionView| [SlideActionView](https://github.com/applibgroup/SlideActionView) |UI|Java|Development Completed|
@@ -110,24 +110,24 @@
 |108|wearable-reply| [Wearable-reply](https://github.com/applibgroup/Wearable-reply) |Functional|Java|Development Completed|
 |109|YCShopDetailLayout| [YCShopDetailLayout](https://github.com/applibgroup/YCShopDetailLayout) |Layout|Java|Development Completed|
 |110|GBSlideBar| [GBSlideBar](https://github.com/applibgroup/GBSlideBar) |Animation|Java|Development Completed|
-|111|tab-digit| |Animation|Java|Development Completed|
+|111|tab-digit| [tab-digit](https://github.com/applibgroup/tab-digit) |Animation|Java|Development Completed|
 |112|TVM| [TVM](https://github.com/applibgroup/TVM) |Compiler|C++|Development Completed|
 |113|Hand Detection| [HandDetection](https://github.com/applibgroup/HandDetection) |Detector|Java|Development Completed|
-|114|StyleTransfer| | | |Development Completed|
-|115|FoodClassification| | | |Development Completed|
-|116|nice-spinner| |UI|Java|Development Completed|
+|114|StyleTransfer| [StyleTransfer](https://github.com/applibgroup/StyleTransfer) |Tool|Java|Development Completed|
+|115|FoodClassification| [FoodClassification](https://github.com/applibgroup/FoodClassification) |Functional|Java|Development Completed|
+|116|nice-spinner| [nice-spinner](https://github.com/applibgroup/nice-spinner) |UI|Java|Development Completed|
 |117|AndroidUtils| [OHOSUtils](https://github.com/applibgroup/OHOSUtils) |Utilities|Java|Development Completed|
-|118|TypedPreferences| | | |Development Completed|
-|119|AppRate-for-Android| | | |Development Completed|
-|120|Dpreference| | | |Development Completed|
-|121|TextCounter| | | |Development Completed|
-|122|SuperEditText| | | |Development Completed|
-|123|PullDownView| | | |Development Completed|
-|124|TextViewOverflowing| | | |Development Completed|
-|125|NaturalDateFormat| | | |Development Completed|
-|126|CircularProgressBar| | | |Development Completed|
-|127|AndroidChannel| | | |Development Completed|
-|128|TitleLayout| |Layout|Java|Development Completed|
+|118|TypedPreferences| [TypedPreferences](https://github.com/applibgroup/TypedPreferences) |Functional|Java|Development Completed|
+|119|AppRate-for-Android| [AppRate-for-ohos](https://github.com/applibgroup/AppRate-for-ohos) |UserExperience|Java|Development Completed|
+|120|Dpreference| [DPreference](https://github.com/applibgroup/DPreference) |Functional|Java|Development Completed|
+|121|TextCounter| [TextCounter](https://github.com/applibgroup/TextCounter) |Functional|Java|Development Completed|
+|122|SuperEditText| [SuperEditText](https://github.com/applibgroup/SuperEditText) |Functional|Java|Development Completed|
+|123|PullDownView| [PullDownView](https://github.com/applibgroup/PullDownView) |UI|Java|Development Completed|
+|124|TextViewOverflowing| [TextViewOverflowing](https://github.com/applibgroup/TextViewOverflowing) |Functional|Java|Development Completed|
+|125|NaturalDateFormat| [NaturalDateFormat](https://github.com/applibgroup/NaturalDateFormat) |Tool|Java|Development Completed|
+|126|CircularProgressBar| [CircularProgressbar](https://github.com/applibgroup/CircularProgressbar) |Animation|Java|Development Completed|
+|127|AndroidChannel| [OHOSChannel](https://github.com/applibgroup/OHOSChannel) |Functional|Java|Development Completed|
+|128|TitleLayout| [TitleLayout](https://github.com/applibgroup/TitleLayout) |Layout|Java|Development Completed|
 |129|UnifiedContactPicker| [UnifiedContactPicker](https://github.com/applibgroup/UnifiedContactPicker) |Layout|Java|Development Completed|
 |130|FlexibleCalendar| [FlexibleCalendar](https://github.com/applibgroup/FlexibleCalendar) |UI|Java|Development Completed|
 |131|SpannableTextView| [SpannableTextView](https://github.com/applibgroup/SpannableTextView) |Functional|Java|Development Completed|
