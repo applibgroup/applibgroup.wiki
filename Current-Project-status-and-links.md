@@ -51,7 +51,7 @@
 |49|Forcelayout| |UI|Kotlin|Development in-progress|
 |50|HijriDatePicker| [HijriDatePicker](https://github.com/applibgroup/HijriDatePicker) |Layout|Java|Development in-progress|
 |51|Prefs| [Prefs](https://github.com/applibgroup/Prefs) |Functional|Java|Development in-progress|
-|52|androidmads/SQLite2XL | |Functional|Java|Development in-progress|
+|52|FastScroll-RecyclerView| [FastScroll-RecyclerView](https://github.com/applibgroup/FastScroll-RecyclerView) |UI|Java|Development in-progress|
 |53|CacheUtilsLibrary| [CacheUtilsLibrary](https://github.com/applibgroup/CacheUtilsLibrary) |Functional|Java|Development in-progress|
 |54|packagehunter| |Functional|Java|Development in-progress|
 |55|Sherlock| |Functional|Java|Development in-progress|
@@ -60,7 +60,7 @@
 |58|ReActiveAndroid| |Database|Java|Development in-progress|
 |59|Scripto| |Functional|Java, JS|Development in-progress|
 |60|WebViewJavascriptBridge| |Functional|Java|Development in-progress|
-|61|youtube-android-player-helper| |Functional|Java|Development in-progress|
+|61|jackpocket/android_scratchoff| |UI|Kotlin|Development in-progress|
 |62|android-swipecards-view| |Layout|Java|Development in-progress|
 |63|Vorolay| |Layout|Java|Development in-progress|
 |64|CardStackView| |UI|Java|Development in-progress|
@@ -87,8 +87,8 @@
 |85|PasswordInputView| | | |Development in-progress|
 |86|VerificationCodeView| | | |Development in-progress|
 |87|HDImageView| |UI|Java|Development in-progress|
-|88|jackpocket/android_scratchoff| |UI|Kotlin|Development in-progress|
-|89|FastScroll-RecyclerView| [FastScroll-RecyclerView](https://github.com/applibgroup/FastScroll-RecyclerView) |UI|Java|Development in-progress|
+|88|youtube-android-player-helper| [youtube-ohos-player-helper](https://github.com/applibgroup/youtube-ohos-player-helper) |Functional|Java|Development Completed|
+|89|androidmads/SQLite2XL| [SQLite2XL](https://github.com/applibgroup/SQLite2XL) |Functional|Java|Development Completed|
 |90|ZGallery| [ZGallery](https://github.com/applibgroup/ZGallery) |Layout|Java|Development Completed|
 |91|slidetoact| [slidetoact](https://github.com/applibgroup/slidetoact) |UI|Kotlin|Development Completed|
 |92|Circular view pager| [CircularViewPager](https://github.com/applibgroup/CircularViewPager) |UI|Java|Development Completed|
