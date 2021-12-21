@@ -52,3 +52,4 @@
 * [SimpleCropView](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/SimpleCropView/SimpleCropView.md)
 * [OhosGifDrawable](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/ohosGifDrawable/ohos-gif-drawable_ExperienceGuide.md)
 * [Confetti](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/Confetti/Confetti.md)
+* [CircularProgressView](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/CircularProgressView/CircularProgresview.md)
