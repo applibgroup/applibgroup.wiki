@@ -2,7 +2,7 @@
 |:-:|-|:-:|:-:|:-:|:-:|
 |1|SlidingIntroScreen| |Animation|Java|Development in-progress|
 |2|AndroidUtilities| [HMOSUtilities](https://github.com/applibgroup/HMOSUtilities) |Tool|Java|Development in-progress|
-|3|Android-DraggableGridViewPager| |Layout|Java|Development in-progress|
+|3|Android-DraggableGridViewPager| [OHOS-DraggableGridViewPager](https://github.com/applibgroup/OHOS-DraggableGridViewPager) |Layout|Java|Development in-progress|
 |4|GuideView| [GuideView](https://github.com/applibgroup/GuideView) |UI|Java|Development in-progress|
 |5|StateManager| [StateManager](https://github.com/applibgroup/StateManager) |Functional|Java|Development in-progress|
 |6|ZBanner| [ZBanner](https://github.com/applibgroup/ZBanner) |UI|Java|Development in-progress|
