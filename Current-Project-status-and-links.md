@@ -56,18 +56,18 @@
 |54|BSlideBar| [GBSlideBar](https://github.com/applibgroup/GBSlideBar) |Animation|Java|Development Completed|
 |55|tab-digit| [tab-digit](https://github.com/applibgroup/tab-digit) |Animation|Java|Development Completed|
 |56|bubble-icon-tabbar-android| |UI|Java|Development Completed|
-|57|flashy-tabbar-android| |UI|Java|Development Completed|
+|57|flashy-tabbar-android| [flashy-tabbar-ohos](https://github.com/applibgroup/flashy-tabbar-ohos) |UI|Java|Development Completed|
 |58|FancyFacebookBadge-Android| [FancyFacebookBadge-HMOS](https://github.com/applibgroup/FancyFacebookBadge-HMOS) |UI|Java|Development Completed|
 |59|TVM| [TVM](https://github.com/applibgroup/TVM) |Compiler|C++|Development Completed|
 |60|Hand Detection| [HandDetection](https://github.com/applibgroup/HandDetection) |Detector|Java|Development Completed|
 |61|StyleTransfer| [StyleTransfer](https://github.com/applibgroup/StyleTransfer) |Tool|Java|Development Completed|
 |62|FoodClassification| [FoodClassification](https://github.com/applibgroup/FoodClassification) |Functional|Java|Development Completed|
-|63|VideoActionDetection| | | |Development Completed|
-|64|Calligraphy| |Font Design|Java|Development Completed|
-|65|SwipeMenuListView| |UI|Java|Development Completed|
+|63|VideoActionDetection| [VideoActionDetection](https://github.com/applibgroup/VideoActionDetection) |Functional|Java|Development Completed|
+|64|Calligraphy| [Calligraphy](https://github.com/applibgroup/Calligraphy) |Font Design|Java|Development Completed|
+|65|SwipeMenuListView| [SwipeMenuListView](https://github.com/applibgroup/SwipeMenuListView) |UI|Java|Development Completed|
 |66|nice-spinner| [nice-spinner](https://github.com/applibgroup/nice-spinner) |UI|Java|Development Completed|
-|67|Toasty| |Animation|Java|Development Completed|
-|68|RippleEffect| |Animation|Java|Development Completed|
+|67|Toasty| [Toasty](https://github.com/applibgroup/Toasty) |Animation|Java|Development Completed|
+|68|RippleEffect| [RippleEffect](https://github.com/applibgroup/RippleEffect) |Animation|Java|Development Completed|
 |69|AndroidUtils| [OHOSUtils](https://github.com/applibgroup/OHOSUtils) |Utilities|Java|Development Completed|
 |70|TypedPreferences| [TypedPreferences](https://github.com/applibgroup/TypedPreferences) |Functional|Java|Development Completed|
 |71|AppRate-for-Android| [AppRate-for-ohos](https://github.com/applibgroup/AppRate-for-ohos) |UserExperience|Java|Development Completed|
@@ -78,19 +78,19 @@
 |76|TextViewOverflowing| [TextViewOverflowing](https://github.com/applibgroup/TextViewOverflowing) |Functional|Java|Development Completed|
 |77|NaturalDateFormat| [NaturalDateFormat](https://github.com/applibgroup/NaturalDateFormat) |Tool|Java|Development Completed|
 |78|CircularProgressBar| [CircularProgressbar](https://github.com/applibgroup/CircularProgressbar) |Animation|Java|Development Completed|
-|79|MultiStateView| | |Java|Development Completed|
-|80|EasyGuideView| | |Java|Development Completed|
-|81|PercentVisibleLayout| |Functional|Java|Development Completed|
-|82|FAImageView| | |Java|Development Completed|
+|79|MultiStateView| [MultiStateView](https://github.com/applibgroup/MultiStateView) |UI|Java|Development Completed|
+|80|EasyGuideView| [EasyGuideView](https://github.com/applibgroup/EasyGuideView) |UI|Java|Development Completed|
+|81|PercentVisibleLayout| [PercentVisibleLayout](https://github.com/applibgroup/PercentVisibleLayout) |Functional|Java|Development Completed|
+|82|FAImageView| [FAImageView](https://github.com/applibgroup/FAImageView) |Animation|Java|Development Completed|
 |83|AndroidChannel| [OHOSChannel](https://github.com/applibgroup/OHOSChannel) |Functional|Java|Development Completed|
-|84|LoadingButton| |Animation|Java|Development Completed|
-|85|WaveProgressView| |Animation|Java|Development Completed|
-|86|RevealLayout| |Layout|Java|Development Completed|
+|84|LoadingButton| [LoadingButton](https://github.com/applibgroup/LoadingButton) |Animation|Java|Development Completed|
+|85|WaveProgressView| [WaveProgressView](https://github.com/applibgroup/WaveProgressView) |Animation|Java|Development Completed|
+|86|RevealLayout| [RevealLayout](https://github.com/applibgroup/RevealLayout) |Layout|Java|Development Completed|
 |87|TitleLayout| [TitleLayout](https://github.com/applibgroup/TitleLayout) |Layout|Java|Development Completed|
-|88|HintAnim-EditText| | |Java|Development Completed|
-|89|PasswordInputView| | |Java|Development Completed|
-|90|VerificationCodeView| | |Java|Development Completed|
-|91|TastyToast| |Animation|Java|Development Completed|
+|88|HintAnim-EditText| [HintAnim-EditText](https://github.com/applibgroup/HintAnim-EditText) |Animation|Java|Development Completed|
+|89|PasswordInputView| [PasswordInputView](https://github.com/applibgroup/PasswordInputView) |UI|Java|Development Completed|
+|90|VerificationCodeView| [VerificationCodeView](https://github.com/applibgroup/VerificationCodeView) |Animation|Java|Development Completed|
+|91|TastyToast| [TastyToast](https://github.com/applibgroup/TastyToast) |Animation|Java|Development Completed|
 |92|UnifiedContactPicker| [UnifiedContactPicker](https://github.com/applibgroup/UnifiedContactPicker) |Layout|Java|Development Completed|
 |93|FlexibleCalendar| [FlexibleCalendar](https://github.com/applibgroup/FlexibleCalendar) |UI|Java|Development Completed|
 |94|SpannableTextView| [SpannableTextView](https://github.com/applibgroup/SpannableTextView) |Functional|Java|Development Completed|
