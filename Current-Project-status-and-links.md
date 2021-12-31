@@ -17,7 +17,7 @@
 |15|Android-Week-View| |Layout|Java|Development in-progress|
 |16|MarsDaemon| |Functional|Java|Development in-progress|
 |17|FlyRefresh| |Layout|Java|Development in-progress|
-|18|JustifyTextView| [https://github.com/applibgroup/JustifyTextView](https://github.com/applibgroup/JustifyTextView) |Functional|Java|Development in-progress|
+|18|JustifyTextView| [JustifyTextView](https://github.com/applibgroup/JustifyTextView) |Functional|Java|Development in-progress|
 |19|MaskFormatter| | |Java|Development in-progress|
 |20|HDImageView| |UI|Java|Development in-progress|
 |21|jackpocket/android_scratchoff| [ohos_scratchoff](https://github.com/applibgroup/ohos_scratchoff) |UI|Kotlin|Development in-progress|
