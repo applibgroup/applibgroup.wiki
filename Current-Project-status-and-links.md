@@ -1,23 +1,23 @@
 |SN|Library Name|Link|Type of Library|Language|Status|
 |:-:|-|:-:|:-:|:-:|:-:|
 |1|SlidingIntroScreen| |Animation|Java|Development in-progress|
-|2|AndroidUtilities| |Tool|Java|Development in-progress|
-|3|Android-DraggableGridViewPager| |Layout|Java|Development in-progress|
-|4|GuideView| |UI|Java|Development in-progress|
+|2|AndroidUtilities| [HMOSUtilities](https://github.com/applibgroup/HMOSUtilities) |Tool|Java|Development in-progress|
+|3|Android-DraggableGridViewPager| [OHOS-DraggableGridViewPager](https://github.com/applibgroup/OHOS-DraggableGridViewPager) |Layout|Java|Development in-progress|
+|4|GuideView| [GuideView](https://github.com/applibgroup/GuideView) |UI|Java|Development in-progress|
 |5|StateManager| [StateManager](https://github.com/applibgroup/StateManager) |Functional|Java|Development in-progress|
 |6|ZBanner| [ZBanner](https://github.com/applibgroup/ZBanner) |UI|Java|Development in-progress|
 |7|Forcelayout| |UI|Kotlin|Development in-progress|
 |8|HijriDatePicker| [HijriDatePicker](https://github.com/applibgroup/HijriDatePicker) |Layout|Java|Development in-progress|
 |9|ReActiveAndroid| |Database|Java|Development in-progress|
-|10|Scripto| |Functional|Java, JS|Development in-progress|
-|11|WebViewJavascriptBridge| |Functional|Java|Development in-progress|
-|12|Vorolay| |Layout|Java|Development in-progress|
-|13|emojireactionview| |UI|Java|Development in-progress|
+|10|Scripto| [Scripto](https://github.com/applibgroup/Scripto) |Functional|Java, JS|Development in-progress|
+|11|WebViewJavascriptBridge| [WebViewJavascriptBridge](https://github.com/applibgroup/WebViewJavascriptBridge) |Functional|Java|Development in-progress|
+|12|Vorolay| [Vorolay](https://github.com/applibgroup/Vorolay) |Layout|Java|Development in-progress|
+|13|emojireactionview| [EmojiReactionView](https://github.com/applibgroup/EmojiReactionView) |UI|Java|Development in-progress|
 |14|liquid-swipe-android| |UI|Java|Development in-progress|
 |15|Android-Week-View| |Layout|Java|Development in-progress|
 |16|MarsDaemon| |Functional|Java|Development in-progress|
 |17|FlyRefresh| |Layout|Java|Development in-progress|
-|18|JustifyTextView| |Functional|Java|Development in-progress|
+|18|JustifyTextView| [https://github.com/applibgroup/JustifyTextView](https://github.com/applibgroup/JustifyTextView) |Functional|Java|Development in-progress|
 |19|MaskFormatter| | |Java|Development in-progress|
 |20|HDImageView| |UI|Java|Development in-progress|
 |21|jackpocket/android_scratchoff| [ohos_scratchoff](https://github.com/applibgroup/ohos_scratchoff) |UI|Kotlin|Development in-progress|
