@@ -20,16 +20,16 @@
 |18|JustifyTextView| |Functional|Java|Development in-progress|
 |19|MaskFormatter| | |Java|Development in-progress|
 |20|HDImageView| |UI|Java|Development in-progress|
-|21|jackpocket/android_scratchoff| |UI|Kotlin|Development in-progress|
+|21|jackpocket/android_scratchoff| [ohos_scratchoff](https://github.com/applibgroup/ohos_scratchoff) |UI|Kotlin|Development in-progress|
 |22|FastScroll-RecyclerView| [FastScroll-RecyclerView](https://github.com/applibgroup/FastScroll-RecyclerView) |UI|Java|Development in-progress|
 |23|ZGallery| [ZGallery](https://github.com/applibgroup/ZGallery) |Layout|Java|Development Completed|
 |24|slidetoact| [slidetoact](https://github.com/applibgroup/slidetoact) |UI|Kotlin|Development Completed|
 |25|Circular view pager| [CircularViewPager](https://github.com/applibgroup/CircularViewPager) |UI|Java|Development Completed|
 |26|Richbuttons| [RichButtons](https://github.com/applibgroup/RichButtons) |UI|Java, XML|Development Completed|
-|27|erchenger/SizeAdjustingTextView| |Functional|Java|Development Completed|
+|27|erchenger/SizeAdjustingTextView| [SizeAdjustingTextView](https://github.com/applibgroup/SizeAdjustingTextView) |Functional|Java|Development Completed|
 |28|CircleSeekbar| [CircleSeekbar](https://github.com/applibgroup/CircleSeekbar) |UI|Java|Development Completed|
 |29|CalendarDateView| [CalendarDateView](https://github.com/applibgroup/CalendarDateView) |UI|Java|Development Completed|
-|30|lufficc/StateLayout| |Layout|Java|Development Completed|
+|30|lufficc/StateLayout| [StateLayout](https://github.com/applibgroup/StateLayout) |Layout|Java|Development Completed|
 |31|UniversalPickerDialog| [UniversalPickerDialog](https://github.com/applibgroup/UniversalPickerDialog) |Layout|Java|Development Completed|
 |32|ZzHorizontalProgressBar| [ZzHorizontalProgressBar](https://github.com/applibgroup/ZzHorizontalProgressBar) |UI|Java|Development Completed|
 |33|KitKatEmoji| [KitKatEmoji](https://github.com/applibgroup/KitKatEmoji) |Functional|Java|Development Completed|
@@ -40,22 +40,22 @@
 |38|AppCrashTracker| [AppCrashTracker](https://github.com/applibgroup/AppCrashTracker) |Functional|Java|Development Completed|
 |39|Base| [Base](https://github.com/applibgroup/Base) |Layout|Java|Development Completed|
 |40|CacheUtilsLibrary| [CacheUtilsLibrary](https://github.com/applibgroup/CacheUtilsLibrary) |Functional|Java|Development Completed|
-|41|packagehunter| |Functional|Java|Development Completed|
-|42|Sherlock| |Functional|Java|Development Completed|
+|41|packagehunter| [packagehunter](https://github.com/applibgroup/packagehunter) |Functional|Java|Development Completed|
+|42|Sherlock| [Sherlock](https://github.com/applibgroup/Sherlock) |Functional|Java|Development Completed|
 |43|SlideActionView| [SlideActionView](https://github.com/applibgroup/SlideActionView) |UI|Java|Development Completed|
 |44|RainyView| [RainyView](https://github.com/applibgroup/RainyView) |Animation|Java|Development Completed|
 |45|FeedbackDialog| [FeedbackDialog](https://github.com/applibgroup/FeedbackDialog) |UI|Java|Development Completed|
 |46|android-vertical-stepper-view| [HMOS-vertical-stepper-view](https://github.com/applibgroup/HMOS-vertical-stepper-view) |Layout|Java|Development Completed|
-|47|OpenWeatherMap-Android-Library| |Functional|Java|Development Completed|
+|47|OpenWeatherMap-Android-Library| [OpenWeatherMap-ohos-library](https://github.com/applibgroup/OpenWeatherMap-ohos-library) |Functional|Java|Development Completed|
 |48|JustBar| [JustBar](https://github.com/applibgroup/JustBar) |UI|Java|Development Completed|
-|49|WaveLoading| |Animation|Java|Development Completed|
+|49|WaveLoading| [WaveLoading](https://github.com/applibgroup/WaveLoading) |Animation|Java|Development Completed|
 |50|wearable-reply| [Wearable-reply](https://github.com/applibgroup/Wearable-reply) |Functional|Java|Development Completed|
 |51|YCShopDetailLayout| [YCShopDetailLayout](https://github.com/applibgroup/YCShopDetailLayout) |Layout|Java|Development Completed|
 |52|youtube-android-player-helper| [youtube-ohos-player-helper](https://github.com/applibgroup/youtube-ohos-player-helper) |Functional|Java|Development Completed|
-|53|android-swipecards-view| |Layout|Java|Development Completed|
+|53|android-swipecards-view| [OHOS-swipecards-view](https://github.com/applibgroup/OHOS-swipecards-view) |Layout|Java|Development Completed|
 |54|BSlideBar| [GBSlideBar](https://github.com/applibgroup/GBSlideBar) |Animation|Java|Development Completed|
 |55|tab-digit| [tab-digit](https://github.com/applibgroup/tab-digit) |Animation|Java|Development Completed|
-|56|bubble-icon-tabbar-android| |UI|Java|Development Completed|
+|56|bubble-icon-tabbar-android| [bubble-icon-tabbar-ohos](https://github.com/applibgroup/bubble-icon-tabbar-ohos) |UI|Java|Development Completed|
 |57|flashy-tabbar-android| [flashy-tabbar-ohos](https://github.com/applibgroup/flashy-tabbar-ohos) |UI|Java|Development Completed|
 |58|FancyFacebookBadge-Android| [FancyFacebookBadge-HMOS](https://github.com/applibgroup/FancyFacebookBadge-HMOS) |UI|Java|Development Completed|
 |59|TVM| [TVM](https://github.com/applibgroup/TVM) |Compiler|C++|Development Completed|
