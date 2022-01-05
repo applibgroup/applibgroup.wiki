@@ -62,3 +62,4 @@
 * [FlycoTabLayout](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/FlycoTabLayout_DeveloperGuide/FlycoTabLayout.md)
 * [MessageView](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/MessageView_DeveloperGuide/MessageView_ExperienceGuide.md)
 * [RxPreferences](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/Rx-PreferencesDeveloperGuide/Rx-Preferences.md)
+* [Toasty](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/Toasty_DeveloperGuide/Toasty_DeveloperGuide.md)
