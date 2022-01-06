@@ -64,3 +64,4 @@
 * [RxPreferences](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/Rx-PreferencesDeveloperGuide/Rx-Preferences.md)
 * [Toasty](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/Toasty_DeveloperGuide/Toasty_DeveloperGuide.md)
 * [ViewPageIndicator](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/ViewPageIndicator/Viewpagerdeveloperguide.md)
+* [HorizontalProgressBar](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/HorizontalProgressBar_ExperienceGuide/HorizontalProgressBar_ExperienceGuide.md)
