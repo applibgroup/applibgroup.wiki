@@ -8,7 +8,7 @@ We first need to complete the setup of the HarmonyOS development environment, wh
 
 * Download and install [DevEco Studio 3.0 Beta2 Software](https://developer.harmonyos.com/cn/develop/deveco-studio#download_beta).
 * Set up the DevEco Studio development environment. Before downloading SDK make some changes in _**country.region.xml**_. (Path:- **C:\Users\YourUserName...\AppData\Roaming\Huawei\DevEcoStudio3.0\options**)
-* In country.region.xml, change below property value to CN. (countryregion name="**CN**")
+* In _country.region.xml_, change below property value to CN. (**countryregion name="CN"**)
 * After making above changes, Go to **Settings -> SDK Manager -> HarmonyOS Legacy SDK**. Download SDK (**API version 7**)
 * The DevEco Studio development environment depends on the network environment. You need to connect to the network to ensure the normal use of the tool. You can configure the development environment according to the following two situations:
     1. If you can directly access the Internet, you only need to [download the HarmonyOS SDK](https://developer.harmonyos.com/en/docs/documentation/doc-guides/environment_config-0000001052902427) .
