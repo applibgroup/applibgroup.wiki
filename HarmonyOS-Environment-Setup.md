@@ -6,8 +6,9 @@ We first need to complete the setup of the HarmonyOS development environment, wh
 
    note : 1 or 2 working days will take for account verification and if not complete within 2 days please raise issue [ticket](https://developer.huawei.com/consumer/en/support/feedback/#/ticketlist)
 
-* Download [DevEco Studio 3.0 Beta2 Software](https://developer.harmonyos.com/cn/develop/deveco-studio#download_beta).
-* Set up the DevEco Studio development environment. The DevEco Studio development environment depends on the network environment. You need to connect to the network to ensure the normal use of the tool. You can configure the development environment according to the following two situations:
+* Download and install [DevEco Studio 3.0 Beta2 Software](https://developer.harmonyos.com/cn/develop/deveco-studio#download_beta).
+* Set up the DevEco Studio development environment. Before downloading SDK make some changes in 
+* The DevEco Studio development environment depends on the network environment. You need to connect to the network to ensure the normal use of the tool. You can configure the development environment according to the following two situations:
     1. If you can directly access the Internet, you only need to [download the HarmonyOS SDK](https://developer.harmonyos.com/en/docs/documentation/doc-guides/environment_config-0000001052902427) .
     2. If the network cannot directly access the Internet, it needs to be accessed through a proxy server. Please refer to [Configuring the Development Environment ](https://developer.harmonyos.com/en/docs/documentation/doc-guides/environment_config-0000001052902427#section11105193853519).
 * Developers can refer to the following link to complete the relevant configuration of device debugging:
