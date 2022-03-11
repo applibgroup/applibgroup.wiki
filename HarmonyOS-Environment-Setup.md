@@ -15,7 +15,7 @@ While register you need to provide bank details and ID proof for [identity verif
 * After installation, configure the development environment according to the following two situations:
     1. If you can directly access the Internet, you only need to download the [HarmonyOS SDK](https://developer.harmonyos.com/en/docs/documentation/doc-guides/environment_config-0000001052902427) .
     2. If the network cannot directly access the Internet, it needs to be accessed through a [proxy server](https://developer.harmonyos.com/en/docs/documentation/doc-guides/environment_config-0000001052902427#section11105193853519).
-> * If any SDK is not downloaded, please contact [info@applibgroup.dev](info@applibgroup.dev) or ping in [discord](https://discord.gg/2fpxnwvSeF) channel, we will provide SDK offline.<br>
+> * If any SDK is not downloaded, please contact info@applibgroup.dev or ping in [discord](https://discord.gg/2fpxnwvSeF) channel, we will provide SDK offline.<br>
 > * **SDK(API version-7)** needs to be installed in both **OpenHarmony SDK** and **HarmonyOS Legacy SDK**. API-7 required some config change, ping to your respective **SPOC** for it. 
 * Developers can refer to the following link to complete the relevant configuration of device debugging:
     1. [Use real device for debugging](https://developer.harmonyos.com/en/docs/documentation/doc-guides/ide_debug_device-0000001053822404)
