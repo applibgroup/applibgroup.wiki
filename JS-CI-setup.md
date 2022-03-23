@@ -1,0 +1,161 @@
+I. Configure project on Sonar Cloud
+Open https://sonarcloud.io/organizations/applibgroup/projects as admin
+
+1. For New Projects
+Press '+' button near profile icon > Analyze new project
+![image](https://user-images.githubusercontent.com/92848469/159669226-a570d6e0-1857-4674-a741-9f9fd831d7c3.png)
+
+
+
+
+Select a project in applib group repo > Set Up
+![Screenshot](https://user-images.githubusercontent.com/92848469/159671219-5710bad0-eadd-47b4-94aa-e8ef39b0d27b.PNG)
+
+
+
+
+With GitHub actions > Under GitHub Secret, Copy the Name and Value Fields
+![Screenshot1](https://user-images.githubusercontent.com/92848469/159680845-49b07a12-4333-492d-8ae8-2f68989bcfe0.PNG)
+
+
+
+
+2. If project is already Set up
+Select Project > Configure Analysis > With GitHub actions > Copy the Name and Value Fields
+![image](https://user-images.githubusercontent.com/92848469/159681460-42488603-8c1d-45fe-b147-9f4541540c53.png)
+
+
+
+
+3. Setup Secret in GitHub
+Open https://github.com/applibgroup/Neumorphism as admin Go to Project > Settings > Secrets > New Repository Secret
+
+![Screenshot2](https://user-images.githubusercontent.com/92848469/159682204-2aa0d729-f037-47fc-9774-8201f4370ffe.PNG)
+
+
+
+Enter the copied values from Sonarcloud
+![image](https://user-images.githubusercontent.com/92848469/159682312-299ae290-6645-4b37-a2ac-f3fc4adb6c84.png)
+
+
+
+
+ 
+
+II. Add the changes to build.gradle
+Edit build.gradle in the root directory and add the below lines of code
+
+// Top-level build file where you can add configuration options common to all sub-projects/modules.
+apply plugin: 'com.huawei.ohos.app'
+apply plugin: "org.sonarqube"
+
+//For instructions on signature configuration, see https://developer.harmonyos.com/en/docs/documentation/doc-guides/ide_debug_device-0000001053822404#EN-US_TOPIC_0000001154985555__section1112183053510
+ohos {
+    compileSdkVersion 6
+    defaultConfig {
+        compatibleSdkVersion 4
+    }
+}
+
+buildscript {
+    repositories {
+        maven {
+            url 'https://repo.huaweicloud.com/repository/maven/'
+        }
+        maven {
+            url 'https://developer.huawei.com/repo/'
+        }
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'com.huawei.ohos:hap:3.0.3.4'
+        classpath 'com.huawei.ohos:decctest:1.2.6.0'
+        classpath "org.sonarsource.scanner.gradle:sonarqube-gradle-plugin:3.3"
+    }
+}
+
+allprojects {
+    repositories {
+        maven {
+            url 'https://repo.huaweicloud.com/repository/maven/'
+        }
+        maven {
+            url 'https://developer.huawei.com/repo/'
+        }
+        mavenCentral()
+    }
+}
+
+sonarqube {
+    properties {
+        property "sonar.projectKey", "applibgroup_neumorphism"
+        property "sonar.organization", "applibgroup"
+        property "sonar.host.url", "https://sonarcloud.io/"
+        property "sonar.sources", "entry/src"
+        property "sonar.java.binaries", "entry/build"
+    }
+}
+Make sure to replace your project name and source paths accordingly
+
+ 
+
+III. Create Github Actions workflow
+After repo is created and all the code is added. click on the Actions in Project page and select "set up a work flow yourself"
+![Screenshot3](https://user-images.githubusercontent.com/92848469/159683343-832040d3-bfd5-45b5-949c-0e62b051405e.PNG)
+
+
+
+
+Add the below code to main.yml file 
+
+# This workflow will build a Harmony OS project with Gradle and analyse the code using Sonar cloud.
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  hello_world_job:
+    runs-on: windows-latest
+    name: Build and Analyse
+    steps:
+      - uses: actions/checkout@v2
+        with:
+          fetch-depth: 0
+      - name: Set up JDK 11
+        uses: actions/setup-java@v2
+        with:
+          java-version: '11'
+          distribution: 'adopt'
+      - uses: actions/setup-node@v2
+        with:
+          node-version: '14'
+      - run: npm install
+      - id: main
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+          LANG: JS
+        uses: applibgroup/HarmonyOs-build@v2.8
+      - name: Upload Artifact
+        uses: actions/upload-artifact@v2
+        with: 
+          name: assets-for-download
+          path: build\outputs\hap\debug\phone
+Once committed, you can find the code in "Neumorphism/.github/workflows/main.yml"
+
+ 
+
+IV. After Every commit the build will be triggered. Click on the Actions to see the build status.
+
+  
+![Screenshot4](https://user-images.githubusercontent.com/92848469/159684046-b0b97f0c-e471-4aff-9f59-1e3d425cc333.PNG)
+
+
+V. On successful run, reports generated can be viewed in Sonar Cloud under your project name.
+![Screenshot5](https://user-images.githubusercontent.com/92848469/159684446-6e00b658-b00d-4b14-b66d-87bb7dfe1e85.PNG)
+
+
+
