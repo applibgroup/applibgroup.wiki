@@ -33,68 +33,58 @@ Open https://github.com/applibgroup/Neumorphism as admin Go to Project > Setting
 ![Screenshot2](https://user-images.githubusercontent.com/92848469/159682204-2aa0d729-f037-47fc-9774-8201f4370ffe.PNG)
 
 
-
 Enter the copied values from Sonarcloud
 ![image](https://user-images.githubusercontent.com/92848469/159682312-299ae290-6645-4b37-a2ac-f3fc4adb6c84.png)
 
 
 
-
- 
-
 II. Add the changes to build.gradle
 Edit build.gradle in the root directory and add the below lines of code
 
-// Top-level build file where you can add configuration options common to all sub-projects/modules.
-apply plugin: 'com.huawei.ohos.app'
-apply plugin: "org.sonarqube"
+apply plugin: 'com.huawei.ohos.app'<br>
+apply plugin: "org.sonarqube"<br>
 
-//For instructions on signature configuration, see https://developer.harmonyos.com/en/docs/documentation/doc-guides/ide_debug_device-0000001053822404#EN-US_TOPIC_0000001154985555__section1112183053510
-ohos {
-    compileSdkVersion 6
-    defaultConfig {
-        compatibleSdkVersion 4
-    }
-}
+ohos {<br>
+&nbsp;&nbsp;&nbsp;compileSdkVersion 6<br>
+}<br>
+<br>
+buildscript {<br>
+&nbsp;&nbsp;&nbsp;repositories {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;maven {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;url 'https://repo.huaweicloud.com/repository/maven/'<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;maven {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;url 'https://developer.huawei.com/repo/'<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+&nbsp;&nbsp;&nbsp;}<br>
+&nbsp;&nbsp;&nbsp;dependencies {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;classpath 'com.huawei.ohos:hap:3.0.3.4'<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;classpath 'com.huawei.ohos:decctest:1.2.6.0'<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;classpath "org.sonarsource.scanner.gradle:sonarqube-gradle-plugin:3.3"<br>
+&nbsp;&nbsp;&nbsp;}<br>
+}<br>
+<br>
+allprojects {<br>
+&nbsp;&nbsp;&nbsp;repositories {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;maven {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;url 'https://repo.huaweicloud.com/repository/maven/'<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;maven {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;url 'https://developer.huawei.com/repo/'<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+&nbsp;&nbsp;&nbsp;}<br>
+}<br>
+<br>
+sonarqube {<br>
+&nbsp;&nbsp;&nbsp;properties {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;property "sonar.projectKey", "applibgroup_neumorphism"<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;property "sonar.organization", "applibgroup"<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;property "sonar.host.url", "https://sonarcloud.io/"<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;property "sonar.sources", "entry/src"<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;property "sonar.java.binaries", "entry/build"<br>
+&nbsp;&nbsp;&nbsp;}<br>
+}<br>
 
-buildscript {
-    repositories {
-        maven {
-            url 'https://repo.huaweicloud.com/repository/maven/'
-        }
-        maven {
-            url 'https://developer.huawei.com/repo/'
-        }
-        mavenCentral()
-    }
-    dependencies {
-        classpath 'com.huawei.ohos:hap:3.0.3.4'
-        classpath 'com.huawei.ohos:decctest:1.2.6.0'
-        classpath "org.sonarsource.scanner.gradle:sonarqube-gradle-plugin:3.3"
-    }
-}
-
-allprojects {
-    repositories {
-        maven {
-            url 'https://repo.huaweicloud.com/repository/maven/'
-        }
-        maven {
-            url 'https://developer.huawei.com/repo/'
-        }
-        mavenCentral()
-    }
-}
-
-sonarqube {
-    properties {
-        property "sonar.projectKey", "applibgroup_neumorphism"
-        property "sonar.organization", "applibgroup"
-        property "sonar.host.url", "https://sonarcloud.io/"
-        property "sonar.sources", "entry/src"
-        property "sonar.java.binaries", "entry/build"
-    }
-}
 Make sure to replace your project name and source paths accordingly
 
  
