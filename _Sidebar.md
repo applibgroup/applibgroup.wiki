@@ -26,6 +26,7 @@
 * [IT Setup](https://github.com/applibgroup/applibgroup/wiki/IT-Setup)	
     * [Github Action CI Setup](https://github.com/applibgroup/applibgroup/wiki/IT-Setup#github-action-ci-setup)
     * [SonarCloud and Quality gate Setup](https://github.com/applibgroup/applibgroup/wiki/IT-Setup#sonarcloud-and-quality-gate-setup)
+    * [JavaScript CI Setup](https://github.com/applibgroup/applibgroup/wiki/JS-CI-setup)
 * [FAQ](https://github.com/applibgroup/applibgroup/wiki/FAQ)	
     * [Environment issues]()
     * [Platform queries]()
