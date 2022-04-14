@@ -70,3 +70,4 @@
 * [OkIO](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/Okio_DeveloperGuide/Okio_ExperienceGuide.md)
 * [OkHttp](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/Okhttp_DeveloperGuide/Okhttp_ExperienceGuide.md)
 * [LargeImage](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/LargeImage_DeveloperGuide/LargeImage.md)
+* [Thrift](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/Thrift_DeveloperGuide/Thrift_ExperienceGuide.md)
