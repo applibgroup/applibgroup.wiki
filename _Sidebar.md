@@ -68,3 +68,4 @@
 * [HorizontalProgressBar](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/HorizontalProgressBar_ExperienceGuide/HorizontalProgressBar_ExperienceGuide.md)
 * [FlexboxLayout](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/FlexboxLayout/FlexboxLayout_Tutorial.md)
 * [OkIO](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/Okio_DeveloperGuide/Okio_ExperienceGuide.md)
+* [OkHttp](https://github.com/applibgroup/applibgroup/blob/main/developersGuide/Okhttp_DeveloperGuide/Okhttp_ExperienceGuide.md)
