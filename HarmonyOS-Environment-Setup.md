@@ -16,6 +16,7 @@ While register you need to provide bank details and ID proof for [identity verif
     1. If you can directly access the Internet, you only need to download the **Openharmony SDK**.
     2. If the network cannot directly access the Internet, it needs to be accessed through a [proxy server](https://developer.harmonyos.com/en/docs/documentation/doc-guides/environment_config-0000001052902427#section11105193853519).
 > * **SDK(API version-8)** needs to be installed for **OpenHarmony SDK**.
+> * Only previewer will be available for API version 8.
 * Developers can refer to the following link to complete the relevant configuration of device debugging:
     1. [Use real device for debugging](https://developer.harmonyos.com/en/docs/documentation/doc-guides/ide_debug_device-0000001053822404)
     2. [Use the simulator for debugging](https://developer.harmonyos.com/en/docs/documentation/doc-guides/ide_debug_emulator-0000001115721921)
