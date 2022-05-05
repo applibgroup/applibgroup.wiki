@@ -13,7 +13,7 @@ While register you need to provide bank details and ID proof for [identity verif
 * Download [DevEco Studio 3.0 Beta3 for OpenHarmony Software](https://developer.harmonyos.com/cn/develop/deveco-studio#download_beta_openharmony).
 * Set up the DevEco Studio development environment. The DevEco Studio development environment depends on the network environment. You need to connect to the network to ensure the normal use of the tool. 
 * After installation, configure the development environment according to the following two situations:
-    1. If you can directly access the Internet, you only need to download the [HarmonyOS SDK](https://developer.harmonyos.com/en/docs/documentation/doc-guides/environment_config-0000001052902427) .
+    1. If you can directly access the Internet, you only need to download the **Openharmony SDK**.
     2. If the network cannot directly access the Internet, it needs to be accessed through a [proxy server](https://developer.harmonyos.com/en/docs/documentation/doc-guides/environment_config-0000001052902427#section11105193853519).
 > * **SDK(API version-8)** needs to be installed for **OpenHarmony SDK**.
 * Developers can refer to the following link to complete the relevant configuration of device debugging:
