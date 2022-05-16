@@ -10,23 +10,23 @@ For downloading IDE and setup SDK, Please refer below Link: [https://github.com/
 
 2.a Create a new Project. Go to **File->New->Create Project**
 
-CreatingProject.jpg
+https://github.com/applibgroup/applibgroup/blob/main/image_resources/porting_projects_to_new_OpenHarmony_IDE/CreatingProject.jpg
 
 2.b Select **Empty Ability**:
 
-EmptyAbility.jpg
+https://github.com/applibgroup/applibgroup/blob/main/image_resources/porting_projects_to_new_OpenHarmony_IDE/EmptyAbility.jpg
 
 2.c Give project name then select **UI Syntax: JS/eTS** (as per the source project) and **Compatible** and **Compile API: 8**.
 
-UISyntaxAPI.jpg
+https://github.com/applibgroup/applibgroup/blob/main/image_resources/porting_projects_to_new_OpenHarmony_IDE/UISyntaxAPI.jpg
 
 2.d Copy all **.js, .css, .html, .ets, .java** file from old project to new project one by one.
 
-CopyingCodingFiles.JPG
+https://github.com/applibgroup/applibgroup/blob/main/image_resources/porting_projects_to_new_OpenHarmony_IDE/CopyingCodingFiles.JPG
 
 2.e After copying all code related file, Compile the project. Go to **build -> Build Hap(s)/APP(s) -> Build Hap(s)**
 
-CompilingVerbal.jpg
+https://github.com/applibgroup/applibgroup/blob/main/image_resources/porting_projects_to_new_OpenHarmony_IDE/CompilingVerbal.jpg
 
 2.f After compilation check result. If any error is there then fix it and again compile the project as Step: **2.e**
 
@@ -35,35 +35,35 @@ CompilingVerbal.jpg
 
 3.a Extract your existing project somewhere in your drive.
 
-Extraction.jpg
+https://github.com/applibgroup/applibgroup/blob/main/image_resources/porting_projects_to_new_OpenHarmony_IDE/Extraction.jpg
 
 3.b Open existing project with your DevEco Studio.
 
-OpeningProject.jpg
+https://github.com/applibgroup/applibgroup/blob/main/image_resources/porting_projects_to_new_OpenHarmony_IDE/OpeningProject.jpg
 
 3.c After opening it with new IDE, it will sync some local properties like: (If there will be mismatch in path)
 > SDK path
 > Node JS path
 
-PathMismatch.jpg
+https://github.com/applibgroup/applibgroup/blob/main/image_resources/porting_projects_to_new_OpenHarmony_IDE/PathMismatch.jpg
 
 3.d DevEco will also automatically run below command while importing project and download the required contents for the project.
 
 _npm install --fetch-retry-mintimeout=10000 --fetch-retry-maxtimeout=15000 --fetch-retries=1_
 
-NPMInstall.jpg
+https://github.com/applibgroup/applibgroup/blob/main/image_resources/porting_projects_to_new_OpenHarmony_IDE/NPMInstall.jpg
 
 * Node_modules was the content added to the project by executing above command.
 
-NodeModule.jpg
+https://github.com/applibgroup/applibgroup/blob/main/image_resources/porting_projects_to_new_OpenHarmony_IDE/NodeModule.jpg
 
 3.e After successful importing of project, Go to **build -> Build Hap(s)/APP(s) -> Build Hap(s)**
 
-CompilingRoundETS.jpg
+https://github.com/applibgroup/applibgroup/blob/main/image_resources/porting_projects_to_new_OpenHarmony_IDE/CompilingRoundETS.jpg
 
 * This will compile the whole project and will give you the result like below:
 
-CompileResult.jpg
+https://github.com/applibgroup/applibgroup/blob/main/image_resources/porting_projects_to_new_OpenHarmony_IDE/CompileResult.jpg
 
 
 # Important Notes:
