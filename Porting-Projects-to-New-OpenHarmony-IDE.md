@@ -12,7 +12,7 @@ For downloading IDE and setup SDK, Please refer below Link: [https://github.com/
 
 <img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/porting_projects_to_new_OpenHarmony_IDE/CreatingProject.jpg">
 
-
+<br>
 2.b Select **Empty Ability**:
 
 <img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/porting_projects_to_new_OpenHarmony_IDE/EmptyAbility.jpg">
