@@ -74,4 +74,6 @@ CompileResult.jpg
 
 1. Format code in all files using Ctrl + Alt + L.
 
-1. Make sure to copy ReadMe.md and LICENCE file from your old project to new project. If ReadMe and LICENCE file is not there in old project, then prepare one for new project. **Sample:** [ReadMe.md](https://github.com/applibgroup/GBSlideBar/blob/main/README.md) & [LICENSE](https://github.com/applibgroup/GBSlideBar/blob/main/LICENSE)
+1. Make sure to copy ReadMe.md and LICENCE file from your old project to new project. If ReadMe and LICENCE file is not there in old project, then prepare one for new project. 
+
+**Sample:** [ReadMe.md](https://github.com/applibgroup/GBSlideBar/blob/main/README.md) & [LICENSE](https://github.com/applibgroup/GBSlideBar/blob/main/LICENSE)
