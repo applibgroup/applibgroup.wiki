@@ -63,7 +63,7 @@ _npm install --fetch-retry-mintimeout=10000 --fetch-retry-maxtimeout=15000 --fet
 
 * This will compile the whole project and will give you the result like below:
 
-<img src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/porting_projects_to_new_OpenHarmony_IDE/CompileResult.jpg">
+<img align="center" src="https://github.com/applibgroup/applibgroup/blob/main/image_resources/porting_projects_to_new_OpenHarmony_IDE/CompileResult.jpg">
 
 
 # Important Notes:
