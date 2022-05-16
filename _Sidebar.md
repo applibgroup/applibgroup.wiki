@@ -12,6 +12,7 @@
 * [Developer Self-Check](https://github.com/applibgroup/applibgroup/wiki/Developer-Self-Check)
 * [Reviewer Checklist](https://github.com/applibgroup/applibgroup/wiki/Reviewer-Checklist)
 * [SonarQube for static and dynamic code check](https://github.com/applibgroup/applibgroup/wiki/IT-Setup)
+* [Porting Project to New IDE](https://github.com/applibgroup/applibgroup/wiki/Porting-Projects-to-New-OpenHarmony-IDE)
 
 ### HarmonyOS
 * Development Flow
