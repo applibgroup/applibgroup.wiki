@@ -33,6 +33,10 @@
     * [Platform queries]()
     * [Library development queries]()
 
+### JS and ETS development
+* [Dev-Eco Environment Setup](https://github.com/applibgroup/applibgroup/wiki/HarmonyOS-Environment-Setup)
+* [Developer Checklist](https://github.com/applibgroup/applibgroup/wiki/Checklist-for-JS-or-ETS-development)
+
 ### Android
 * [Android-Training](https://github.com/applibgroup/applibgroup/wiki/Android-Training--For-beginners)
 * [Android Assignments](https://github.com/applibgroup/applibgroup/wiki/Android-Assessments)
