@@ -11,5 +11,5 @@ In addition to documentation, below are some training videos:<br>
 4. [Pure JS Language Training Videos](https://youtube.com/playlist?list=PLRrqeu3aCzBuQ8JD7chtP8CSr7cZsUv_h) _(Ignore, if already know JS)_ - 8 Videos<br>
 5. [Pure TS Language Training Videos](https://youtube.com/playlist?list=PLRrqeu3aCzBtKOgedyb8VW02-yij_Y2Oh) _(Mandatory)_ - 13 Videos
 
-> * `JS and TS language` trainings are **private playlist**. Share your **gmail-id** to your respective SPOC-person for getting access to these playlist.<br>
-> * Make sure to log-in YouTube with the same gmail-id that are provided to the Applibgroup comunity.
+> * `JS and TS language` trainings are **private playlist**. Share your **Gmail-id** with community member for getting access.<br>
+> * Make sure to `log-in YouTube with the same Gmail-id` which was shared with the community member.
